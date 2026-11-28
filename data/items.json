@@ -1,5 +1,203 @@
 [
   {
+    "id": "a5972b0157de6168",
+    "title": "La Roumanie accélère l’achat de véhicule de combat d’infanterie KF-41 Lynx auprès de Rheinmetall",
+    "link": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicule-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall",
+    "date": "2026-11-28",
+    "summary": "En mai dernier, Bucarest notifia au groupe allemand Rheinmetall, via sa Rheinmetall Automecanica SRL, sa filiale roumaine, un accord-cadre d’une valeur de 3,34 milliards d’euros pour se procurer un total de 298 véhicules de combat d’infanterie [VCI] KF-41 Lynx afin de remplacer les anciens MLI-84, dérivés du BMP-1 de conception soviétique, encore en service au...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:05.244341+00:00"
+  },
+  {
+    "id": "756760923688e013",
+    "title": "Le général Bellanger n’exclut pas l’achat de drones de combat collaboratif auprès d’un industriel étranger",
+    "link": "https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers",
+    "date": "2026-11-28",
+    "summary": "Initialement, le Rafale porté au standard F5 devait être accompagné par un drone de type «ailier fidèle» [ou CCA, pour Collaborative Combat Aircraft], développé à partir du démonstrateur nEUROn, conçu dans le cadre d’une coopération européenne dirigée par Dassault Aviation. Mais ce plan a changé, comme l’a expliqué Patrick Pailloux, le Délégué général pour l’armement,...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:05.246514+00:00"
+  },
+  {
+    "id": "fbdb29f5ee0bdc16",
+    "title": "Le ministère allemand de la Défense peine à dépenser l’intégralité de son budget",
+    "link": "https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget",
+    "date": "2026-11-28",
+    "summary": "En 2027, le ministère allemand de la Défense disposera d’un budget de 109,7 milliards d’euros, auquel s’ajouteront 29,7 milliards d’euros prélevés sur le fonds spécial de la Bundeswehr. Ce qui fait un total de 139,4 milliards d’euros, soit un montant deux fois plus élevé que celui prévu pour les forces françaises [63,4 milliards]. Ce budget,...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:05.248060+00:00"
+  },
+  {
+    "id": "01ec1e8c6d3be9b1",
+    "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+    "link": "https://reut.rs/3XAa1KF",
+    "date": "2026-11-28",
+    "summary": "Thailand will issue a ban on exports of chemicals used in ​mining on Monday, Prime Minister ‌Anutin Charnvirakul said, targeting rare earth mining in Myanmar amid growing concerns over cross-border pollution.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.284952+00:00"
+  },
+  {
+    "id": "c4647b96cedb1c55",
+    "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
+    "link": "https://reut.rs/4CrJMGr",
+    "date": "2026-11-28",
+    "summary": "A Myanmar military airstrike on a school in a rebel-controlled village in central Magway Region has killed at least 30 people, including an infant and several schoolchildren, ​a local witness and a spokesperson with the opposition National Unity Government ‌said on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.287928+00:00"
+  },
+  {
+    "id": "88abce30ec2e9197",
+    "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
+    "link": "https://reut.rs/4fjPznF",
+    "date": "2026-11-28",
+    "summary": "Haitians have welcomed El Salvador President Bukele's rapid military intervention, heartened that someone is finally tackling the entrenched gang warfare that has claimed over 20,000 lives in the small Caribbean ​nation in four years.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.292014+00:00"
+  },
+  {
+    "id": "ca620bbdd3a6046b",
+    "title": "After Iowa lead azide blast, nervous residents still want answers",
+    "link": "https://reut.rs/4jI5FtC",
+    "date": "2026-11-28",
+    "summary": "Jessica Phillips, who lives on an Iowa farm about five miles (8 km) from where the US Army detonated several ​tons of lead azide this week, was relieved after the blast was over. But she still wants answers from the government about ‌why it was necessary.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.293236+00:00"
+  },
+  {
+    "id": "3cb3e5fbca1ef91d",
+    "title": "First soil, water tests after Iowa lead-azide blast show negligible contamination, EPA says",
+    "link": "https://reut.rs/4APkMXO",
+    "date": "2026-11-28",
+    "summary": "Lab results from the first soil and water samples collected after the US Army detonation of an aging stockpile of lead-based explosives in Iowa found negligible levels of contamination attributed ​to the blast in surrounding areas, the US government reported on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.298183+00:00"
+  },
+  {
+    "id": "ccecd54d49a9de53",
+    "title": "Weather, supply uncertainties may accelerate India inflation, report says",
+    "link": "https://reut.rs/4j9ChMQ",
+    "date": "2026-11-28",
+    "summary": "India's inflation could pick up in the coming months due ​to weather and supply-related uncertainties, although ‌moderating oil prices and a stronger rupee could help contain price pressures, the government said ​in its monthly economic report.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.300938+00:00"
+  },
+  {
+    "id": "b91e89ba7272e0ef",
+    "title": "Russia says it downed 1,246 Ukrainian drones overnight",
+    "link": "https://reut.rs/3XStNRH",
+    "date": "2026-11-28",
+    "summary": "Russia's air defence forces shot ​down 1,246 Ukrainian drones ‌overnight, the Russian Defence Ministry said on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.303884+00:00"
+  },
+  {
+    "id": "d8880ceba7f72061",
+    "title": "US military repelled drones at RAF base, FT reports",
+    "link": "https://reut.rs/3XwdslC",
+    "date": "2026-11-28",
+    "summary": "The US military repelled about ​half a dozen ‌drones swarming British military base ​RAF Lakenheath earlier ​this month, the ⁠Financial Times reported ​on Saturday citing ​people familiar with the matter.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.306466+00:00"
+  },
+  {
+    "id": "14260c1ede2558b3",
+    "title": "Columbus knock out Messi's Inter Miami with stoppage-time winner",
+    "link": "https://reut.rs/4AhOfKq",
+    "date": "2026-11-28",
+    "summary": "Columbus Crew eliminated defending champions Inter Miami from the MLS Cup playoffs with a dramatic 1-0 victory on Friday, ​scoring two minutes into stoppage time to complete a 2-0 ‌sweep of their first-round series and end Lionel Messi's title defence.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.309300+00:00"
+  },
+  {
     "id": "abe8999add495e06",
     "title": "L’Europe fait face à une vague d’affaires d’espionnage russe",
     "link": "https://legrandcontinent.eu/fr/2026/11/27/leurope-fait-face-a-une-vague-daffaires-despionnage-russe",
@@ -757,6 +955,302 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-11-27T16:13:19.076778+00:00"
+  },
+  {
+    "id": "88d841a72b0c9e09",
+    "title": "Episode 26: Mobile Apps, Maritime Tracking, and Geotagged YouTube",
+    "link": "https://osintnewsletter.com/p/episode-26-mobile-apps-maritime-tracking",
+    "date": "2026-11-27",
+    "summary": "Listen now (41 mins) | Tools, tactics, and fresh investigations expanding the open-source intelligence toolkit.",
+    "source": "The OSINT Newsletter",
+    "source_region": "other",
+    "subject_region": "other",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [
+      "intelligence"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:05:55.056111+00:00"
+  },
+  {
+    "id": "73d44aaf5de2f561",
+    "title": "Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires",
+    "link": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires",
+    "date": "2026-11-27",
+    "summary": "Les clients de l’hélicoptère NH90, conçu par le consortium NHIndustries [Airbus Helicopters, Leonardo, Fokker], se divisent en deux catégories : les déçus, qui, comme l’Australie et la Norvège, ont fait le choix de s’en débarrasser, et les satisfaits qui, même après des débuts difficiles avec leurs appareils, sont prêts à en acquérir d’autres. Tel est...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:05.249873+00:00"
+  },
+  {
+    "id": "35f33711c3ea2b89",
+    "title": "La force aérienne italienne envisage d’utiliser l’avion d’entraînement M-346 Master pour la lutte antidrone",
+    "link": "https://www.opex360.com/2026/11/27/la-force-aerienne-italienne-envisage-dutiliser-lavion-dentrainement-m-346-master-pour-la-lutte-antidrone",
+    "date": "2026-11-27",
+    "summary": "La force aérienne italienne [Aeronautica Militare] dispose actuellement de vingt-deux avions d’entraînement M-346 «Master» qui, acquis auprès de Leonardo, sont affectés à l’École internationale de formation au pilotage [IFTS pour International Flight Training School], installée sur la base aérienne de Decimomannu, en Sardaigne. En septembre 2024, pour remplacer les Aermacchi MB-339 de sa patrouille de...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:05.252687+00:00"
+  },
+  {
+    "id": "58c12a7d0956d7f9",
+    "title": "South America eyes $18 billion gas, power integration plan, study says",
+    "link": "https://reut.rs/4Crn7tP",
+    "date": "2026-11-27",
+    "summary": "A study backed by regional development bank CAF and the Latin American Energy Organization (OLACDE) on Friday ​identified 17 infrastructure projects worth $18 billion that would ‌create an integrated natural gas and electricity market across six South American countries.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.324682+00:00"
+  },
+  {
+    "id": "1c2c1698fc69a2dc",
+    "title": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion",
+    "link": "https://reut.rs/3V1V3MS",
+    "date": "2026-11-27",
+    "summary": "The operator of Canada's Trans Mountain oil pipeline expects to launch a process by early January to gauge ​commercial interest in a capacity expansion by approximately 210,000 barrels ‌per day, CEO Mark Maki said on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.326123+00:00"
+  },
+  {
+    "id": "e9a7a738b1b0e440",
+    "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
+    "link": "https://reut.rs/4B0TXAg",
+    "date": "2026-11-27",
+    "summary": "The US military said on Friday it disabled a commercial ship that attempted to ​run the US blockade of Iran, while an adviser to ‌Iran's supreme leader said Tehran would keep the Strait of Hormuz shut and vowed to break the US embargo.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.346196+00:00"
+  },
+  {
+    "id": "9531902d441eb48b",
+    "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
+    "link": "https://reut.rs/4CqXkSr",
+    "date": "2026-11-27",
+    "summary": "A convoy of Russian ships ​carrying military vehicles bound for Libya has turned around in the Mediterranean after Ukrainian maritime drones sank a Russian naval ‌corvette in Benghazi port on November...",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.350137+00:00"
+  },
+  {
+    "id": "f57f061a816daab5",
+    "title": "German lower house of parliament passes 2027 budget",
+    "link": "https://reut.rs/4tr5Ix9",
+    "date": "2026-11-27",
+    "summary": "Germany's lower house of parliament ​passed a €556 billion ($610 billion) 2027 budget on Friday, which includes higher defence spending, heavy investment and the second-highest ‌level of new borrowing since World War Two.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.351280+00:00"
+  },
+  {
+    "id": "e0e77d3b52b95bd9",
+    "title": "Gazprom plans to turn idle Russian gas facilities into power plants to help meet data centre demand",
+    "link": "https://reut.rs/4zJazLT",
+    "date": "2026-11-27",
+    "summary": "Gas giant Gazprom plans to convert some of Russia's idle gas compressor facilities into power plants to help address local power shortages and meet rising demand ​from data centres, a company executive and an Energy Ministry official said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.359608+00:00"
+  },
+  {
+    "id": "2f124bde322fb5a9",
+    "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+    "link": "https://reut.rs/4AXArof",
+    "date": "2026-11-27",
+    "summary": "An international team of marine geologists using a remotely operated submarine in an abyss in the western Pacific ​Ocean has found evidence of the deepest-known explosive volcanic eruption on Earth as much as 4 miles (6,500 meters) below ‌the surface.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.365324+00:00"
+  },
+  {
+    "id": "913e14a32e81ca5a",
+    "title": "Son of Hamas chief survives Israeli strike, Hamas says",
+    "link": "https://reut.rs/4jGOokt",
+    "date": "2026-11-27",
+    "summary": "The son of Hamas chief Khalil al-Hayya survived an assassination attempt by ​the Israeli military on Friday, senior Hamas official ‌Basem Naim said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.370686+00:00"
+  },
+  {
+    "id": "65ffa22075389c7b",
+    "title": "Explainer: A million satellites? What SpaceX's Starmind could mean for Earth and space",
+    "link": "https://reut.rs/4Aaiti6",
+    "date": "2026-11-27",
+    "summary": "The US Federal Communications Commission authorised Elon Musk's SpaceX on Wednesday to deploy 1 million satellites to support data centres in space, a fleet that would dwarf the total number of active satellites currently orbiting Earth.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.372239+00:00"
+  },
+  {
+    "id": "93fadc53740cd454",
+    "title": "Dutch PM to discuss MATCH Act chipmaking export controls with Trump at G20",
+    "link": "https://reut.rs/49iQWzh",
+    "date": "2026-11-27",
+    "summary": "Dutch Prime Minister Rob Jetten plans to discuss the US MATCH Act with President Donald Trump at ​the G20 summit in Miami next month amid concerns about the impact ‌in Europe of proposed export controls on chipmaking equipment to China.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.378004+00:00"
+  },
+  {
+    "id": "36ba2fdf618e9e3c",
+    "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
+    "link": "https://reut.rs/3WUFasa",
+    "date": "2026-11-27",
+    "summary": "Taiwan's tech-reliant economy is expected to expand at its fastest ‌rate in almost half a century this year thanks to continued strong AI demand, the government said on Friday, but US export controls and AI regulation could cloud the outlook.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.380535+00:00"
+  },
+  {
+    "id": "fe10b1de8db45e1d",
+    "title": "Oil gains lift UAE stocks amid Gulf supply disruption fears",
+    "link": "https://reut.rs/4lhdzLH",
+    "date": "2026-11-27",
+    "summary": "UAE stock markets closed higher on Friday, supported by stronger oil prices as concerns over supply disruptions grew following attacks ​on tankers in the Strait of Hormuz and Saudi energy infrastructure.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.381650+00:00"
+  },
+  {
+    "id": "5a206b54a73585a6",
+    "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform",
+    "link": "https://reut.rs/4eUKhPe",
+    "date": "2026-11-27",
+    "summary": "The development could jeopardize a vast swathe of sensitive tactical, personnel and logistics data.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.382369+00:00"
+  },
+  {
+    "id": "ccc27a62b4b216d2",
+    "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
+    "link": "https://reut.rs/4Aa8DwF",
+    "date": "2026-11-27",
+    "summary": "Poland signed on Friday an agreement with Palantir Technologies ​Inc worth around $300 million over ‌five years to buy software that uses artificial intelligence to support decision-making processes ​by army commanders, Poland's defence ​minister said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:21.389793+00:00"
+  },
+  {
+    "id": "4de4a55f6ca856c6",
+    "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
+    "link": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations",
+    "date": "2026-11-27",
+    "summary": "The joint procurement by Finland, Lithuania, the Netherlands, Norway and Sweden is expressly linked to the threat from Russia.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-28T15:06:24.196759+00:00"
   },
   {
     "id": "1bb01b183d6ecfcf",
