@@ -1,5 +1,815 @@
 [
   {
+    "id": "2a113379150aef8b",
+    "title": "A New Start, or More False Promises on Nuclear Disarmament?",
+    "link": "https://www.armscontrol.org/act/2026-12/focus/new-start-or-more-false-promises-nuclear-disarmament",
+    "date": "2026-12-01",
+    "summary": "A New Start, or More False Promises on Nuclear Disarmament? Daryl G. Kimball",
+    "source": "Arms Control Association",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:38.387604+00:00"
+  },
+  {
+    "id": "bc12093e48b860fb",
+    "title": "HypAIRion, l’État veut garder la main sur l’IA du Rafale",
+    "link": "https://www.portail-ie.fr/univers/defense-industrie-de-larmement-et-renseignement/2026/hypairion-letat-veut-garder-la-main-sur-lia-du-rafale",
+    "date": "2026-11-30",
+    "summary": "–Dassault Aviation – K. Tokunaga Présenté le 1ᵉʳ octobre 2026, HypAIRion est un programme expérimental du ministère des Armées qui regroupe les travaux d’intelligence artificielle de l’armée de l’Air et […] L’article HypAIRion, l’État veut garder la main sur l’IA du Rafale est apparu en premier sur Portail de l'IE .",
+    "source": "Portail de l'IE",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:04.981223+00:00"
+  },
+  {
+    "id": "051e0b2c934c4509",
+    "title": "Souveraineté européenne des paiements (2026-2035). De la dépendance structurelle à la construction d’une doctrine des paiements européenne",
+    "link": "https://www.iris-france.org/souverainete-europeenne-des-paiements-2026-2035-de-la-dependance-structurelle-a-la-construction-dune-doctrine-des-paiements-europeenne-2",
+    "date": "2026-11-30",
+    "summary": "Les paiements constituent une infrastructure critique du fonctionnement économique dont la continuité conditionne la fluidité des échanges commerciaux et financiers mondiaux. Ils représentent à ce titre un point de vulnérabilité structurelle pour les économies qui en dépendent. Cette fragilité est aujourd’hui exacerbée par un double phénomène : Cette double concentration, sur les paiements de détail par carte comme sur les systèmes numériques associés, place des fonctions critiques du système financier européen sous dépendance d’infrastructures soumises à des législations extraterritoriales…",
+    "source": "IRIS",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:09.909376+00:00"
+  },
+  {
+    "id": "279074077b584cfe",
+    "title": "Rheinmetall dévoilé le concept d’un drone de surface «arsenal»",
+    "link": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal",
+    "date": "2026-11-30",
+    "summary": "Dans les années 1980, dans le cadre de l’initiative «Navires de combat de surface du XXIe siècle», l’US Navy avait élaboré le concept d’Arsenal Ship, lequel visait à construire des bâtiments dotés de 500 cellules de lancement vertical. La fin de la Guerre froide et l’envolée des coûts en eurent raison… Finalement, elle dût se...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:12.617083+00:00"
+  },
+  {
+    "id": "08304e2c27960e5f",
+    "title": "Les forces polonaises adoptent le système de commandement et de contrôle Maven de l’américain Palantir",
+    "link": "https://www.opex360.com/2026/11/30/les-forces-polonaises-adoptent-le-systeme-de-commandement-et-de-controle-maven-de-lamericain-palantir",
+    "date": "2026-11-30",
+    "summary": "Quand, en août 2025, le Grand Quartier général des puissances alliées en Europe [SHAPE] fit savoir que des «militaires de l’Otan» étaient en train de s’approprier le système commandement et de contrôle [C2] MSS NATO [pour Maven Smart System NATO], un logiciel utilisant l’intelligence artificielle [IA] développé par le groupe américain Palantir, il n’y avait...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:12.620040+00:00"
+  },
+  {
+    "id": "987bff10748b4aa7",
+    "title": "La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S400 à l’Arabie saoudite",
+    "link": "https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite",
+    "date": "2026-11-30",
+    "summary": "Durant le premier mandat du président Trump [2017-21], Washington sanctionna Ankara pour avoir acquis quatre systèmes de défense aérienne S-400 auprès de Moscou, au titre de la loi dite CAATSA [Countering America’s Adversaries Through Sanctions Act], laquelle permet de prendre des mesures contre les pays ayant conclu des contrats avec l’industrie russe de l’armement. La...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:12.622961+00:00"
+  },
+  {
+    "id": "f86a36bb8baceca4",
+    "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
+    "link": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security",
+    "date": "2026-11-30",
+    "summary": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incorrectly identifying nuclear weapons program components aboard the ship. Aircraft were airborne and personnel preparing to board when officials examined the assessment more closely and caught the error.While only an initial case, it invites a larger question: What will near misses — systematic…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:22.433352+00:00"
+  },
+  {
+    "id": "6b0bf8662b3a0c7a",
+    "title": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say",
+    "link": "https://reut.rs/4ttaKco",
+    "date": "2026-11-30",
+    "summary": "Bassam al-Hassan, a former senior military adviser to ousted ‌Syrian President Bashar al-Assad, has been arrested in Beirut in connection with a French warrant over 2013 sarin gas attacks in Syria, five people familiar with the matter told Reuters.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.571747+00:00"
+  },
+  {
+    "id": "12c7e57263461c06",
+    "title": "Rebels take key town in eastern Congo in renewed push against army",
+    "link": "https://reut.rs/4zOUFPO",
+    "date": "2026-11-30",
+    "summary": "Rebels in eastern Democratic Republic of Congo have seized a strategic town, according to rebel ​and local sources, raising fears of a renewed ‌push towards the city of Uvira on the border with Burundi, a key government-held hub that briefly fell to the ​insurgents last year.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.580761+00:00"
+  },
+  {
+    "id": "518786211476cbe5",
+    "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+    "link": "https://reut.rs/4zWPbmv",
+    "date": "2026-11-30",
+    "summary": "Nuvacore said on Tuesday it had raised over $200 million in a funding round that values the startup at $2.2 ​billion and will fund its effort to create a new central ‌processor chip for AI data centers.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.602266+00:00"
+  },
+  {
+    "id": "7200d482e066553b",
+    "title": "Accenture to buy majority stake in Volkswagen's IAV",
+    "link": "https://reut.rs/4Abh0rn",
+    "date": "2026-11-30",
+    "summary": "Consultancy firm Accenture will acquire a majority stake in Volkswagen 's automotive ​technology unit IAV, aiming to ‌expand it into a global provider of AI-driven engineering services for sectors including aerospace, ​energy and defence.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.606290+00:00"
+  },
+  {
+    "id": "c2b42c03cebccbd0",
+    "title": "China imposes export controls on certain robots and related technology",
+    "link": "https://reut.rs/49pDSrR",
+    "date": "2026-11-30",
+    "summary": "China will impose export controls on certain legged robots and ​related items to safeguard national security and interests, the ‌government said on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.620430+00:00"
+  },
+  {
+    "id": "40cd310d6a578dcd",
+    "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
+    "link": "https://reut.rs/4kFbucl",
+    "date": "2026-11-30",
+    "summary": "Germany's Siemens Energy has signed a €1.4 billion ($1.5 billion) deal to supply Saudi Arabia with power grid equipment, ​one of its board members said, as the Iran war is ‌driving governments in the region to bolster their power infrastructure.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.626245+00:00"
+  },
+  {
+    "id": "a9fd39e099a3d9ae",
+    "title": "Race is on to finance cleaner steel as blast furnaces near retirement",
+    "link": "https://reut.rs/4jmpo0y",
+    "date": "2026-11-30",
+    "summary": "Steel is the backbone of the energy transition: it’s needed for wind turbines, electricity grids, electric vehicles and the pipelines needed to transport new green fuels. Yet it’s a carbon-intensive industry, producing up to 11% of global emissions, so decarbonising steel production is vital.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.632028+00:00"
+  },
+  {
+    "id": "240fbc12471cdeeb",
+    "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
+    "link": "https://reut.rs/4f1Npsz",
+    "date": "2026-11-30",
+    "summary": "Targa Resources said on Monday it had agreed to acquire Kinetik ​Holdings in a cash-and-stock deal valued at about $13.3 billion, including $4.1 billion ‌of net debt, expanding its Permian Basin footprint as US demand for natural gas rises.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.639434+00:00"
+  },
+  {
+    "id": "0ea427d6c4a55171",
+    "title": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say",
+    "link": "https://reut.rs/4Ag8xUm",
+    "date": "2026-11-30",
+    "summary": "Iraq is considering suspending its OPEC membership, or exiting ‌the group altogether, after it clashed with the bloc's de facto leader Saudi Arabia over a production capacity review, three people with knowledge of the matter said on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.649290+00:00"
+  },
+  {
+    "id": "1cc7fe7471a385bd",
+    "title": "Toyflation? US holiday shoppers face rare price rises for playthings",
+    "link": "https://reut.rs/4AbboxS",
+    "date": "2026-11-30",
+    "summary": "Shoppers are in for a big sticker shock in the toy aisle this holiday ​season as the effects of high oil prices from the war in Iran deliver a lasting bite.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.667387+00:00"
+  },
+  {
+    "id": "c1099d17fe08fba3",
+    "title": "US judge to hear Fort Hood shooter Hasan's argument for stay of execution",
+    "link": "https://reut.rs/4llrIHK",
+    "date": "2026-11-30",
+    "summary": "President Donald Trump in October approved the execution of Hasan by a military firing squad.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.679174+00:00"
+  },
+  {
+    "id": "00a489c609fbab9f",
+    "title": "India's GDP growth beats forecasts as consumers keep spending",
+    "link": "https://reut.rs/4zT7fhf",
+    "date": "2026-11-30",
+    "summary": "India's economy grew 7.9% in the July-September quarter, data showed on Monday, beating forecasts as resilient consumer demand and strong private investment ‌countered pressures from higher inflation and uncertainty over tariffs and the Iran war.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.703224+00:00"
+  },
+  {
+    "id": "61e6b52d174530fb",
+    "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
+    "link": "https://reut.rs/4fype5a",
+    "date": "2026-11-30",
+    "summary": "Equipment sent by Washington to Iran to foment unrest has become \"lawful spoils\" seized by Iranian authorities, Tehran said, responding to reports that ​Iran used Starlink satellite internet services to support attacks on US regional ‌bases.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.738825+00:00"
+  },
+  {
+    "id": "dbdb92d824bec48e",
+    "title": "MTU signals higher shareholder returns as GTF cash burden nears end",
+    "link": "https://reut.rs/4CqO2WN",
+    "date": "2026-11-30",
+    "summary": "MTU Aero Engines said on Monday it expected to step up shareholder returns ​as the cash impact of Pratt & Whitney's geared turbofan (GTF) fleet management ‌programme winds down, removing a major constraint on the German engine maker's cash generation.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.769396+00:00"
+  },
+  {
+    "id": "befed03de31538d0",
+    "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
+    "link": "https://reut.rs/4AhUFZX",
+    "date": "2026-11-30",
+    "summary": "The British government department impacted by a cyberattack last week said on Monday it had deployed extra staff to ​answer calls from those who need to use its ‌services, as it works to try to bring its systems back online.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.778392+00:00"
+  },
+  {
+    "id": "d81483183194a912",
+    "title": "UK defence firms wait as 1,000-day war-readiness clock ticks",
+    "link": "https://reut.rs/4g0AaIS",
+    "date": "2026-11-30",
+    "summary": "When defence minister Wes Streeting said last month Britain had a \"little over 1,000 days\" to be war-ready, defence firms and investors hoped for long-awaited clarity on where the government would direct its promised increase in defence spending.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.782940+00:00"
+  },
+  {
+    "id": "b031c9fefe48965d",
+    "title": "Egypt still attractive to gas investors despite output slump, ex-oil minister says",
+    "link": "https://reut.rs/3V5rYQF",
+    "date": "2026-11-30",
+    "summary": "Egypt remains attractive to foreign natural gas investors despite a sharp fall in output, but the country must drill more to reverse it, former oil minister ​Tarek El Molla told Reuters.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.787887+00:00"
+  },
+  {
+    "id": "237f665d092e5d8d",
+    "title": "Oman LNG plans electrification to boost capacity to 13 million tonnes a year",
+    "link": "https://reut.rs/48OoSDS",
+    "date": "2026-11-30",
+    "summary": "Oman LNG said on Monday it plans to increase its liquefied natural gas production ​capacity to 13 million metric tons per annum by ​2030 by electrifying its production facilities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.794532+00:00"
+  },
+  {
+    "id": "e36ce9c736d36ce7",
+    "title": "Chile's Codelco reports $1.4 billion nine-month loss after asset write-downs",
+    "link": "https://reut.rs/4jsX7Wq",
+    "date": "2026-11-30",
+    "summary": "Chile's Codelco, one of the world's largest copper producers, reported on Friday ‌a pre-tax loss of $1.4 billion for the first nine months of 2026, driven by asset impairment charges totaling $4.82 billion across three key mining divisions.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.801750+00:00"
+  },
+  {
+    "id": "a1b8262660e018e4",
+    "title": "Iraq in talks with OPEC to raise oil quota to 5.9 million bpd, deputy PM for energy says",
+    "link": "https://reut.rs/4tufNcD",
+    "date": "2026-11-30",
+    "summary": "Iraq is in talks with OPEC ​to raise its oil production quota ‌to 5.9 million barrels per day, Mohsen al-Mandalawi, Iraqi deputy prime minister for energy affairs, said at ​a conference on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.809025+00:00"
+  },
+  {
+    "id": "f52f68b93906ba7e",
+    "title": "From injury setbacks to Davis Cup hero, Musetti ends year on a high",
+    "link": "https://reut.rs/4j8Vez9",
+    "date": "2026-11-30",
+    "summary": "Ten months after being cut ​down by injury in the Australian Open quarter-finals, Lorenzo Musetti ended a bruising season ‌as the toast of Italy, mobbed by his teammates after spearheading their triumphant Davis Cup defence in Bologna on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.811872+00:00"
+  },
+  {
+    "id": "27ed4afb9006a8f6",
+    "title": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can’t ignore",
+    "link": "https://reut.rs/4tvvjFt",
+    "date": "2026-11-30",
+    "summary": "A looming wave of liquefied natural gas (LNG) set to hit the market by 2030 presents energy-importing nations burnt by the Iran war with an economic temptation that may simply be too big to resist.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.831490+00:00"
+  },
+  {
+    "id": "dbe8b04efd6ceb13",
+    "title": "Valneva wins up to $75 million vaccine supply deal with US Department of Defense",
+    "link": "https://reut.rs/4f7aKsV",
+    "date": "2026-11-30",
+    "summary": "French vaccine maker Valneva said ​on Monday it ‌had signed a contract worth up to $75 ​million with ​the US Department of ⁠Defense for the ​supply of its ​Japanese encephalitis vaccine IXIARO.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.838510+00:00"
+  },
+  {
+    "id": "3db15b61fe802e26",
+    "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+    "link": "https://reut.rs/4fzI6AI",
+    "date": "2026-11-30",
+    "summary": "Top banks in Europe and Asia plan to spend to regain greater control over customer data, shifting investment from public cloud storage toward so-called sovereign-cloud infrastructure and domestic data centres to reduce dependence ​on US cloud providers.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.857202+00:00"
+  },
+  {
+    "id": "284335cbc6469f1d",
+    "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus",
+    "link": "https://reut.rs/4g0oiXk",
+    "date": "2026-11-30",
+    "summary": "The Indian rupee's direction this week will hinge on crude oil prices and foreign investment flows into Indian assets, while the central bank's rate decision is likely to drive the biggest moves in the currency and government bonds.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.866940+00:00"
+  },
+  {
+    "id": "93aef7fa01ecf933",
+    "title": "Indian shares advance as markets head for best month in six years",
+    "link": "https://reut.rs/4jjyOeJ",
+    "date": "2026-11-30",
+    "summary": "Indian shares rose on Monday, on track for their best month since April ​2020, as a reversal in the global AI trade, strong quarterly ‌earnings and softer oil prices spurred record foreign inflows.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.878017+00:00"
+  },
+  {
+    "id": "3ccd4eccda9c8251",
+    "title": "Australia's financial system faces rising risks from AI, central banker says",
+    "link": "https://reut.rs/49o6Ect",
+    "date": "2026-11-30",
+    "summary": "Australia's financial system faces rising operational risks ​as advances in AI ‌enable more cyberattacks that could trigger broader financial stress, Clare ​Noone, deputy head ​of financial stability at the ⁠central bank, said on ​Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.901197+00:00"
+  },
+  {
+    "id": "7e5acc62c6951801",
+    "title": "Oil heads for first monthly loss in five on Middle East exports",
+    "link": "https://reut.rs/4f39ffc",
+    "date": "2026-11-30",
+    "summary": "Oil prices slipped on Monday, heading for their first monthly loss in ​five, as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait ‌of Hormuz and hits on Saudi energy facilities and ports.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.908851+00:00"
+  },
+  {
+    "id": "3e3edc046ec73391",
+    "title": "PetroChina plans to build two ethylene plants for a total $6.3 billion",
+    "link": "https://reut.rs/4lkZXix",
+    "date": "2026-11-30",
+    "summary": "PetroChina , Asia's biggest gas producer, plans to build two multibillion-dollar ethylene plants by 2030, ​two company officials said, doubling down on turning natural gas liquids into the plastics building block in a crowded ‌market.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.926637+00:00"
+  },
+  {
+    "id": "d49002343ec08492",
+    "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
+    "link": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
+    "date": "2026-11-30",
+    "summary": "Ukraine’s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:31.776513+00:00"
+  },
+  {
+    "id": "db9d7807f347c8f8",
+    "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+    "link": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems",
+    "date": "2026-11-30",
+    "summary": "The Simcock Review “found no evidence that leaders knowingly or consciously concealed safety concerns from Ministers or senior management,” said Luke Pollard, UK Minister for Defense Readiness and Industry.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:32.912142+00:00"
+  },
+  {
+    "id": "a43dc9fbf4a980d0",
+    "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
+    "link": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor",
+    "date": "2026-11-30",
+    "summary": "“Having completed flight trials, SHAHEEN is designed to protect critical infrastructure, borders and forward positions against hostile drones,” EDGE said in a statement.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:32.914748+00:00"
+  },
+  {
+    "id": "c1fa51c8b42eb82f",
+    "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
+    "link": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan",
+    "date": "2026-11-30",
+    "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:32.919618+00:00"
+  },
+  {
+    "id": "7273a831212766ef",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "link": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "date": "2026-11-30",
+    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. Total Battle Force Deployed Underway 286 (USS 228, USNS 58) 100 (USS 71, USNS 29) (46 FDNF, 54 Rotational) 61 (59 Deployed, 2 Local) In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. USS Anchorage (LPD-23), assigned to the Makin Island Amphibious Ready Group, is in Naval Support…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:34.147979+00:00"
+  },
+  {
+    "id": "a46ce62533c5a993",
+    "title": "George Washington Carrier Strike Group Now in the South China Sea",
+    "link": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+    "date": "2026-11-30",
+    "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed. Flagship George Washington was eastbound in the Singapore Strait on Sunday, according to local ship spotters. The group is homeported in Yokosuka, Japan. George Washington departed on May 23 from Japan for a Western Pacific deployment. The carrier arrived in U.S. 5th Fleet…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:34.152930+00:00"
+  },
+  {
+    "id": "f58cc69cff43cd18",
+    "title": "Kim Jong Un Ignores Trump's APEC Overture, Vows to Expand Nuclear Arsenal",
+    "link": "https://www.armscontrol.org/media-citations/latin-times/2026-11-30",
+    "date": "2026-11-30",
+    "summary": "Kim Jong Un Ignores Trump's APEC Overture, Vows to Expand Nuclear Arsenal Kelsey Davenport News Link https://www.latintimes.com/kim-jong-un-expands-north-korea-nuclear-arsenal-6019… News Source The Latin Times Cited Kelsey Davenport News Date Saturday, November 28, 2026 - 12:00",
+    "source": "Arms Control Association",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:38.394030+00:00"
+  },
+  {
+    "id": "641d0b144500feda",
+    "title": "Dec. 2026 Focus",
+    "link": "https://www.armscontrol.org/node/15572",
+    "date": "2026-11-30",
+    "summary": "Dec. 2026 Focus A New Start, or More False Promises on Nuclear Disarmament? By Daryl G. Kimball in Arms Control Today Allen Harris Slide Image Slide URL link https://www.armscontrol.org/act/2026-12/focus/new-start-or-more-false-promises-nuclear-disarmament",
+    "source": "Arms Control Association",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:38.402015+00:00"
+  },
+  {
+    "id": "a1f43595ab8f6c6b",
+    "title": "NATO’s Defense of the High North: Del Toro",
+    "link": "https://cepa.org/article/natos-defense-of-the-high-north-del-toro",
+    "date": "2026-11-30",
+    "summary": "Carlos Del Toro, the US Secretary of the Navy until 2025, says Sweden and Finland’s accession has increased NATO’s operational strength and improved its options for deterring Russia.",
+    "source": "CEPA (Center for European Policy Analysis)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:49.391594+00:00"
+  },
+  {
+    "id": "2b8d36f8b38100a4",
+    "title": "From joining to becoming NATO: Learning how the alliance works",
+    "link": "https://www.lowyinstitute.org/the-interpreter/from-joining-to-becoming-nato-learning-how-the-alliance-works",
+    "date": "2026-11-30",
+    "summary": "Accession got Finland into NATO – a training course shows how much work is still ahead.",
+    "source": "Lowy Institute - The Interpreter",
+    "source_region": "other",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:53.008171+00:00"
+  },
+  {
+    "id": "1925a887711cbaf2",
+    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+    "link": "https://therecord.media/cyberattack-college-board-ai",
+    "date": "2026-11-30",
+    "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:54.197658+00:00"
+  },
+  {
+    "id": "bbd5cc8aa4d2ddd8",
+    "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+    "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+    "date": "2026-11-30",
+    "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:54.199615+00:00"
+  },
+  {
+    "id": "d0018ad732262166",
+    "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+    "link": "https://therecord.media/russia-post-cyberattack-sentencing",
+    "date": "2026-11-30",
+    "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:54.202045+00:00"
+  },
+  {
+    "id": "2f3e70cf8ded7a12",
+    "title": "Czechia suspends government portals, digital ID service after cyberattack",
+    "link": "https://therecord.media/czechia-cyberattack-europe-hackers",
+    "date": "2026-11-30",
+    "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:54.205639+00:00"
+  },
+  {
     "id": "2892d2516cab109e",
     "title": "The Kerch Bridge Strike: A Preliminary Assessment",
     "link": "https://missilematters.substack.com/p/the-kerch-bridge-strike-a-preliminary",
@@ -197,6 +1007,118 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-11-29T15:07:51.927614+00:00"
+  },
+  {
+    "id": "36a47c3e28d5fa4e",
+    "title": "Levers of influence: Methodology",
+    "link": "https://www.iss.europa.eu/publications/analysis/levers-influence-methodology",
+    "date": "2026-11-29",
+    "summary": "Levers of influence: Methodology christian.diet… 42 minutes Methodological note This study maps the documented presence of selected external actors across Africa, the Middle East and the Gulf and, to the extent possible, assesses the scale of their engagement across the following dimensions: diplomacy; soft power; trade; financial ties; infrastructure investment and military cooperation. Diplomatic ties are assessed through five indicators: the presence of embassies; the number and geographical distribution of visits by heads of state or government and foreign ministers from these external…",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:16.480085+00:00"
+  },
+  {
+    "id": "9376d76a0d13a429",
+    "title": "Levers of influence: Africa - Securing interests",
+    "link": "https://www.iss.europa.eu/publications/analysis/levers-influence-africa-securing-interests",
+    "date": "2026-11-29",
+    "summary": "Levers of influence: Africa - Securing interests christian.diet… 10 minutes Key takeaways The EU, the US, China, India and Türkiye stand out for the breadth of their engagement with the continent, but none plays an overall leading role. Russia was a major arms supplier before 2022, but its deliveries have since declined significantly while Russian deployments – mainly through the Africa Corps – are concentrated in a few countries such as Libya, Mali and the Central African Republic (CAR). The presence of so many actors adds to the complexity of the military landscape. On the one hand, it…",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:16.490225+00:00"
+  },
+  {
+    "id": "f6d0cb58edcbbce0",
+    "title": "Levers of influence: Middle East and the Gulf - Securing interests",
+    "link": "https://www.iss.europa.eu/publications/analysis/levers-influence-middle-east-and-gulf-securing-interests",
+    "date": "2026-11-29",
+    "summary": "Levers of influence: Middle East and the Gulf - Securing interests christian.diet… 7 minutes Key takeaways The US remains the main security partner in the Middle East and the Gulf. It has been the primary arms supplier to the region, and it maintained the largest force on the ground (29 000 personnel in 2025) until its withdrawal from Iraq at the end of September 2026. It also has the widest footprint in joint exercises. Other actors play narrower, more specialised roles. In 2025, EU Member States were the largest contributors to UN peacekeeping missions and the NATO Mission to Iraq, while…",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:16.497422+00:00"
+  },
+  {
+    "id": "84e20e566286a314",
+    "title": "Brazil's Pinheiro Braathen wins giant slalom at Copper Mountain",
+    "link": "https://reut.rs/3X7ans9",
+    "date": "2026-11-29",
+    "summary": "Brazil's Lucas Pinheiro Braathen produced a fast second run to win the ​men's World Cup giant slalom at Copper ‌Mountain on Sunday, securing his fourth consecutive victory in the discipline and his second of the season.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.954025+00:00"
+  },
+  {
+    "id": "1c9ea127d3b765fe",
+    "title": "Israel to seek death penalty for Palestinian in first case under amended law",
+    "link": "https://reut.rs/4jJnffR",
+    "date": "2026-11-29",
+    "summary": "Israeli military prosecutors are seeking the death penalty for a Palestinian accused of killing an Israeli man in the occupied West Bank, in the first case brought ​under an amended law that makes capital punishment a default sentence for deadly ‌attacks.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:29.993170+00:00"
+  },
+  {
+    "id": "b54cb870dfa4ed73",
+    "title": "Export permits are not enough: Ukraine needs a wartime defense sales system",
+    "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system",
+    "date": "2026-11-29",
+    "summary": "Ukraine has a world-class defense industry, spare production capacity, and prospective foreign customers. What it lacks is a state-backed way to turn that potential into exports without jeopardizing national security, writes Rachael Hoagland.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:48.079782+00:00"
+  },
+  {
+    "id": "8ba91e613c9e7d54",
+    "title": "Ukraine’s push for lethality: More than a battlefield tactic",
+    "link": "https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic",
+    "date": "2026-11-29",
+    "summary": "Ukraine’s military is getting much better at killing Russian soldiers. The effects are far-reaching.",
+    "source": "Lowy Institute - The Interpreter",
+    "source_region": "other",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-11-30T18:27:53.010599+00:00"
   },
   {
     "id": "a5972b0157de6168",
