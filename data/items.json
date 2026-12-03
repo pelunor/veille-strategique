@@ -1,5 +1,181 @@
 [
   {
+    "id": "1d8ce5beefda9cca",
+    "title": "Les pertes de l’armée russe ont doublé en un an, tandis que ses gains territoriaux sont quasi nuls",
+    "link": "https://legrandcontinent.eu/fr/2026/12/03/les-pertes-de-larmee-russe-ont-double-en-un-an-tandis-que-ses-gains-territoriaux-sont-quasi-nuls",
+    "date": "2026-12-03",
+    "summary": "La corrélation entre pertes mensuelles et variation territoriale est négative entre janvier 2025 et novembre 2026 L’article Les pertes de l’armée russe ont doublé en un an, tandis que ses gains territoriaux sont quasi nuls est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:24.170760+00:00"
+  },
+  {
+    "id": "e25062c30783a82d",
+    "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+    "link": "https://reut.rs/3VtvnZv",
+    "date": "2026-12-03",
+    "summary": "Oil prices inched up, rising for a third day on ‌Thursday, as Iranian attacks on tankers in the Gulf increased concerns about supply from the crucial Middle East producing region.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.061424+00:00"
+  },
+  {
+    "id": "81871fa77922f2ca",
+    "title": "AI cyberattacks stir business leaders on who should shoulder the costs",
+    "link": "https://reut.rs/4tFUaGI",
+    "date": "2026-12-03",
+    "summary": "A boom in cyberattacks powered by artificial intelligence has business executives questioning whether the technology companies behind ​powerful AI should bear more responsibility for any financial harm their systems cause in the future.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.075617+00:00"
+  },
+  {
+    "id": "24dc7784e40cf743",
+    "title": "Myanmar's ruler is courted abroad. His air force is leveling hospitals at home.",
+    "link": "https://reut.rs/4tBCADE",
+    "date": "2026-12-03",
+    "summary": "General-turned-president Min Aung Hlaing is shrugging off war crimes allegations and escalating strikes on hospitals and schools that have killed hundreds. His administration is simultaneously being c...",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.085497+00:00"
+  },
+  {
+    "id": "6120bd4b4ffc5ef2",
+    "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
+    "link": "https://reut.rs/4jqDa2q",
+    "date": "2026-12-03",
+    "summary": "Four people were injured when shrapnel from an intercepted missile launched by Yemen's Houthis fell ​on an office tower in the Saudi capital Riyadh early ‌on Thursday, Saudi Civil Defense said, amid escalating fighting between the kingdom and the Iran-aligned group.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.107581+00:00"
+  },
+  {
+    "id": "82d97efe98a39736",
+    "title": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
+    "link": "https://reut.rs/4jmtK80",
+    "date": "2026-12-03",
+    "summary": "A Russian drone strike damaged ​the Ukrainian National Opera building, killing a ‌member of its orchestra and injuring several others, prompting officials to suspend the troupe's activities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.113051+00:00"
+  },
+  {
+    "id": "4f5e6cc72ce93821",
+    "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+    "link": "https://reut.rs/4tBDwrt",
+    "date": "2026-12-03",
+    "summary": "A federal appeals court allowed the US military on Wednesday to move forward with plans to execute Nidal ‌Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal of a lower court decision from earlier in the week.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.117195+00:00"
+  },
+  {
+    "id": "594f8bdf36fe286a",
+    "title": "Amazon Leo to invest nearly $2 billion in Washington to expand satellite production",
+    "link": "https://reut.rs/49wc4lK",
+    "date": "2026-12-03",
+    "summary": "Amazon said on Wednesday its low-Earth orbit satellite internet venture, Amazon Leo, will invest nearly $2 ​billion in Washington state's Puget Sound region ‌to expand satellite production and research facilities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.131660+00:00"
+  },
+  {
+    "id": "35d080a24a66b5cc",
+    "title": "Ocean Winds urges Portugal to launch floating wind auction to meet data centre demand",
+    "link": "https://reut.rs/3Xk06Jd",
+    "date": "2026-12-03",
+    "summary": "Ocean Winds, a top global offshore wind developer, urged Portugal on Wednesday to stop delaying its first floating wind ​auction, saying electrification of the economy and an AI data ‌centre boom will require vast new generation capacity.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.134622+00:00"
+  },
+  {
+    "id": "52ef0c5763e1a422",
+    "title": "US Army to test robots for hauling supplies in the Arctic",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic",
+    "date": "2026-12-03",
+    "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:13.335840+00:00"
+  },
+  {
+    "id": "98031bfa23c87503",
+    "title": "Pathfinding lets Singapore lead on economic security without dividing ASEAN",
+    "link": "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-on-economic-security-without-dividing-asean",
+    "date": "2026-12-03",
+    "summary": "Deeper economic integration in the region may depend less on consensus than on willing members moving first.",
+    "source": "Lowy Institute - The Interpreter",
+    "source_region": "other",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:32.287763+00:00"
+  },
+  {
     "id": "a7578a7a9ef47f8f",
     "title": "Lebanese soldier dies after vehicle runs him over on airport road",
     "link": "https://reut.rs/4twMiHf",
@@ -62,6 +238,1010 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-02T01:19:07.938942+00:00"
+  },
+  {
+    "id": "a36e9a6f040df83c",
+    "title": "Fraude minière en RDC : le cobalt, entre souveraineté affichée et guerre économique",
+    "link": "https://www.portail-ie.fr/univers/enjeux-de-puissances-et-geoeconomie/2026/fraude-miniere-en-rdc-le-cobalt-entre-souverainete-affichee-et-guerre-economique",
+    "date": "2026-12-02",
+    "summary": "Le 2 novembre 2026, la justice congolaise a ouvert des enquêtes pour fraude minière après la saisie de plus de 500 camions et engins, et de milliers de tonnes de […] L’article Fraude minière en RDC : le cobalt, entre souveraineté affichée et guerre économique est apparu en premier sur Portail de l'IE .",
+    "source": "Portail de l'IE",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "intelligence",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:47.729750+00:00"
+  },
+  {
+    "id": "75656f8b9cb57d8f",
+    "title": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur",
+    "link": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur",
+    "date": "2026-12-02",
+    "summary": "En février 2025, Airbus fit savoir que la Direction générale de l’armement [DGA] avait retenu son A321XLR pour développer un nouvel avion de patrouille maritime, appelé à succéder à l’Atlantique 2 de la Marine nationale à l’horizon 2035-40. Et cela aux dépens de la proposition de Dassault Aviation, qui misait sur une adaptation de son...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:55.648886+00:00"
+  },
+  {
+    "id": "fcd9ebbd24a43d9e",
+    "title": "La Marine nationale a créé sa première flottille de drones navals",
+    "link": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals",
+    "date": "2026-12-02",
+    "summary": "Depuis 2024, la Flottille 36F, basée à Hyères [Var] est chargée de mettre en œuvre tous les six drones aériens S-100 Camcopter [ou SERVAL] de la Marine nationale. Pour autant, cela n’en fait pas une «unité de drones» dans la mesure où elle est également dotée d’hélicoptères AS565 Panther. Ce qui n’est pas le cas...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:55.651531+00:00"
+  },
+  {
+    "id": "a33af092a5660d3f",
+    "title": "Le nouveau système israélien de défense aérienne Arrow 4 a réussi ses premiers essais",
+    "link": "https://www.opex360.com/2026/12/02/le-nouveau-systeme-israelien-de-defense-aerienne-arrow-4-a-reussi-ses-premiers-essais",
+    "date": "2026-12-02",
+    "summary": "Développée avec l’appui des États-Unis, la défense aérienne israélienne, rudement mise à l’épreuve dans le cadre du conflit avec l’Iran, repose sur plusieurs systèmes complémentaires pour intercepter tout un éventail de menaces, allant de la roquette à courte portée aux missiles balistiques. En cela, elle est dite «multicouche». Le système Dôme de fer [ou «Iron...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:55.654136+00:00"
+  },
+  {
+    "id": "47b6ce6882276d85",
+    "title": "La Chine est soupçonnée d’avoir testé une arme spatiale en orbite basse",
+    "link": "https://www.opex360.com/2026/12/02/la-chine-est-soupconnee-davoir-teste-une-arme-spatiale-en-orbite-basse",
+    "date": "2026-12-02",
+    "summary": "Le 25 novembre 2019, une fusée Soyouz 2-1V Volga décolla du site de lancement de Plessetsk, à 800 km au nord de Moscou, pour placer, entre autres, le satellite Cosmos-2542 [ou Kosmos-2542] sur une orbite basse. À l’époque, le ministère russe de la Défense avait expliqué que l’objectif de cette mission était de «poursuivre les...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:55.656398+00:00"
+  },
+  {
+    "id": "bf1522778d01a403",
+    "title": "Un an après la doctrine “Donroe” : Les États Unis ont-ils repris pied en Amérique Latine ?",
+    "link": "https://www.institutmontaigne.org/expressions/un-apres-la-doctrine-donroe-les-etats-unis-ont-ils-repris-pied-en-amerique-latine",
+    "date": "2026-12-02",
+    "summary": "Avec sa nouvelle stratégie de défense nationale publiée en décembre 2025, la Maison Blanche inaugurait une nouvelle approche de ses relations vis-à-vis de ses voisins du continent américain. Du nom de “Donroe”, cette doctrine devait s’affirmer comme une mise à jour des rapports établis jusque-là. Alexandre Marc, ancien Chef de la Banque Mondiale sur les questions des conflits, de la fragilité et de la violence, revient sur la première année de cette nouvelle politique étrangère.",
+    "source": "Institut Montaigne",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:57.068664+00:00"
+  },
+  {
+    "id": "e3ceffb5ccbe7b56",
+    "title": "How to ensure European energy security beyond the current crisis",
+    "link": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
+    "date": "2026-12-02",
+    "summary": "EU energy security should rest on markets and pre-committed rules, with any extra national safeguards activated only under a common EU alarm system",
+    "source": "Bruegel",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:01.373521+00:00"
+  },
+  {
+    "id": "453de72addaf8a88",
+    "title": "How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI",
+    "link": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai",
+    "date": "2026-12-02",
+    "summary": "In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the administration to drop the proposal, warning that U.S. suppliers could not easily replace Chinese production. While these optical transceivers are essential to America’s AI data centers, and presently installed in large numbers, the administration clearly believes they pose a vulnerability that the United States cannot afford to ignore.Despite their small size…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:04.885803+00:00"
+  },
+  {
+    "id": "b374e53cacc09d29",
+    "title": "Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal",
+    "link": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal",
+    "date": "2026-12-02",
+    "summary": "A growing smuggling and intelligence controversy has engulfed American politics and industry.On Oct. 29, the New York Times reported allegations of a romantic affair between Jensen Huang, the co-founder and chief executive officer of Nvidia, and Alice Huang (no relation), who is suspected of having ties to Chinese intelligence. Alice Huang is a former executive at Megaspeed, a Singapore-based data center and cloud firm that counted Nvidia among its suppliers.Several elements of the scandal reach far further back than October. Huang was long a proponent of the idea that getting Chinese…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:04.890281+00:00"
+  },
+  {
+    "id": "2e013bb720f2707f",
+    "title": "The Cyber Conflict We See and the One We Miss",
+    "link": "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss",
+    "date": "2026-12-02",
+    "summary": "On Aug. 26, 2026, freezers at a U.S. Army base in Arizona suddenly switched into defrost mode for no apparent reason. The same day, a naval station in Newport, Rhode Island, reported unusual problems with its refrigerator systems. This was just the beginning. In October, a cyber attack hit refrigeration systems in more than 400 French supermarkets. Then, on Nov. 2, 2026, supermarkets across Belgium, Estonia, Finland, Ireland, Luxembourg, the Netherlands, and Sweden reported unexpected rises in refrigerator temperatures.Whether the European and American incidents are connected remains unclear…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:04.893807+00:00"
+  },
+  {
+    "id": "8b56e074b811f9a2",
+    "title": "Telehealth platform LifeStance Health discloses data breach",
+    "link": "https://reut.rs/4ftxZ0z",
+    "date": "2026-12-02",
+    "summary": "Telehealth services provider LifeStance Health said on Wednesday that a ​third party had gained unauthorized access ‌to certain data, adding to a growing list of cyberattacks targeting healthcare firms this year.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.150966+00:00"
+  },
+  {
+    "id": "63f4718edd130e1a",
+    "title": "Germany plans $7 billion space defence package, media report",
+    "link": "https://reut.rs/4jmjWuE",
+    "date": "2026-12-02",
+    "summary": "Germany plans to boost the armed forces' defence capabilities in ​space with a €6.7 billion ($7.3 billion) package ‌to be put to parliament in the coming weeks, a consortium of German media ​reported on Wednesday, citing confidential papers.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.161186+00:00"
+  },
+  {
+    "id": "028a9f63f27f08f5",
+    "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
+    "link": "https://reut.rs/4twUwiu",
+    "date": "2026-12-02",
+    "summary": "Duke Energy has asked regulators to extend the operating life of one of its North Carolina nuclear power plants for another 20 years, ​the company told Reuters on Wednesday, adding to the swelling number of ‌US reactors staying on longer as the country's electricity demand surges to new highs.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.167712+00:00"
+  },
+  {
+    "id": "1e89fb96fbb711bf",
+    "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
+    "link": "https://reut.rs/4tyG1uw",
+    "date": "2026-12-02",
+    "summary": "Iran's armed forces chief of ​staff Ali Abdollahi said on Wednesday ‌that Tehran would target energy infrastructure across the region, including oil terminals, if ​Iran's energy infrastructure was attacked.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.172717+00:00"
+  },
+  {
+    "id": "2aa7a290fbc6ca27",
+    "title": "Nigeria's UTM signs 15-year gas supply, financing deal with PetroChina for LNG project",
+    "link": "https://reut.rs/4jfiL1p",
+    "date": "2026-12-02",
+    "summary": "Nigeria's UTM Offshore said it has signed ​a binding 15-year Heads of Agreement ‌with PetroChina International for the sale of liquefied natural gas from its planned floating ​LNG facility in Nigeria.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.220978+00:00"
+  },
+  {
+    "id": "90c4f7b0cc28c101",
+    "title": "Google to invest $17 billion in new Georgia data center campus",
+    "link": "https://reut.rs/491jrBx",
+    "date": "2026-12-02",
+    "summary": "Alphabet's Google said on Wednesday it plans to invest $17 billion to develop ​a new data center campus in Columbia ‌County, Georgia, as the tech giant expands its infrastructure to meet growing demand for computing capacity.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.225285+00:00"
+  },
+  {
+    "id": "02cc34e3a4a69912",
+    "title": "French bank Bred Banque Populaire hit by cyberattack on December 1",
+    "link": "https://reut.rs/4CDaMCL",
+    "date": "2026-12-02",
+    "summary": "French bank Bred Banque Populaire said ​on Wednesday it was ‌hit by a cyberattack on December 1 but ​that it had not ​identified any financial impact ⁠or fraud operation at ​this stage.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.227428+00:00"
+  },
+  {
+    "id": "3680ccffab775944",
+    "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+    "link": "https://reut.rs/4zVzJqE",
+    "date": "2026-12-02",
+    "summary": "Trump said furnishing Syria ​with military assistance, defense equipment and services would strengthen US security and promote world peace.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.230678+00:00"
+  },
+  {
+    "id": "7e2c89957921390a",
+    "title": "Lorenzo de' Medici's artworks reassembled 500 years after death in Florence exhibition",
+    "link": "https://reut.rs/3VWIfYt",
+    "date": "2026-12-02",
+    "summary": "The personal art collection of the most ​famous ruler of Renaissance Florence, who acted as a patron to Michelangelo, Leonardo da Vinci and Botticelli, has ‌been reassembled and put on display more than 500 years after his death.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.235337+00:00"
+  },
+  {
+    "id": "f697a1d0ebedd292",
+    "title": "Halliburton picks insider Slocum to succeed Miller as CEO",
+    "link": "https://reut.rs/4zUYm6I",
+    "date": "2026-12-02",
+    "summary": "Oilfield services provider ​Halliburton said on Wednesday Chief Operating Officer Shannon Slocum will succeed longtime CEO Jeff ‌Miller, turning to an insider to steer the company through volatile oil prices and uncertainty in the Middle East.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.237807+00:00"
+  },
+  {
+    "id": "4ceff5fc95800af5",
+    "title": "Trump to sign energy permitting bill on Thursday, White House official says",
+    "link": "https://reut.rs/48PHt2m",
+    "date": "2026-12-02",
+    "summary": "President Donald Trump on Thursday will sign a major energy ​permitting bill that aims to speed ‌approvals for power plants, transmission lines, data centers and other major infrastructure projects that ​passed in the House at ​the Interior Department, a White House ⁠official said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.254652+00:00"
+  },
+  {
+    "id": "aaf9924473c166c2",
+    "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+    "link": "https://reut.rs/3VoOSCs",
+    "date": "2026-12-02",
+    "summary": "An unidentified projectile struck a liquefied ​natural gas tanker ​as it sailed outbound through ⁠the Strait of ​Hormuz, the United Kingdom ​Maritime Trade Operations (UKMTO) said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.265455+00:00"
+  },
+  {
+    "id": "85749d6ad1a9ce05",
+    "title": "EU countries, European Parliament strike deal to revise power grid rules",
+    "link": "https://reut.rs/4jicmkA",
+    "date": "2026-12-02",
+    "summary": "EU countries and the European Parliament agreed on a deal on Wednesday ​to revise the trans-European energy infrastructure regulation, which ‌will force grid operators to spend part of their congestion income on infrastructure updates, according to the co-legislators' statements.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.272176+00:00"
+  },
+  {
+    "id": "967844608d4c804b",
+    "title": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center",
+    "link": "https://reut.rs/4AsdnhG",
+    "date": "2026-12-02",
+    "summary": "Power producer Vistra , US shale producer Diamondback Energy and KKR-backed Helix Digital Infrastructure have ​formed a joint venture to build a ‌power project in West Texas for an AI data center campus, the companies said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.280312+00:00"
+  },
+  {
+    "id": "b956136fd37b855a",
+    "title": "China's military says it conducted combat readiness air patrols over East China Sea",
+    "link": "https://reut.rs/3VmE7kh",
+    "date": "2026-12-02",
+    "summary": "China's military said on ​Wednesday its air units had recently conducted ‌combat readiness patrols over the East China Sea in response to what it called Japanese \"provocations.\"",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.288558+00:00"
+  },
+  {
+    "id": "0f4821e775a777d6",
+    "title": "Israel says tests of new Arrow-4 missile defence system a success",
+    "link": "https://reut.rs/4jwy3xF",
+    "date": "2026-12-02",
+    "summary": "Israel's defence ministry said on Wednesday it had successfully tested its new ​Arrow-4 missile defence system and was working to accelerate the ‌process with the aim of serial production.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.294384+00:00"
+  },
+  {
+    "id": "ac9c6cc67e552be9",
+    "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+    "link": "https://reut.rs/3Vqb4MK",
+    "date": "2026-12-02",
+    "summary": "Speaking before a meeting of NATO foreign ministers in Brussels, US Secretary of State Marco Rubio said there were \"alarming\" signs that the war could \"metastasize\" and spread to other countries.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.316305+00:00"
+  },
+  {
+    "id": "21f0e2a3a081cc25",
+    "title": "TotalEnergies buys Enerparc's solar assets to expand German power business",
+    "link": "https://reut.rs/4B4Gt6i",
+    "date": "2026-12-02",
+    "summary": "French oil major TotalEnergies said ​on Wednesday it had bought ‌insolvent German solar firm Enerparc's solar assets, including 2 gigawatts of operating ​assets and 5 GW ​of those in development.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.330507+00:00"
+  },
+  {
+    "id": "64579ac0711b7be4",
+    "title": "COMMENTARY: Dutch zinc smelter halt deepens Western supply strain",
+    "link": "https://reut.rs/4jy3hEK",
+    "date": "2026-12-02",
+    "summary": "Zinc isn't on the European Union's list of critical minerals but maybe it should be after Nyrstar's announcement it will halt production of the galvanising metal at its Budel smelter in the Netherlands.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.347819+00:00"
+  },
+  {
+    "id": "b787552a3b252bfa",
+    "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+    "link": "https://reut.rs/4jP90Hh",
+    "date": "2026-12-02",
+    "summary": "The tanker had entered a prohibited area with ‌its identification and navigation systems switched off, Iran's navy said, according to state media.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.356209+00:00"
+  },
+  {
+    "id": "f8da006f08ebc8f1",
+    "title": "South African rand slips as oil rebounds and gold softens",
+    "link": "https://reut.rs/4jfINSd",
+    "date": "2026-12-02",
+    "summary": "The South African rand slipped in early trade on Wednesday, pressured by a rebound in ​oil prices, while softer prices for gold, ‌a key export, further weighed on the currency as investors awaited US jobs data for fresh policy signals.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.375849+00:00"
+  },
+  {
+    "id": "50f599dd29e2886a",
+    "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces",
+    "link": "https://reut.rs/3VrucK5",
+    "date": "2026-12-02",
+    "summary": "Pakistan's military-backed plan to split up its four provinces and usher in a move that would give the generals greater control over politics and the budget increasingly relies on its most bitter foe, jailed former Prime Minister Imran Khan, according to five government insiders ​and Khan's allies.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.378330+00:00"
+  },
+  {
+    "id": "8c2a4fd89acebfe1",
+    "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+    "link": "https://reut.rs/4jgJkTP",
+    "date": "2026-12-02",
+    "summary": "Thales Alenia Space, a joint venture of Thales and Leonardo , and US group ​Cisco have partnered to develop infrastructure for processing ‌data in orbit using artificial intelligence, the companies announced on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.382145+00:00"
+  },
+  {
+    "id": "f03aa31fb31a174e",
+    "title": "Takeaways from North Korean leader Kim's first state visit in China",
+    "link": "https://reut.rs/4jvYT99",
+    "date": "2026-12-02",
+    "summary": "China treated Kim ‌to a 21-gun salute, military band and honour guard.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.392905+00:00"
+  },
+  {
+    "id": "3643dcc9296167b9",
+    "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+    "link": "https://reut.rs/3Vp9Z7F",
+    "date": "2026-12-02",
+    "summary": "US Secretary of State Marco Rubio will face tough questions when he meets allies in Brussels.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.403127+00:00"
+  },
+  {
+    "id": "d71c4bb19daae074",
+    "title": "South Korea to introduce public AI service on December 15, minister says",
+    "link": "https://reut.rs/3VlcmZq",
+    "date": "2026-12-02",
+    "summary": "South Korea will launch a government-led artificial intelligence service for the public on December ​15, Minister of Science and ICT Bae ‌Kyung-hoon said, as the country seeks to become an AI leader while protecting national data.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.426396+00:00"
+  },
+  {
+    "id": "3bb787191362f5de",
+    "title": "Indian shares drop as high crude, US yields dampen sentiment",
+    "link": "https://reut.rs/3V5Gs33",
+    "date": "2026-12-02",
+    "summary": "Indian shares fell early on Wednesday as rising oil prices and US Treasury ​yields stoked caution, while November's sharp rally and a recovery in ‌global AI-heavy markets tempered foreign inflows.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.428420+00:00"
+  },
+  {
+    "id": "bbc26426f47c55ca",
+    "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+    "link": "https://reut.rs/4jvu8RP",
+    "date": "2026-12-02",
+    "summary": "Oil prices extended gains on Wednesday after jumping more than $4 a barrel in the previous session as ​attacks on shipping in the Strait of Hormuz stoked supply concerns.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.438720+00:00"
+  },
+  {
+    "id": "aaeebbdb4ec3cba7",
+    "title": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports",
+    "link": "https://reut.rs/49yQe0Q",
+    "date": "2026-12-02",
+    "summary": "OpenAI is in talks with SB Energy to install ​about 300 megawatts of the AI company’s ‌custom-designed Jalapeno chips in a data center it will lease from the SoftBank-backed company, The Information ​reported Tuesday, citing people familiar with ​the conversations.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.441703+00:00"
+  },
+  {
+    "id": "684a5abe78c9fff5",
+    "title": "UK sets up new command centre to boost homeland defence",
+    "link": "https://reut.rs/4jdQubx",
+    "date": "2026-12-02",
+    "summary": "Britain launched a new military command centre on Wednesday aimed at better coordinating ​the armed forces' response to rising ‌hybrid threats directed at the country.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.467983+00:00"
+  },
+  {
+    "id": "c1147ba29a48ea39",
+    "title": "US LNG investor MidOcean spends almost $3 bln in Santos share buying",
+    "link": "https://reut.rs/4jukVco",
+    "date": "2026-12-02",
+    "summary": "MidOcean Energy, a Saudi Arabian- and US-backed LNG investor, said on Wednesday it bought a 13.05% ​stake in Santos for about A$4.4 billion ($2.93 billion), becoming the firm's largest shareholder and raising questions about its takeover intentions.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.473617+00:00"
+  },
+  {
+    "id": "5fefb0327b6af2db",
+    "title": "US House passes landmark energy permitting bill",
+    "link": "https://reut.rs/4jktKFu",
+    "date": "2026-12-02",
+    "summary": "The US House of Representatives ​on Tuesday passed ‌a major energy permitting bill to speed ​approvals for ​power plants, transmission lines, ⁠data centers ​and other major infrastructure ​projects, capping a four-year effort by Congress ​to ease ​bottlenecks blamed for rising energy ‌costs.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.478051+00:00"
+  },
+  {
+    "id": "4329aa2c6b7a982e",
+    "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+    "link": "https://reut.rs/4twMWo0",
+    "date": "2026-12-02",
+    "summary": "A group of parents sued Alphabet’s Google on Tuesday, saying the company’s policies for its classroom products are designed to force students to use ​its AI chatbot Gemini and give Google a leg up in the ‌AI arms race.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.482244+00:00"
+  },
+  {
+    "id": "b7df3103c3e8a537",
+    "title": "US Commerce Secretary Lutnick refuses to testify at Senate committee, Republican senator says",
+    "link": "https://reut.rs/4zS81eb",
+    "date": "2026-12-02",
+    "summary": "US Commerce Secretary Howard Lutnick is refusing to appear before the Senate Banking Committee to testify ​about national security concerns related to Nvidia and ‌US export controls on advanced AI chips to China, Republican Senator John Kennedy of Louisiana said on Tuesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.488647+00:00"
+  },
+  {
+    "id": "df3e7386dff0a7ce",
+    "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+    "link": "https://reut.rs/3VtnqDA",
+    "date": "2026-12-02",
+    "summary": "Marvell Technology ​raised its fiscal 2028 revenue forecast by more than $2 billion, driven by strong ‌demand for its AI data-center connectivity products, but its shares fell 6% in extended trading on concerns over its pending acquisition of Lumentum.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:11.493280+00:00"
+  },
+  {
+    "id": "7346234a316e8986",
+    "title": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+    "link": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
+    "date": "2026-12-02",
+    "summary": "In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an “immediate threat” to encryption currently in use.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:14.451852+00:00"
+  },
+  {
+    "id": "dc08072896cff9ac",
+    "title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+    "link": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training",
+    "date": "2026-12-02",
+    "summary": "Skyral co-founder Naomi Hulme told Breaking Defense the company’s realistic simulations should be ready to go by spring.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:14.453210+00:00"
+  },
+  {
+    "id": "ef7cf33327dca542",
+    "title": "Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries",
+    "link": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries",
+    "date": "2026-12-02",
+    "summary": "The announcements come as Morocco and Israel have become increasingly close partners in the wake of Morocco joining the Abraham Accords in 2020.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:14.454539+00:00"
+  },
+  {
+    "id": "844b8d9a55839333",
+    "title": "China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns",
+    "link": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns",
+    "date": "2026-12-02",
+    "summary": "The 2028 threat “might get delayed,” Taiwanese Deputy Minister for Foreign Affairs Chen Ming-chi told Breaking Defense, “but still … the danger is there.”",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:14.456144+00:00"
+  },
+  {
+    "id": "5945351c26900f6f",
+    "title": "What will missile defense look like in 2046?",
+    "link": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046",
+    "date": "2026-12-02",
+    "summary": "The Breaking Defense roundtable ends with a simple but extremely difficult question to answer.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:14.458825+00:00"
+  },
+  {
+    "id": "e20b1bb63fc5f5d2",
+    "title": "SASC Sends Cao, Toti, Breckenridge Nominations to Full Senate",
+    "link": "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate",
+    "date": "2026-12-02",
+    "summary": "The nominees for the Navy’s top three civilian leadership positions have made it past the Senate Armed Services Committee for a vote in the full Senate, USNI News has learned. Acting Secretary of the Navy Hung Cao, Navy Undersecretary nominee Bill Toti and assistant secretary of the Navy for research, development and acquisition nominee Richard Breckenridge cleared the committee earlier this week. The nomination of Breckenridge, a retired three-star Navy admiral, was included as part of a bill introduced Tuesday that included more than 100 nominees that are expected to be approved en bloc by…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:15.755869+00:00"
+  },
+  {
+    "id": "8a3c309413b40af0",
+    "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+    "link": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+    "date": "2026-12-02",
+    "summary": "European Union naval forces intercepted a suspected Russian shadow fleet tanker on Monday in the Arabian Sea for the first time. Spanish Navy frigate ESPS Santa María (F81) of the European Union Naval Force Atalanta conducted a flag verification boarding of Mozambique-flagged tanker MT Soufia 1 (IMO 9273052) on suspicions that the vessel was without nationality, reads a news release from the EU naval force. Soufia 1 was on the EU vessels sanctioned list and is suspected of being linked to the Russian shadow fleet. The naval force conducts anti-piracy operations in the north west Indian Ocean.…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:15.759962+00:00"
+  },
+  {
+    "id": "5cfd0115cc2f8e8d",
+    "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
+    "link": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
+    "date": "2026-12-02",
+    "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)? The Army’s LRHW — also known as Dark Eagle — with a reported range of 1,725 miles, consists of a ground-launched missile equipped with a hypersonic glide body and associated transport, support, and fire control equipment. The LRHW is intended to provide the Army with a long-range, conventional precision strike capability against time-sensitive and heavily defended targets. Download the…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:15.763874+00:00"
+  },
+  {
+    "id": "af915b5e4f6661a1",
+    "title": "The Saudi Nuclear Deal Makes Solving the Iranian Nuclear Challenge Much Harder",
+    "link": "https://www.armscontrol.org/blog/2026-12-02/saudi-nuclear-deal-makes-solving-iranian-nuclear-challenge-much-harder",
+    "date": "2026-12-02",
+    "summary": "The Saudi Nuclear Deal Makes Solving the Iranian Nuclear Challenge Much Harder Arms Control Now Blog Kelsey Davenport The United States is facing a myriad of challenges when it comes to Iran’s nuclear program: debate over weaponization is on the rise in Tehran, Iranian officials have little reason to trust the United States to negotiate a deal in good faith, and it is unclear how quickly Iran could weaponize, given uncertainties over how much of the nuclear program survived U.S. and Israeli strikes. But the challenge of preventing a nuclear-armed Iran could become even more difficult next…",
+    "source": "Arms Control Association",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:18.107787+00:00"
+  },
+  {
+    "id": "c0bbe1d267e9b5f4",
+    "title": "Experts react: How the just-passed BAAJA permitting bill will change US energy",
+    "link": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy",
+    "date": "2026-12-02",
+    "summary": "Atlantic Council experts shed light on the Bipartisan American Affordability and Jobs Act, which is intended to speed up energy infrastructure projects.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:27.388459+00:00"
+  },
+  {
+    "id": "bf9e29586c818868",
+    "title": "Advancing electricity abundance for US AI leadership",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership",
+    "date": "2026-12-02",
+    "summary": "US leadership in AI depends on building an electricity system that can scale quickly, price power fairly, make data center demand flexible, win community consent, and offer allies a credible model to compete with China's.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:27.392108+00:00"
+  },
+  {
+    "id": "208c470f2a500c23",
+    "title": "US-Europe Relations: The LNG Edition",
+    "link": "https://cepa.org/article/us-europe-relations-the-lng-edition",
+    "date": "2026-12-02",
+    "summary": "Poland’s growing role in processing and distributing liquified natural gas (LNG) could bind the US more closely to Central Europe long after today’s political leaders have gone.",
+    "source": "CEPA (Center for European Policy Analysis)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:28.702418+00:00"
+  },
+  {
+    "id": "8ddb6637a3e2465a",
+    "title": "Two Fleets, One Market: The Shared Infrastructure Behind the Russian and Iranian Shadow Fleets",
+    "link": "https://icds.ee/en/two-fleets-one-market-the-shared-infrastructure-behind-the-russian-and-iranian-shadow-fleets",
+    "date": "2026-12-02",
+    "summary": "Maritime sanctions have forced targeted oil exporters to rely on fleets that operate outside ordinary channels.",
+    "source": "ICDS (Estonia)",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:31.005217+00:00"
+  },
+  {
+    "id": "a68397b6827a5178",
+    "title": "Moscow’s scorched-orbit option",
+    "link": "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option",
+    "date": "2026-12-02",
+    "summary": "A new study shows how a nuclear blast in low orbit would devastate the satellites the West depends on most.",
+    "source": "Lowy Institute - The Interpreter",
+    "source_region": "other",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:32.290405+00:00"
+  },
+  {
+    "id": "784a761b5308b91a",
+    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+    "link": "https://therecord.media/spyware-pegasus-poland-israel",
+    "date": "2026-12-02",
+    "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:33.480449+00:00"
+  },
+  {
+    "id": "10a8449d6c6775aa",
+    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+    "link": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "date": "2026-12-02",
+    "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:33.483877+00:00"
+  },
+  {
+    "id": "96077c624a785662",
+    "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+    "link": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+    "date": "2026-12-02",
+    "summary": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:20:33.485986+00:00"
   },
   {
     "id": "2a113379150aef8b",
@@ -1359,6 +2539,40 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-02T01:19:26.955187+00:00"
+  },
+  {
+    "id": "4aceefd8b4935b8e",
+    "title": "The OSINT Newsletter - Issue #133",
+    "link": "https://osintnewsletter.com/p/133",
+    "date": "2026-12-01",
+    "summary": "OSINT Tool Tuesday: Anna’s Archive",
+    "source": "The OSINT Newsletter",
+    "source_region": "other",
+    "subject_region": "other",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [
+      "intelligence"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:44.356585+00:00"
+  },
+  {
+    "id": "e3d1efe5ce746e9d",
+    "title": "Algérie–États-Unis : un rapprochement stratégique à l’épreuve du non-alignement",
+    "link": "https://www.iris-france.org/algerie-etats-unis-un-rapprochement-strategique-a-lepreuve-du-non-alignement",
+    "date": "2026-12-01",
+    "summary": "Relativement discrète, la relation entre l’Algérie et les États-Unis connaît depuis quelques années une évolution significative. Historiquement structurée autour de quelques dossiers prioritaires – coopération sécuritaire, lutte contre le terrorisme, hydrocarbures et dialogue diplomatique – elle semble désormais s’élargir à de nouveaux secteurs et devenir potentiellement plus stratégique : défense, investissements, ressources minières, agriculture, innovation, infrastructures et, plus largement, stabilité du Sahel. La relation algéro-américaine semble ainsi devenir progressivement…",
+    "source": "IRIS",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-03T06:19:52.943670+00:00"
   },
   {
     "id": "bc12093e48b860fb",
