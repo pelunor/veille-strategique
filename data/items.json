@@ -1,5 +1,286 @@
 [
   {
+    "id": "11a8798b157cebb5",
+    "title": "L’armée de Terre va réactiver le 43e Régiment d’Infanterie pour soutenir l’état-major du 1er Corps d’armée",
+    "link": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee",
+    "date": "2026-12-05",
+    "summary": "Chargé de soutenir les différents états-majors tenant garnison à Lille, comme celui du Corps de réaction rapide – France [CRR-fr, devenu depuis le 1er Corps d’armée] ou encore celui du Commandement de la force terrestre [CFT, désormais CFOT, pour Commandement de la force et des opérations terrestres], le 43e Régiment d’Infanterie [RI] n’échappa à la...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.926757+00:00"
+  },
+  {
+    "id": "c3be433612aa58ce",
+    "title": "Arquus et Michelin ont l’intention de développer un châssis pour le futur char CAPINT, successeur du Leclerc",
+    "link": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc",
+    "date": "2026-12-05",
+    "summary": "Étant donné que Berlin a décidé de développer, sans attendre, le successeur du Leopard 2, le char franco-allemand sur lequel devait reposer le Système principal de combat terrestre [MGCS – Main Ground Combat System] ne verra pas le jour de sitôt. Ce qui met ainsi l’armée de Terre en difficulté, le Leclerc devant être retiré...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.929814+00:00"
+  },
+  {
+    "id": "2dbe9c0c1dbe2b9a",
+    "title": "La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse",
+    "link": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse",
+    "date": "2026-12-05",
+    "summary": "Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Trump en mai 2025, vise à développer un système de défense antimissile comprenant un réseau de capteurs et de satellites pour détecter et...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.931876+00:00"
+  },
+  {
+    "id": "8291375d8ee877ec",
+    "title": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires",
+    "link": "https://reut.rs/4tEgOz3",
+    "date": "2026-12-05",
+    "summary": "A US F-16 pilot has been rescued after his plane went down in the Strait of Hormuz, but it's not clear if he was shot down or by whom. Gambia goes to the polls today, after protests over a lack of jobs that has pushed many young people to risk dangerous small boat journeys to Europe. And a Reuters investigation takes us inside the fight against the world's most dangerous wildfires.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.618521+00:00"
+  },
+  {
+    "id": "841ff621dc2c83b6",
+    "title": "VIDEO: Why the NSA and Big Tech are pushing for new encryption, and fast",
+    "link": "https://reut.rs/4jw52lv",
+    "date": "2026-12-05",
+    "summary": "Cybersecurity correspondent Raphael Satter explains how the math that protects your passwords, payments and messages may need an urgent upgrade, as the US National Security Agency and tech giants including Google, Apple and OpenAI warn that new discoveries by AI companies pose \"a significant threat.\"",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.625569+00:00"
+  },
+  {
+    "id": "04e5277707f9747e",
+    "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+    "link": "https://reut.rs/4BfawbQ",
+    "date": "2026-12-05",
+    "summary": "The head of Britain's MI6 spy agency warned on Saturday of the \"potentially catastrophic risks\" AI posed and called for cooperation between the West ​and China to ensure humans remain in control of the fast-evolving technology.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.632309+00:00"
+  },
+  {
+    "id": "ca87c114741591c2",
+    "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
+    "link": "https://reut.rs/3VFbnTY",
+    "date": "2026-12-05",
+    "summary": "The construction of a part of QatarEnergy's ​North Field gas expansion project will be delayed because shipping ‌disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.648603+00:00"
+  },
+  {
+    "id": "b38fe3655e662165",
+    "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+    "link": "https://reut.rs/4CHMEyR",
+    "date": "2026-12-05",
+    "summary": "Iran's military headquarters ‌said on Saturday that a US F-16 fighter jet that crashed near ​the Strait of Hormuz on ​Friday was mistakenly shot down ⁠by another US F-16.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.654856+00:00"
+  },
+  {
+    "id": "146156f0336c5dca",
+    "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+    "link": "https://reut.rs/4jmO2j3",
+    "date": "2026-12-05",
+    "summary": "The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood, Texas, 17 years ago in ​the deadliest shooting rampage on a US military base.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.662644+00:00"
+  },
+  {
+    "id": "6bd95b394ecac8c5",
+    "title": "PODCAST: 'Airstrikes every day': life inside Eastern Myanmar",
+    "link": "https://reut.rs/4Be3OCI",
+    "date": "2026-12-05",
+    "summary": "Tracking Myanmar's bombs as its military courts the world",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.663346+00:00"
+  },
+  {
+    "id": "577091c74a0d1d88",
+    "title": "Trump touts US industrial revival at defense forum",
+    "link": "https://reut.rs/3VtmcbH",
+    "date": "2026-12-05",
+    "summary": "US President ​Donald Trump on Friday traveled to the Ronald Reagan Presidential Library, a symbolic venue for a muscular defense ‌policy, to promote what he called a \"revival\" of American military and industrial power.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.675056+00:00"
+  },
+  {
+    "id": "800e2b58be2675db",
+    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+    "link": "https://reut.rs/4COvT5s",
+    "date": "2026-12-05",
+    "summary": "Web browser makers Google and Mozilla announced on Friday ​they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security ‌Agency that unspecified AI-driven discoveries posed a \"significant threat\" to encryption.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.693887+00:00"
+  },
+  {
+    "id": "e0b580c52e69f827",
+    "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
+    "link": "https://reut.rs/4fMDSpw",
+    "date": "2026-12-05",
+    "summary": "The Saudi-led coalition fighting Yemen's ‌Houthis said early Saturday it intercepted and destroyed a ballistic missile launched by the ​Iran-aligned group towards the Riyadh region.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.701667+00:00"
+  },
+  {
+    "id": "5043c84da3c440fb",
+    "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
+    "link": "https://reut.rs/4jvl9Qf",
+    "date": "2026-12-05",
+    "summary": "An F-16 jet fighter went down near the Strait of Hormuz on Friday ​and the pilot was rescued by an American drone boat, the ‌Wall Street Journal and other media reported, and President Donald Trump said the pilot was \"in great shape.\"",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.708449+00:00"
+  },
+  {
+    "id": "b5af1d27c8a9f4bf",
+    "title": "Militants take hostages at Barrick mining project in Pakistan",
+    "link": "https://reut.rs/4ArdARV",
+    "date": "2026-12-05",
+    "summary": "Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Pakistan's Balochistan province and took several people hostage, including foreign nationals, the province's chief ​minister, Sarfraz Bugti, said on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.720832+00:00"
+  },
+  {
+    "id": "fa2b2673a36f0bd3",
+    "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+    "link": "https://reut.rs/4jiPOlc",
+    "date": "2026-12-05",
+    "summary": "Hackers tied to China are suspected of using advanced AI tools to breach computer systems at several US government agencies, including sensitive networks ​used by the CIA and FBI, the New York Times reported on ‌Friday, citing US officials.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.727130+00:00"
+  },
+  {
+    "id": "893dd24b3ec7c0a1",
+    "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+    "link": "https://reut.rs/4jxuoiW",
+    "date": "2026-12-05",
+    "summary": "Hackers tied to China are suspected of using advanced AI tools to breach computer systems at several US government agencies, including sensitive networks ​used by the CIA and FBI, the New York Times reported on ‌Friday, citing US officials.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.731365+00:00"
+  },
+  {
     "id": "6fb71f1c37de1c02",
     "title": "« Zapad, l’heure des guerriers » : la fiction militaire pour penser la haute intensité",
     "link": "https://www.portail-ie.fr/univers/defense-industrie-de-larmement-et-renseignement/2026/zapad-lheure-des-guerriers-la-fiction-militaire-pour-penser-la-haute-intensite",
@@ -369,6 +650,687 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-04T14:23:00.441452+00:00"
+  },
+  {
+    "id": "8f99b123b644d3a9",
+    "title": "À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine",
+    "link": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine",
+    "date": "2026-12-04",
+    "summary": "Du 28 novembre au 4 décembre, la revue a recensé 13 actions hostiles contre l'Europe L’article À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:10.891640+00:00"
+  },
+  {
+    "id": "4be8b34dc76bff7f",
+    "title": "Ukraine, Europe, Russie : vers une nouvelle fracture durable du continent ?",
+    "link": "https://www.iris-france.org/ukraine-europe-russie-vers-une-nouvelle-fracture-durable-du-continent",
+    "date": "2026-12-04",
+    "summary": "La guerre en Ukraine a profondément transformé l’architecture de sécurité européenne et ouvert une période d’incertitude stratégique. Après plus de quatre années d’un conflit devenu une guerre d’attrition à l’issue incertaine, et alors que les relations entre la Russie et l’Occident semblent durablement dégradées, se dirige-t-on vers une « coréanisation » du conflit avec une ligne de front figée, mais non résolue ? Quel avenir pour les relations entre Moscou et les capitales européennes dans l’hypothèse d’un après-Poutine ? Derrière la guerre se dessinent également des ambitions concurrentes…",
+    "source": "IRIS",
+    "source_region": "fr",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:37.984975+00:00"
+  },
+  {
+    "id": "d5ba4d56857b883a",
+    "title": "Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG",
+    "link": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng",
+    "date": "2026-12-04",
+    "summary": "Estimant que «la sécurité ne s’arrête pas à ses frontières» et qu’il est nécessaire de «rester solidaire avec ses alliés», le Luxembourg prévoit de porter son effort de défense à 2,1 % de son PIB en 2027, ce qui représente environ 1,4 milliard d’euros. «Dans un monde en proie à des tensions croissantes qui remettent...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.933804+00:00"
+  },
+  {
+    "id": "eb709d262fbb5c3a",
+    "title": "Le projet de développer un missile balistique sol-sol de 2 500 km de portée pour l’armée de Terre ne fait pas l’unanimité",
+    "link": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite",
+    "date": "2026-12-04",
+    "summary": "En juillet 2024, la France, l’Allemagne, l’Italie et la Pologne lancèrent l’initiative ELSA [European Long Strike Approach] afin de développer des capacités de frappe conventionnelle à très longue portée. Le Royaume-Uni et la Suède y adhérèrent quelques semaines plus tard. Seulement, moins d’un an après, dans le cadre du traité de Trinity House, signé en...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.936159+00:00"
+  },
+  {
+    "id": "93bfb965107e67e8",
+    "title": "La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates",
+    "link": "https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates",
+    "date": "2026-12-04",
+    "summary": "En juin 2022, jugeant leur disponibilité insuffisante au regard des sommes dépensées pour assurer leur maintien en condition opérationnelle [MCO], le ministère norvégien de la Défense décida de retirer prématurément du service ses quatorze hélicoptères NH90 NFH [Nato Frigate Helicopter], construits par Leonardo, associé à Airbus Helicopters et à Fokker au sein du consortium NHIndustries...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:40.938507+00:00"
+  },
+  {
+    "id": "a41790e8efa02fcf",
+    "title": "Bridges, Blockades, and (Political) Banishment",
+    "link": "https://warontherocks.com/bridges-blockades-and-political-banishment",
+    "date": "2026-12-04",
+    "summary": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranAs the United States tries to squeeze Iran economically, Iran has been escalating in the Strait of Hormuz, increasing attacks on shipping and strikes against targets in Bahrain and Kuwait. Oil shipments are getting through the strait with U.S. military assistance but at a high cost. Iran is trying to demonstrate that it will not accept an indefinite period of “no war, no peace” and economic…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:51.453964+00:00"
+  },
+  {
+    "id": "813c9dc075a90f28",
+    "title": "Sabotage Against Critical Infrastructure: Signs of “Threshold Terrorism” in Germany",
+    "link": "https://jamestown.org/sabotage-against-critical-infrastructure-signs-of-threshold-terrorism-in-germany",
+    "date": "2026-12-04",
+    "summary": "Executive Summary: On September 1, German police announced the discovery of twenty “unconventional explosive and incendiary devices” near the Jänschwalde coal-fired power plant in Brandenburg. Several devices caused short circuits on high-voltage lines, although a larger blackout was avoided (Die Welt, September 2). A day later, attackers targeted power infrastructure in Bergheim, North Rhine-Westphalia, near […]",
+    "source": "Jamestown Foundation (China Brief)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:56.073748+00:00"
+  },
+  {
+    "id": "97fc55de8959bbf6",
+    "title": "BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency",
+    "link": "https://jamestown.org/blas-naval-wing-potential-turning-point-in-the-balochistan-insurgency",
+    "date": "2026-12-04",
+    "summary": "Executive Summary: On April 12, three security personnel were reportedly killed when a patrol boat came under fire off Jiwani, near Gwadar, Pakistan (Pakistan Today, April 13). The Baloch Liberation Army (BLA) claimed responsibility, released footage, and announced the launch of its new maritime unit, the Hammal Maritime Defense Force (HMDF) (The Balochistan Post, April […]",
+    "source": "Jamestown Foundation (China Brief)",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:56.076165+00:00"
+  },
+  {
+    "id": "0db44fc17ad16495",
+    "title": "New Skills Form Basis of PLA’s Revised Pre-service Training",
+    "link": "https://jamestown.org/new-skills-form-basis-of-plas-revised-pre-service-training",
+    "date": "2026-12-04",
+    "summary": "Executive Summary: In September, a People’s Liberation Army Air Force (PLAAF) unit under the Eastern Theater Command (ETC) held a program for new platoon leader (排长) that signaled an update to its pre-service training (展岗前集训). The program consisted of cadet visits to People’s Liberation Army (PLA) bases, equipment training, lessons on military conduct and discipline, […]",
+    "source": "Jamestown Foundation (China Brief)",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:56.081115+00:00"
+  },
+  {
+    "id": "49fff63dc07b5f84",
+    "title": "Beijing to Host Telecoms Conference, Taiwan Fears Sidelining",
+    "link": "https://jamestown.org/beijing-to-host-telecoms-conference-taiwan-fears-sidelining",
+    "date": "2026-12-04",
+    "summary": "Executive Summary: Chunghwa Telecom (中華電信), Taiwan’s largest telecommunications operator, hopes to raise New Taiwan dollar (NTD) 20–30 billion ($600–900 million) for a constellation of 48–64 low-earth orbit (LEO) satellites, following the model of Taiwan’s submarine-cable consortia (CNA, October 28). [1] Its chairman, Alex C.C. Chien (簡志誠), said on October 28 that the plan has no partners […]",
+    "source": "Jamestown Foundation (China Brief)",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:56.086521+00:00"
+  },
+  {
+    "id": "6a67efbe3447e3fb",
+    "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
+    "link": "https://reut.rs/4jBpLog",
+    "date": "2026-12-04",
+    "summary": "Hackers tied to ​China were ‌likely behind several recent ​intrusions into ​US government computer ⁠systems, ​including sensitive CIA ​and FBI networks, using an ​advanced ​AI hacking tool, The ‌New ⁠York Times reported on Friday, ​citing ​US ⁠officials.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.735500+00:00"
+  },
+  {
+    "id": "070d5d66f438a63d",
+    "title": "Italy working to meet year-end deadline for quantum-safe migration strategy, sources say",
+    "link": "https://reut.rs/4jXpNrG",
+    "date": "2026-12-04",
+    "summary": "Italy is working to meet an end-2026 deadline set by the European Union to strengthen the country's ​cyber defences against any future quantum-powered attacks, two officials briefed ‌on the matter said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.741451+00:00"
+  },
+  {
+    "id": "aed0e471e54b409d",
+    "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
+    "link": "https://reut.rs/3Vuh9rx",
+    "date": "2026-12-04",
+    "summary": "Brazil's trade surplus rose 33% year-on-year in ​November, official data showed on Friday, ‌as higher global oil prices boosted the country's exports for another month amid the US-Israeli war ​against Iran.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.749200+00:00"
+  },
+  {
+    "id": "7cbe280c55ccbcd4",
+    "title": "Canada's Kanata plans national interest bid for LNG terminal",
+    "link": "https://reut.rs/4jvW47M",
+    "date": "2026-12-04",
+    "summary": "Kanata Clean Power & Climate Technologies said on Friday it plans ​to ask Canada's Major Projects Office ‌to consider its proposed liquefied natural gas export terminal near Prince Rupert, British ​Columbia, as a project of ​national interest.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.751510+00:00"
+  },
+  {
+    "id": "33f9aad2bfc54709",
+    "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+    "link": "https://reut.rs/4D0nLPp",
+    "date": "2026-12-04",
+    "summary": "The US Supreme Court cleared the way on Friday for the scheduled military execution of Nidal Hasan, the former Army ​major convicted of killing 13 people at Fort Hood in Texas in 2009, rebuffing his request to postpone his death by firing squad while he mounted a challenge to his ‌conviction and sentence.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.756268+00:00"
+  },
+  {
+    "id": "1f3ad5908c246571",
+    "title": "Japan's Daiichi Life to deploy Anthropic's Mythos for cyber defence, Nikkei reports",
+    "link": "https://reut.rs/4A85e0x",
+    "date": "2026-12-04",
+    "summary": "Japanese insurer Daiichi Life Group will start using Anthropic's Claude Mythos as ​early as February 2027 to preempt ‌cyberattacks that could compromise sensitive personal data, the Nikkei newspaper reported on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.763529+00:00"
+  },
+  {
+    "id": "4e43c6755d20abd3",
+    "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
+    "link": "https://reut.rs/49kiynX",
+    "date": "2026-12-04",
+    "summary": "Germany's military chief on Friday described the ‌incursion of three Russian cruise missiles into Poland two weeks ago as an attack and a clear signal addressed to the West.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.769386+00:00"
+  },
+  {
+    "id": "abdf7dd70020986f",
+    "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US",
+    "link": "https://reut.rs/4CJrsZt",
+    "date": "2026-12-04",
+    "summary": "The US Supreme Court on Friday cleared the way for the US Army to carry out its first execution in 65 years on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.773948+00:00"
+  },
+  {
+    "id": "e52d643ed756da3b",
+    "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+    "link": "https://reut.rs/4BjWR3f",
+    "date": "2026-12-04",
+    "summary": "China attempted to shoot down a missile launched from Earth using a weapon fired from an orbiting satellite in October, three people familiar with the test said, the first publicly known demonstration of a potentially transformative military capability.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.789207+00:00"
+  },
+  {
+    "id": "2e8c64fb226e5efa",
+    "title": "Iranian president says Iran is ready for dialogue with US",
+    "link": "https://reut.rs/4jsdMJp",
+    "date": "2026-12-04",
+    "summary": "Iranian President Masoud Pezeshkian said on Friday that Iran was ready for dialogue and that it insisted on a peaceful resolution of its conflict with the United ​States, while emphasising its right to self-defence.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.798485+00:00"
+  },
+  {
+    "id": "64f147e5e32f4968",
+    "title": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered",
+    "link": "https://reut.rs/4kUloHe",
+    "date": "2026-12-04",
+    "summary": "A small plane flew over Havana on Friday morning dropping leaflets calling for \"independence of the Cuban people\" ​in what authorities condemned as a violation of the island's airspace, with what appeared to be a Cuban military jet zooming low overhead shortly after.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.805383+00:00"
+  },
+  {
+    "id": "e709376093c800be",
+    "title": "Hungarian PM says former PM Orban used intelligence agencies for political goals",
+    "link": "https://reut.rs/4BcNfXO",
+    "date": "2026-12-04",
+    "summary": "Hungarian Prime Minister Peter Magyar said on Friday that the country's national security services need to be rebuilt after an internal review found they were used for political ​ends under the government of former premier Viktor Orban.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.825581+00:00"
+  },
+  {
+    "id": "9c9722defbae88a5",
+    "title": "Austria to extend compulsory military service to nine months",
+    "link": "https://reut.rs/4BfsDyh",
+    "date": "2026-12-04",
+    "summary": "Austria will extend compulsory military service from six to nine months ​after a proposed legislation on the ‌military and civil services on Friday secured the necessary two-thirds majority needed ahead of the vote on ​Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.829109+00:00"
+  },
+  {
+    "id": "7d40fd928bce9988",
+    "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
+    "link": "https://reut.rs/4jWq3XW",
+    "date": "2026-12-04",
+    "summary": "Nvidia is expected to delay filing its quarterly financial report with the US securities regulator, a Semafor reporter said on Friday, a rare miss as the AI chipmaker faces intense scrutiny over its export control practices.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.835991+00:00"
+  },
+  {
+    "id": "4336d87a5ebe683e",
+    "title": "BP uses US shale strategy to lift Oman gas output to record amid Hormuz crisis",
+    "link": "https://reut.rs/4A6PHOO",
+    "date": "2026-12-04",
+    "summary": "BP has ramped ‌up gas output at its Block 61 project in Oman to record highs, drawing on its US shale know-how to help boost supply from the one LNG exporter in the region that sits outside ​the Strait of Hormuz.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.844584+00:00"
+  },
+  {
+    "id": "f0e2fc0e6a9fadf1",
+    "title": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure",
+    "link": "https://reut.rs/4jupLq6",
+    "date": "2026-12-04",
+    "summary": "Lebanese Parliament Speaker Nabih Berri has distanced himself from his ally Hezbollah this week as the government toughened its stance on disarmament.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.854039+00:00"
+  },
+  {
+    "id": "86f35509a7ca2d6d",
+    "title": "Six EU public banks to team up to create €500 million defence infrastructure funds",
+    "link": "https://reut.rs/4juV6Zs",
+    "date": "2026-12-04",
+    "summary": "The European Investment Bank and five other EU state-owned promotional banks announced on Friday a plan to invest at ​least €500 million ($547 million) in two funds that would channel private money ‌into defence-related infrastructure, confirming what a source familiar with the matter told Reuters earlier.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.856643+00:00"
+  },
+  {
+    "id": "75feceb869c2f120",
+    "title": "Reformist Iraqi leader calls for disarmament, gains backing of key cleric",
+    "link": "https://reut.rs/3VuCDEr",
+    "date": "2026-12-04",
+    "summary": "Iraqi Prime Minister Ali ​al-Zaidi condemned rampant corruption and called for all weapons to be handed over to the state in a speech to the nation on Friday as he ‌pressed on with an attempt to assert more central control over a fractured country.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:15:57.869511+00:00"
+  },
+  {
+    "id": "4e6e0eb8488d874c",
+    "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
+    "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
+    "date": "2026-12-04",
+    "summary": "CEO Ed Mehr told Breaking Defense that the forthcoming Alabama facility will initially focus on producing components for the JASSM cruise missile, and that other defense platforms could follow.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.600925+00:00"
+  },
+  {
+    "id": "a9f3179e3a33cb8c",
+    "title": "China tested a space-based interceptor: Report",
+    "link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
+    "date": "2026-12-04",
+    "summary": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.602317+00:00"
+  },
+  {
+    "id": "1a07752c606719a3",
+    "title": "Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing",
+    "link": "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
+    "date": "2026-12-04",
+    "summary": "[Sponsored] From unmanned vessels to electronic warfare, Australia is building the capacity to produce and sustain weapons at scale.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.604411+00:00"
+  },
+  {
+    "id": "7716228b33ac855a",
+    "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+    "link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems",
+    "date": "2026-12-04",
+    "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.606236+00:00"
+  },
+  {
+    "id": "68655a49b202dfef",
+    "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
+    "link": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec",
+    "date": "2026-12-04",
+    "summary": "“This [project] kind of came together fast, and so we [have] got to work our way through the export process,” Tim Cahill, President of missiles and fire control at Lockheed Martin, told Breaking Defense. “We’ll be talking to your typical players” in different countries.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.608461+00:00"
+  },
+  {
+    "id": "c40e9188745abf4a",
+    "title": "Inside the changing submarine hunt and the MH-60R’s expanding mission",
+    "link": "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission",
+    "date": "2026-12-04",
+    "summary": "[Sponsored] As Spain prepares to join the MH-60R fleet, new sensors, AI, and networked operations are expanding its maritime warfare capabilities.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:00.609867+00:00"
+  },
+  {
+    "id": "8249aea59ef700ce",
+    "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
+    "link": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
+    "date": "2026-12-04",
+    "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In the South China Sea Aircraft carrier USS George Washington (CVN-73) and embarked Carrier Air Wing (CVW-5) were operating in the South China Sea as of Thursday. George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) sailed through the Singapore Strait on Sunday to enter the South China Sea, USNI News reported. All four ships are homeported in Japan. Near Scarborough Shoal Naval and air units of the People’s Liberation…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:01.808262+00:00"
+  },
+  {
+    "id": "b753d3bf9068712f",
+    "title": "VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim",
+    "link": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+    "date": "2026-12-04",
+    "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim. Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position. Kilby retired during a ceremony held at Joint Base Myer-Henderson Hall in Arlington, Va., after 44 years of naval service. Kilby, a 1986 graduate of the U.S. Naval Academy, has held the position of VCNO since Jan. 5, 2024. Kilby also led the Navy as acting CNO for five months following the removal of former",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:01.811549+00:00"
+  },
+  {
+    "id": "bed7abaa9e0b7d53",
+    "title": "NATO shouldn’t wait for consensus to counter Russian attacks",
+    "link": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks",
+    "date": "2026-12-04",
+    "summary": "NATO allies didn’t agree this week on how to deter Russia. Allies are moving their defenses forward nonetheless.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:13.493383+00:00"
+  },
+  {
+    "id": "cc2e33e298f503de",
+    "title": "NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’",
+    "link": "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink",
+    "date": "2026-12-04",
+    "summary": "As cooperation among China, Russia, Iran, and North Korea deepens, NATO must shore up its relationship with its four Indo-Pacific partners.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:13.497247+00:00"
+  },
+  {
+    "id": "d1ff366eccffa193",
+    "title": "Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips",
+    "date": "2026-12-04",
+    "summary": "Read the full article here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:13.500467+00:00"
+  },
+  {
+    "id": "42533c3d30890ad7",
+    "title": "De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement",
+    "date": "2026-12-04",
+    "summary": "Read the full article here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:13.502329+00:00"
+  },
+  {
+    "id": "9cdc6d92b79e6cfd",
+    "title": "American politics and the fundamental questions of the world order: the constants and the pendulum swings",
+    "link": "https://icds.ee/en/american-politics-and-the-fundamental-questions-of-the-world-order-the-constants-and-the-pendulum-swings",
+    "date": "2026-12-04",
+    "summary": "Three factions contend over foreign policy on the American right, with the fourth being the US president himself. Beneath the ferment are constants. Finding them matters, particularly for Europe. For now, the technological moment — from Ukraine to Iran — favours defence, but the hour to prepare for what comes next is very late, says Aaron MacLean in an interview to Diplomaatia conducted at the Riga Conference 2026.",
+    "source": "ICDS (Estonia)",
+    "source_region": "eu",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:17.702139+00:00"
+  },
+  {
+    "id": "1a4371454a0dc721",
+    "title": "Texas investigating cyberattack on state environmental agency",
+    "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+    "date": "2026-12-04",
+    "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:20.073255+00:00"
   },
   {
     "id": "1d8ce5beefda9cca",
@@ -1611,6 +2573,22 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-04T14:23:00.445545+00:00"
+  },
+  {
+    "id": "6695012307ae9e05",
+    "title": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
+    "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield",
+    "date": "2026-12-03",
+    "summary": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to terror tactics in a bid to rescue his faltering invasion, writes Peter Dickinson.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-05T15:16:13.505379+00:00"
   },
   {
     "id": "a7578a7a9ef47f8f",
