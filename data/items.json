@@ -1,5 +1,154 @@
 [
   {
+    "id": "21f00c1bb617dc1c",
+    "title": "L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique",
+    "link": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique",
+    "date": "2026-12-06",
+    "summary": "En 2021, le général Philippe Lavigne, alors chef d’état-major de l’armée de l’Air & de l’Espace [CEMAAE], s’était dit «impressionné» par les performances et l’ergonomie de l’avion à propulsion électrique de type Alpha Electro, à bord duquel il venait de voler pour rejoindre la base aérienne 107 de Villacoublay depuis l’aérodrome de Toussus-le-Noble. «L’avion électrique...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:17:49.773476+00:00"
+  },
+  {
+    "id": "0f2dc3b11d7c68d6",
+    "title": "Avec DINAMO, l’armée de Terre pourra produire et distribuer de l’électricité sur le champ de bataille",
+    "link": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille",
+    "date": "2026-12-06",
+    "summary": "En octobre, le ministère des Armées a actualisé sa «Stratégie énergétique de défense» [SED] afin de prendre en compte l’hypothèse d’un engagement majeur, l’objectif étant de concilier résilience opérationnelle et transition énergétique pour garantir la capacité des forces françaises à faire face à une crise grave ou à un conflit de «haute intensité». Selon ce...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:17:49.776976+00:00"
+  },
+  {
+    "id": "fe97476667cb52b8",
+    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+    "link": "https://reut.rs/49DUv3f",
+    "date": "2026-12-06",
+    "summary": "A car bomb containing 2,000 kg (4,500 ​lb) of explosives was ‌detonated near Barrick Mining's huge Reko Diq copper-gold ​mine project in Saturday's ​attack in southwestern Pakistan, ⁠with the militants ​killing three foreigners on ​the same night, Balochistan Chief Minister Sarfraz Bugti said ​on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.342017+00:00"
+  },
+  {
+    "id": "91a57113cd340a66",
+    "title": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid",
+    "link": "https://reut.rs/4jtp8wQ",
+    "date": "2026-12-06",
+    "summary": "Syria's northern province of Aleppo will receive up ​to 500 megawatts of electricity from neighbouring ‌Turkey's power grid, energy ministers from both countries said on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.349396+00:00"
+  },
+  {
+    "id": "69508ff98caa92d7",
+    "title": "The execution of Nidal Hasan: a Reuters eyewitness account",
+    "link": "https://reut.rs/4BjBtLu",
+    "date": "2026-12-06",
+    "summary": "Moments before I left a military holding area on Saturday to witness the Army's first firing squad execution since World War Two, I made the mistake of checking social media.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.373327+00:00"
+  },
+  {
+    "id": "88c2d513a0a24c3d",
+    "title": "US defense chief presses for massive Pentagon spending boost",
+    "link": "https://reut.rs/4jXdEmC",
+    "date": "2026-12-06",
+    "summary": "US Defense Secretary Pete Hegseth urged Congress on Saturday to fulfill President Donald Trump's $1.5 trillion military budget request as lawmakers weigh a deal to avert a government shutdown next ​week that could include language restricting the Iran war.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.377497+00:00"
+  },
+  {
+    "id": "788e67847d0bfd8f",
+    "title": "Britain has its work cut out to deal with Russian misinformation, UK spy chief says",
+    "link": "https://reut.rs/4fSURXh",
+    "date": "2026-12-06",
+    "summary": "Britain's spy ​chief said the UK and other Western countries will have their work cut out ‌next year to deal with Russian misinformation amplified by AI.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.382049+00:00"
+  },
+  {
+    "id": "e9576feafe166a07",
+    "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
+    "link": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding",
+    "date": "2026-12-06",
+    "summary": "Breaking Defense’s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete Hegseth and OMB director Russ Vought.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.497597+00:00"
+  },
+  {
+    "id": "cc30d05ebd033c4c",
+    "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+    "link": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
+    "date": "2026-12-06",
+    "summary": "To fully fund defense priorities leftover from the reconciliation request, “we’re going to have to make the arguments for other buckets of money down the road,” said Rep. Ken Calvert, R-Calif.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.499996+00:00"
+  },
+  {
     "id": "11a8798b157cebb5",
     "title": "L’armée de Terre va réactiver le 43e Régiment d’Infanterie pour soutenir l’état-major du 1er Corps d’armée",
     "link": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee",
@@ -279,6 +428,137 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-05T15:15:57.731365+00:00"
+  },
+  {
+    "id": "20e46db53f120bbb",
+    "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
+    "link": "https://reut.rs/4AAnpNO",
+    "date": "2026-12-05",
+    "summary": "China's ​first-ever test of a weapon fired from an orbital satellite has lifted the veil ‌on space warfare, a top US admiral said on Saturday, expressing surprise at Beijing's brazenness and warning of a new military challenge.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.393197+00:00"
+  },
+  {
+    "id": "9bdd69385784a132",
+    "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US",
+    "link": "https://reut.rs/4AbDGrj",
+    "date": "2026-12-05",
+    "summary": "The US Supreme Court on Friday cleared the way for the US Army to carry out its first execution in 65 years on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.421330+00:00"
+  },
+  {
+    "id": "2bf3308861c23ef2",
+    "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+    "link": "https://reut.rs/3VdBPnD",
+    "date": "2026-12-05",
+    "summary": "The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at ​Fort Hood, Texas, 17 years ago in the deadliest shooting rampage on ...",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:06.425594+00:00"
+  },
+  {
+    "id": "26e524dcb9f3fb0d",
+    "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+    "link": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
+    "date": "2026-12-05",
+    "summary": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not reach our warfighters or allies if this budget is not passed,” Hegseth told an audience.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.503092+00:00"
+  },
+  {
+    "id": "509ebca866e5a5b5",
+    "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+    "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
+    "date": "2026-12-05",
+    "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.504468+00:00"
+  },
+  {
+    "id": "bdf94a055a1581da",
+    "title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
+    "link": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
+    "date": "2026-12-05",
+    "summary": "“We have the ability to get something done on a bipartisan basis, and if that breaks down, we still have options to close it out before the end of the year,” Russ Vought said.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.506687+00:00"
+  },
+  {
+    "id": "5d7fec52a0ac6876",
+    "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+    "link": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program",
+    "date": "2026-12-05",
+    "summary": "The awardees include Reaper-maker General Atomics as well as several startups, who will now “advance their candidate designs toward prototyping.”",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:09.508617+00:00"
+  },
+  {
+    "id": "395d6565491d7ad1",
+    "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+    "link": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges",
+    "date": "2026-12-05",
+    "summary": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, with his housemate, Theresa Hemphill, when a neighbour stopped by to drop off dog supplies. Hemphill went to bed […]",
+    "source": "Bellingcat",
+    "source_region": "eu",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [
+      "intelligence"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-06T15:18:11.904313+00:00"
   },
   {
     "id": "6fb71f1c37de1c02",
