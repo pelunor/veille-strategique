@@ -1,17 +1,17 @@
 {
   "Le Grand Continent": {
-    "last_run": "2026-12-07T18:32:06.681537+00:00",
+    "last_run": "2026-12-08T17:42:12.766308+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-05T15:15:10.899442+00:00",
-    "total_kept": 42
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:12.766323+00:00",
+    "total_kept": 43
   },
   "Sinocism": {
-    "last_run": "2026-12-07T18:32:07.867958+00:00",
+    "last_run": "2026-12-08T17:42:13.925060+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -22,7 +22,7 @@
     "total_kept": 11
   },
   "Project OSINT": {
-    "last_run": "2026-12-07T18:32:14.310191+00:00",
+    "last_run": "2026-12-08T17:42:20.001815+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -33,7 +33,7 @@
     "total_kept": 20
   },
   "IFRI": {
-    "last_run": "2026-12-07T18:32:28.006487+00:00",
+    "last_run": "2026-12-08T17:42:32.972514+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -44,18 +44,18 @@
     "total_kept": 4
   },
   "Portail de l'IE": {
-    "last_run": "2026-12-07T18:32:30.315287+00:00",
+    "last_run": "2026-12-08T17:42:34.802446+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:30.315294+00:00",
-    "total_kept": 14
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:34.802454+00:00",
+    "total_kept": 16
   },
   "IRSEM": {
-    "last_run": "2026-12-07T18:32:32.625595+00:00",
+    "last_run": "2026-12-08T17:42:36.912247+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -66,7 +66,7 @@
     "total_kept": 33
   },
   "EUISS": {
-    "last_run": "2026-12-07T18:32:42.015109+00:00",
+    "last_run": "2026-12-08T17:42:45.945529+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -77,29 +77,29 @@
     "total_kept": 32
   },
   "ECFR": {
-    "last_run": "2026-12-07T18:32:43.216278+00:00",
+    "last_run": "2026-12-08T17:42:47.093138+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 23,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-07T18:32:43.216286+00:00",
     "total_kept": 13
   },
   "Bruegel": {
-    "last_run": "2026-12-07T18:32:44.367684+00:00",
+    "last_run": "2026-12-08T17:42:48.230483+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
-    "last_raw_count": 4,
+    "last_raw_count": 5,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-03T06:20:01.375581+00:00",
     "total_kept": 4
   },
   "MERICS": {
-    "last_run": "2026-12-07T18:32:45.508113+00:00",
+    "last_run": "2026-12-08T17:42:49.339480+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -108,29 +108,29 @@
     "latest_item_date": "2026-07-20"
   },
   "CSIS": {
-    "last_run": "2026-12-07T18:32:46.692450+00:00",
+    "last_run": "2026-12-08T17:42:50.473039+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 5,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-06",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-04T14:22:29.910030+00:00",
     "total_kept": 24
   },
   "War on the Rocks": {
-    "last_run": "2026-12-07T18:32:48.175724+00:00",
+    "last_run": "2026-12-08T17:42:51.971725+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 100,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:48.175737+00:00",
-    "total_kept": 81
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:51.971740+00:00",
+    "total_kept": 83
   },
   "Carnegie Endowment": {
-    "last_run": "2026-12-07T18:32:49.323273+00:00",
+    "last_run": "2026-12-08T17:42:53.089590+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -141,7 +141,7 @@
     "total_kept": 1
   },
   "RAND": {
-    "last_run": "2026-12-07T18:32:50.456123+00:00",
+    "last_run": "2026-12-08T17:42:54.215647+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -152,16 +152,18 @@
     "total_kept": 3
   },
   "SIPRI": {
-    "last_run": "2026-12-07T18:32:51.610250+00:00",
+    "last_run": "2026-12-08T17:42:55.752096+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
-    "last_raw_count": 1,
+    "last_raw_count": 2,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-11-12"
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:55.752101+00:00",
+    "total_kept": 1
   },
   "Jamestown Foundation (China Brief)": {
-    "last_run": "2026-12-07T18:32:52.906405+00:00",
+    "last_run": "2026-12-08T17:42:56.871155+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -172,51 +174,51 @@
     "total_kept": 44
   },
   "Reuters": {
-    "last_run": "2026-12-07T18:32:56.069421+00:00",
+    "last_run": "2026-12-08T17:42:59.701476+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
-    "last_raw_count": 561,
+    "last_raw_count": 570,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:56.069438+00:00",
-    "total_kept": 1699
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:59.701491+00:00",
+    "total_kept": 1747
   },
   "Defense News (Industry)": {
-    "last_run": "2026-12-07T18:32:57.557939+00:00",
+    "last_run": "2026-12-08T17:43:01.009946+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-06",
-    "last_new_item_at": "2026-12-07T18:32:57.557944+00:00",
-    "total_kept": 113
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:01.009952+00:00",
+    "total_kept": 114
   },
   "Breaking Defense": {
-    "last_run": "2026-12-07T18:32:58.694588+00:00",
+    "last_run": "2026-12-08T17:43:02.118975+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 15,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:58.694592+00:00",
-    "total_kept": 318
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:02.118979+00:00",
+    "total_kept": 324
   },
   "USNI News": {
-    "last_run": "2026-12-07T18:32:59.940986+00:00",
+    "last_run": "2026-12-08T17:43:03.497707+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 30,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:59.940996+00:00",
-    "total_kept": 144
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:03.497721+00:00",
+    "total_kept": 147
   },
   "Bellingcat": {
-    "last_run": "2026-12-07T18:33:01.147839+00:00",
+    "last_run": "2026-12-08T17:43:04.629560+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -227,7 +229,7 @@
     "total_kept": 10
   },
   "Arms Control Association": {
-    "last_run": "2026-12-07T18:33:02.432237+00:00",
+    "last_run": "2026-12-08T17:43:05.947506+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -238,18 +240,18 @@
     "total_kept": 43
   },
   "Bulletin of the Atomic Scientists": {
-    "last_run": "2026-12-07T18:33:03.604392+00:00",
+    "last_run": "2026-12-08T17:43:07.064514+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 0,
-    "consecutive_empty_runs": 6,
+    "consecutive_empty_runs": 7,
     "latest_item_date": "2026-11-16",
     "last_new_item_at": "2026-11-18T15:11:18.587895+00:00",
     "total_kept": 2
   },
   "CIA - Studies in Intelligence": {
-    "last_run": "2026-12-07T18:33:04.781393+00:00",
+    "last_run": "2026-12-08T17:43:08.385716+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -264,7 +266,7 @@
     "consecutive_failures": 5
   },
   "CSIS - Critical Minerals Security": {
-    "last_run": "2026-12-07T18:33:10.807291+00:00",
+    "last_run": "2026-12-08T17:43:17.311306+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -275,73 +277,73 @@
     "total_kept": 10
   },
   "Atlantic Council": {
-    "last_run": "2026-12-07T18:33:12.291747+00:00",
+    "last_run": "2026-12-08T17:43:18.675169+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 100,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-05T15:16:13.563273+00:00",
-    "total_kept": 87
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:18.675184+00:00",
+    "total_kept": 91
   },
   "CEPA (Center for European Policy Analysis)": {
-    "last_run": "2026-12-07T18:33:13.555496+00:00",
+    "last_run": "2026-12-08T17:43:19.884132+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-04T14:22:55.791803+00:00",
-    "total_kept": 46
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:19.884141+00:00",
+    "total_kept": 47
   },
   "ICDS (Estonia)": {
-    "last_run": "2026-12-07T18:33:15.866531+00:00",
+    "last_run": "2026-12-08T17:43:22.097126+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 9,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-07T18:33:15.866536+00:00",
     "total_kept": 26
   },
   "Lowy Institute - The Interpreter": {
-    "last_run": "2026-12-07T18:33:17.119308+00:00",
+    "last_run": "2026-12-08T17:43:23.457274+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 50,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-07T18:33:17.119315+00:00",
     "total_kept": 27
   },
   "The Record (Recorded Future News)": {
-    "last_run": "2026-12-07T18:33:18.420197+00:00",
+    "last_run": "2026-12-08T17:43:24.535570+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 5,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:33:18.420201+00:00",
-    "total_kept": 83
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:43:24.535573+00:00",
+    "total_kept": 86
   },
   "SpacePolicyOnline": {
-    "last_run": "2026-12-07T18:33:19.668399+00:00",
+    "last_run": "2026-12-08T17:43:26.099245+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-06",
+    "latest_item_date": "2026-12-07",
     "last_new_item_at": "2026-11-27T16:13:20.699514+00:00",
     "total_kept": 3
   },
   "CSIS - Project on Nuclear Issues": {
-    "last_run": "2026-12-07T18:33:25.493383+00:00",
+    "last_run": "2026-12-08T17:43:31.800034+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -352,7 +354,7 @@
     "total_kept": 7
   },
   "Missile Matters": {
-    "last_run": "2026-12-07T18:32:20.356016+00:00",
+    "last_run": "2026-12-08T17:42:25.836157+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -363,7 +365,7 @@
     "total_kept": 32
   },
   "The OSINT Newsletter": {
-    "last_run": "2026-12-07T18:32:26.605762+00:00",
+    "last_run": "2026-12-08T17:42:31.784392+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
@@ -374,35 +376,35 @@
     "total_kept": 28
   },
   "IRIS": {
-    "last_run": "2026-12-07T18:32:35.354070+00:00",
+    "last_run": "2026-12-08T17:42:38.214762+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:35.354076+00:00",
-    "total_kept": 46
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:38.214774+00:00",
+    "total_kept": 47
   },
   "Zone Militaire (Opex360)": {
-    "last_run": "2026-12-07T18:32:38.452205+00:00",
+    "last_run": "2026-12-08T17:42:40.783663+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 10,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
-    "last_new_item_at": "2026-12-07T18:32:38.452209+00:00",
-    "total_kept": 235
+    "latest_item_date": "2026-12-08",
+    "last_new_item_at": "2026-12-08T17:42:40.783667+00:00",
+    "total_kept": 238
   },
   "Institut Montaigne": {
-    "last_run": "2026-12-07T18:32:39.845464+00:00",
+    "last_run": "2026-12-08T17:42:44.165124+00:00",
     "last_status": "ok",
     "last_error": null,
     "consecutive_failures": 0,
     "last_raw_count": 30,
     "consecutive_empty_runs": 0,
-    "latest_item_date": "2026-12-07",
+    "latest_item_date": "2026-12-08",
     "last_new_item_at": "2026-12-03T06:19:57.083245+00:00",
     "total_kept": 10
   }
