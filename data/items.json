@@ -1,5 +1,188 @@
 [
   {
+    "id": "1f0f6947c35a2fdd",
+    "title": "France's Medium-Range Ballistic Missile: High Utility, Late Arrival",
+    "link": "https://missilematters.substack.com/p/frances-medium-range-ballistic-missile",
+    "date": "2026-12-13",
+    "summary": "The MBT's status, known design parameters, and three potential use cases: escalation management, conventional warfighting, and counter-industry operations.",
+    "source": "Missile Matters",
+    "source_region": "eu",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:56:50.129707+00:00"
+  },
+  {
+    "id": "5700525262ffb03a",
+    "title": "La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception",
+    "link": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception",
+    "date": "2026-12-13",
+    "summary": "Constituée de «cellules» comprenant chacune une anode, une cathode et un électrolyte solide, associées à des pastilles chauffantes, une pile thermique est une source d’énergie électrique à usage unique qui, activée par la chaleur, peut être stockée pendant de longues périodes sans se décharger, contrairement aux batteries classiques, dont les performances ont tendance à se...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:56:59.807033+00:00"
+  },
+  {
+    "id": "2c01c0cf484de636",
+    "title": "La Marine nationale veut louer un navire d’essais et de mesures acoustiques avec une option d’achat",
+    "link": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat",
+    "date": "2026-12-13",
+    "summary": "Dans le combat naval, la furtivité d’un navire, qu’il s’agisse d’un bâtiment de surface ou d’un sous-marin, est essentielle. Les radars ayant des capacités de détection toujours plus performantes, qui plus est sur de longues distances, les coques et les superstructures des bateaux de guerre ont évolué vers des formes plus épurées afin de réduire...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:56:59.809284+00:00"
+  },
+  {
+    "id": "6158542d03f0b648",
+    "title": "BP's US shale unit reaches agreement with SOCAR for natural gas assets",
+    "link": "https://reut.rs/4AKmo5O",
+    "date": "2026-12-13",
+    "summary": "BP said on Sunday its US onshore oil and gas business, BPX Energy, ​has reached an agreement with SOCAR Haynesville Energy, ‌a subsidiary of Azerbaijan's state oil company, for its natural gas assets in north Louisiana and east Texas.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.426923+00:00"
+  },
+  {
+    "id": "e5c8369577d14f5d",
+    "title": "Bayern crisis deepens with 3-1 loss at Hoffenheim",
+    "link": "https://reut.rs/3Y94uuV",
+    "date": "2026-12-13",
+    "summary": "Bundesliga champions Bayern Munich suffered another setback in their title defence on Sunday, slumping to a 3-1 defeat at struggling Hoffenheim ​that left them four points behind leaders Borussia Dortmund.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.436840+00:00"
+  },
+  {
+    "id": "c731350c4bf88704",
+    "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+    "link": "https://reut.rs/4BqYSKP",
+    "date": "2026-12-13",
+    "summary": "Five tankers have struck naval ​mines and caught fire in the Strait ‌of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two ​separate statements, adding that the incidents ​occurred despite US military aircraft escorting some ⁠of the vessels.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.459342+00:00"
+  },
+  {
+    "id": "1f9e1dc11f445510",
+    "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+    "link": "https://reut.rs/4fBfyXD",
+    "date": "2026-12-13",
+    "summary": "Exxon Mobil is set to approve construction of two big liquefied natural gas ​plants in Mozambique and Papua New Guinea within ‌weeks, with investment in the two facilities expected to reach nearly $45 billion, the Financial Times reported on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.472243+00:00"
+  },
+  {
+    "id": "47208ada72491498",
+    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+    "link": "https://reut.rs/4kbNTiG",
+    "date": "2026-12-13",
+    "summary": "Ukraine's armed forces are starting winter in their strongest position on the battlefield in years, military analysts and commanders say, after local counteroffensives helped blunt Russia's gains despite its strikes on Ukrainian cities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.479652+00:00"
+  },
+  {
+    "id": "1e73baa127f75606",
+    "title": "Russia says it struck three cargo ships near Ukraine's Odesa",
+    "link": "https://reut.rs/4AwtKZO",
+    "date": "2026-12-13",
+    "summary": "Russia's Defence Ministry said on Sunday that its forces had struck three cargo ships ​around the Black Sea port of Odesa, ‌as well as Ukrainian energy and industrial facilities, in overnight drone attacks.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.485500+00:00"
+  },
+  {
+    "id": "e0148126275212f6",
+    "title": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says",
+    "link": "https://reut.rs/4ltzi3p",
+    "date": "2026-12-13",
+    "summary": "More than 20 ​Chinese workers were ​injured, none critically, after ⁠an explosion at a ​defence facility near the ​Serbian capital Belgrade on Saturday affected two nearby ​Chinese-owned companies, the ​Chinese embassy in Serbia said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.499210+00:00"
+  },
+  {
+    "id": "6060e8f1cf6124bb",
+    "title": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands",
+    "link": "https://reut.rs/4AlIDhc",
+    "date": "2026-12-13",
+    "summary": "Haitians fleeing a military offensive against armed gangs crowded aboard boats on Saturday as ‌authorities evacuated residents from a violence-hit district of the capital, with some fearing they were being uprooted only to face hardship elsewhere.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.500751+00:00"
+  },
+  {
     "id": "7f354b3ef7674877",
     "title": "Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens",
     "link": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens",
@@ -261,6 +444,22 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-12T21:38:22.544682+00:00"
+  },
+  {
+    "id": "6676a4eca8d7a7d8",
+    "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+    "link": "https://reut.rs/4ATMLpG",
+    "date": "2026-12-12",
+    "summary": "North Korea warned on Saturday that Japanese military sites hosting long-range strike weapons would ​become targets for its strategic weapons, accusing ‌Tokyo of pursuing dangerous military expansion, state media KCNA reported.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-13T20:57:19.508187+00:00"
   },
   {
     "id": "b9ea53f002aa124f",
