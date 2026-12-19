@@ -1,5 +1,103 @@
 [
   {
+    "id": "a1f8abd9f2194c3b",
+    "title": "Le programme de Véhicule blindé d’aide à l’engagement est «à la dérive», déplore un rapport parlementaire",
+    "link": "https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire",
+    "date": "2026-12-19",
+    "summary": "Cela fait près de quinze ans que des industriels planchent sur le successeur du Véhicule blindé léger [VBL], utilisé notamment par les escadrons d’éclairage et d’investigation des régiments de l’Arme Blindée Cavalerie [ABC] depuis 1990. Et cela alors que son remplacement était alors prévu dans la seconde phase du programme SCORPION [Synergie du COntact Renforcé...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:50.996707+00:00"
+  },
+  {
+    "id": "b6a20ba8b58c9a7d",
+    "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+    "link": "https://reut.rs/4knew3h",
+    "date": "2026-12-19",
+    "summary": "Shops in French cities from Marseille to Paris boarded up their windows ‌ahead of expected protests on Saturday, with the government deploying 70,000 police amid fears of violence and looting during one of the year's busiest shopping weekends.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.435413+00:00"
+  },
+  {
+    "id": "e0c3d36a41362b06",
+    "title": "Fire breaks out at Safran plant in eastern France, local authorities say",
+    "link": "https://reut.rs/4llYAQU",
+    "date": "2026-12-19",
+    "summary": "A fire broke out at aerospace ‌and defence group Safran's plant in the eastern French municipality of Molsheim close to ​Strasbourg on Saturday, with local authorities ​asking the population to stay away ⁠from the area.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.439084+00:00"
+  },
+  {
+    "id": "e22fd1a26f831754",
+    "title": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+    "link": "https://reut.rs/4jVZO2L",
+    "date": "2026-12-19",
+    "summary": "Three people were injured in a Ukrainian attack on Russia's Rostov region, while in ​the neighbouring Krasnodar region a fire broke out ‌at an enterprise and a power line was damaged, local authorities said on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.443885+00:00"
+  },
+  {
+    "id": "11de6af082190716",
+    "title": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+    "link": "https://reut.rs/49vOh5z",
+    "date": "2026-12-19",
+    "summary": "Vietnamese budget carrier Vietjet said on Saturday it would take ​delivery of 14 new aircraft ‌over the next 2 weeks, including its first Airbus A330neo wide-body jets, as it ​expands its fleet to support ​international growth.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.460998+00:00"
+  },
+  {
+    "id": "7b7e5055d3481bb7",
+    "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+    "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
+    "date": "2026-12-19",
+    "summary": "A $1 billion expansion of the L3Harris solid rocket motor campus in Virginia will triple munitions manufacturing to meet the military's growing needs, the company said.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:14.613146+00:00"
+  },
+  {
     "id": "38815a52bfe73a3d",
     "title": "La Russie, puissance opportuniste face aux changements climatiques. Avec Florian Vidal",
     "link": "https://www.iris-france.org/la-russie-puissance-opportuniste-face-aux-changements-climatiques-avec-florian-vidal",
@@ -452,6 +550,752 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-18T12:01:52.513074+00:00"
+  },
+  {
+    "id": "10e9e6ffe142b1e1",
+    "title": "Les sabotages d’infrastructures clefs se multiplient en Europe",
+    "link": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe",
+    "date": "2026-12-18",
+    "summary": "Du 12 au 18 décembre, la revue a recensé 24 actions hostiles contre l'Europe L’article Les sabotages d’infrastructures clefs se multiplient en Europe est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:20.768245+00:00"
+  },
+  {
+    "id": "bc9fa83478af50d0",
+    "title": "This Week in Missiles, 17 December 2026: Putin Says Sarmat ICBM Is on Combat Duty",
+    "link": "https://missilematters.substack.com/p/this-week-in-missiles-17-december",
+    "date": "2026-12-18",
+    "summary": "Also: Russia builds underground Geran-5 workshops at Alabuga, France contracts MBDA for the NCM Mk2 naval cruise missile, and Estonia postpones ballistic missile defense.",
+    "source": "Missile Matters",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:34.646101+00:00"
+  },
+  {
+    "id": "1acfd9da2e0f3c82",
+    "title": "The Frozen Dragon Revisited: China in the Arctic, 2022-2026",
+    "link": "https://www.iris-france.org/the-frozen-dragon-revisited-china-in-the-arctic-2022-2026",
+    "date": "2026-12-18",
+    "summary": "On May 22, 2026, seven Arctic states, Canada, Denmark (including Greenland and the Faroe Islands), Finland, Iceland, Norway, Sweden, and the United States (US), signed a Joint Statement on Arctic Security at Helsingborg that names Russia and China explicitly as security challenges. One month prior, Washington had openly pressed for the acquisition of Greenland, in part to keep Chinese capital away from the island’s rare-earth deposits. Eight years after Beijing proclaimed itself a “near-Arctic state”, the Arctic has become one more region where Chinese presence is treated less as an economic…",
+    "source": "IRIS",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:47.991494+00:00"
+  },
+  {
+    "id": "85268e973bc2478d",
+    "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
+    "link": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador",
+    "date": "2026-12-18",
+    "summary": "En 2016, conformément à la Loi de programmation militaire [LPM] 2014-19, la Direction générale de l’armement [DGA] commanda trois Avions légers de surveillance et de renseignement [ALSR] à un tandem formé par Thales et Sabena Technics afin de compléter les drones MALE [Moyenne Altitude Longue Endurance] MQ-9A Reaper ainsi que les deux avions de guerre...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:50.998439+00:00"
+  },
+  {
+    "id": "140ee7d2d8e3a71c",
+    "title": "La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée",
+    "link": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee",
+    "date": "2026-12-18",
+    "summary": "Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers F-35A supplémentaires au profit de la force aérienne belge risque de ne pas se concrétiser de sitôt. En effet, ayant remis sa démission sur fond de crise budgétaire, le gouvernement dirigé par Bart de Wever...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:51.000623+00:00"
+  },
+  {
+    "id": "6e741fd9346c0766",
+    "title": "Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30",
+    "link": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30",
+    "date": "2026-12-18",
+    "summary": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Génération] par le Danemark venait d’entrer en vigueur… Mais sans préciser le nombre d’exemplaires commandés. Pour rappel, décidé à rebâtir une capacité...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:51.002933+00:00"
+  },
+  {
+    "id": "df93bd4a5ec7e11c",
+    "title": "Luigi Scazzieri's Commentary cited in Ukrainian media outlet",
+    "link": "https://www.iss.europa.eu/press/luigi-scazzieris-commentary-cited-ukrainian-media-outlet",
+    "date": "2026-12-18",
+    "summary": "Luigi Scazzieri's Commentary cited in Ukrainian media outlet marianna.liana… Luigi Scazzieri's Commentary, 'Joining forces: Can European Defence Projects of Common Interest (EDPCIs) deliver?' , was cited by Ukrainian media outlet Liga.net in an article examining how Ukraine's combat experience and innovations could form the foundation of a new defence partnership. The article highlights Luigi's assessment of the challenges facing EDPCIs, particularly their broad scope and wide membership, which make it difficult to reconcile national requirements amid limited funding, overlapping initiatives…",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:54.479983+00:00"
+  },
+  {
+    "id": "dbdbbe357384f4be",
+    "title": "Tim Rühlig's Commentary cited in El Mundo",
+    "link": "https://www.iss.europa.eu/press/tim-ruhligs-commentary-cited-el-mundo",
+    "date": "2026-12-18",
+    "summary": "Tim Rühlig's Commentary cited in El Mundo marianna.liana… Tim Rühlig's Commentary, 'The weak point: Why pharmaceutical security belongs at the heart of European defence' , was cited by El Mundo in an article examining China's dominance in the biotechnology industry. The article highlights Tim's findings on Europe's pharmaceutical dependencies, particularly how reliance on Chinese suppliers becomes more pronounced at the precursor stage of the supply chain. Using metformin as an example, he warns that \"Europe can buy its active ingredients from non-Chinese manufacturers and still remain…",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:54.482950+00:00"
+  },
+  {
+    "id": "24ee81c47f04121e",
+    "title": "2026 Closes with Summits, Ceasefires, and Risks",
+    "link": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks",
+    "date": "2026-12-18",
+    "summary": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including an attempted Iranian strike against a military base in Kuwait. Iranian officials have talked about breaking the U.S. naval blockade but have not yet taken significant steps that might prompt major retaliation.With U.S.-Iranian hostilities apparently stuck and no peace deal in sight, the major…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:00.698295+00:00"
+  },
+  {
+    "id": "dd83127340301a5b",
+    "title": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay",
+    "link": "https://reut.rs/4AUf7jI",
+    "date": "2026-12-18",
+    "summary": "A judge ruled on Friday that President Donald Trump's administration violated federal law by holding migrants designated for deportation at the US Navy ​base at Guantanamo Bay, Cuba.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.493534+00:00"
+  },
+  {
+    "id": "1a3d7876f9e4b773",
+    "title": "Defence, aerospace chiefs urge EU not to reduce tech, research funding ambitions",
+    "link": "https://reut.rs/3YCfdy6",
+    "date": "2026-12-18",
+    "summary": "European aerospace and defence industry chiefs on Friday ‌urged EU leaders to approve funding for strategic technologies and research in the bloc's next long-term budget suggested by the European Commission rather than accept scaled-back proposals.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.501528+00:00"
+  },
+  {
+    "id": "c5d1fe31a3d1317b",
+    "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+    "link": "https://reut.rs/3Yf1ayn",
+    "date": "2026-12-18",
+    "summary": "Brazil has lost about $5 billion in investments in new data center projects over the past six months and risks losing another $10 billion unless tax incentives under the Redata program are implemented soon, ​technology industry association Brasscom told Reuters on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.505080+00:00"
+  },
+  {
+    "id": "02780fd26ea6a119",
+    "title": "Owner families of tank maker KNDS finalise $7 billion stake sale to Germany",
+    "link": "https://reut.rs/3W6KnwS",
+    "date": "2026-12-18",
+    "summary": "The owner families of Franco-German ​defence group KNDS, maker of the ‌Leopard 2 battle tanks, finalised a deal on Friday to sell their 50% stake to ​the German government, both parties said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.518017+00:00"
+  },
+  {
+    "id": "9294bf7aefbeb8cb",
+    "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+    "link": "https://reut.rs/4AuEHL2",
+    "date": "2026-12-18",
+    "summary": "Microsoft on Friday said it was accelerating plans to adopt stronger, post-quantum encryption across its ​critical products and services, following a US National Security Agency ‌warning that AI breakthroughs posed a significant threat to cryptography.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.522563+00:00"
+  },
+  {
+    "id": "5d2ee8566be351a9",
+    "title": "Turkey wants to dispose of Russian S-400s, defence minister says",
+    "link": "https://reut.rs/4jM18Xh",
+    "date": "2026-12-18",
+    "summary": "Turkey wants to dispose of its Russian S-400 missile defence systems, Defence Minister Yasar ‌Guler said on Friday, amid efforts to resolve a long-running dispute with Washington that has prevented Ankara from procuring advanced fighter jets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.523780+00:00"
+  },
+  {
+    "id": "44c93f144337e3c5",
+    "title": "Britain pauses power grid connection beyond 2030 to reform the process",
+    "link": "https://reut.rs/4kmWG1b",
+    "date": "2026-12-18",
+    "summary": "Britain will pause offers for new power grid connections for projects ​seeking links after 2030 while it ‌reforms the queue process, the government said on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.527458+00:00"
+  },
+  {
+    "id": "b0e26317e977737c",
+    "title": "RTX awards subcontract to GM for Tomahawk missile components",
+    "link": "https://reut.rs/4AMZ47k",
+    "date": "2026-12-18",
+    "summary": "Defense contractor RTX said on ​Friday it awarded General Motors' ‌defense unit a subcontract to build components for Tomahawk missiles.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.541628+00:00"
+  },
+  {
+    "id": "0b00285b7a90031b",
+    "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
+    "link": "https://reut.rs/4AWiTcx",
+    "date": "2026-12-18",
+    "summary": "Romanian authorities were searching on Friday for the missing Turkish captain of ​an oil and chemical tanker that caught fire after being struck ‌by a drone in the Black Sea near the country's coast, they said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.543159+00:00"
+  },
+  {
+    "id": "9a9bff2b3a221257",
+    "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+    "link": "https://reut.rs/4gB3MwL",
+    "date": "2026-12-18",
+    "summary": "Micron Technology's shares fell 7.5% on Friday after the top US memory chipmaker warned of potential demand pressure ​from tighter data-center regulations and growing weakness in consumer markets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.562753+00:00"
+  },
+  {
+    "id": "ecf8126752b873a7",
+    "title": "Japan unveils data centre action plan, activists stress follow-through",
+    "link": "https://reut.rs/4AyCm1R",
+    "date": "2026-12-18",
+    "summary": "Japan's government has announced its first plan for siting data centres, seeking to accelerate construction of infrastructure vital to artificial intelligence while ​addressing growing opposition from residents near existing and planned facilities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.580284+00:00"
+  },
+  {
+    "id": "d325efff5eb74661",
+    "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+    "link": "https://reut.rs/4BJwnZa",
+    "date": "2026-12-18",
+    "summary": "Japan is beefing up its military posture to acquire preemptive attack capabilities in ​its move to a new \"war state\", North ‌Korea's state media said on Friday, after Tokyo released a new security plan with a focus on its ​ability to fight.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.590745+00:00"
+  },
+  {
+    "id": "9988f79998d3d1fe",
+    "title": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site",
+    "link": "https://reut.rs/3YieNgd",
+    "date": "2026-12-18",
+    "summary": "TotalEnergies and NextDecade ​said on Friday they had signed a framework ‌agreement to jointly develop three new liquefaction trains at the Rio Grande LNG site in Brownsville, Texas, with the ​French energy major set to take a 25% ​stake in the joint ventures developing the new ⁠facilities.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:12.598125+00:00"
+  },
+  {
+    "id": "5a9792bf30ac5e4f",
+    "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
+    "date": "2026-12-18",
+    "summary": "The deal comes amid Germany's latest $22.16B defense initiative as the nation continues its push to become Europe’s strongest military by 2039.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:14.614032+00:00"
+  },
+  {
+    "id": "a33192949f51bae6",
+    "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
+    "date": "2026-12-18",
+    "summary": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:14.614727+00:00"
+  },
+  {
+    "id": "6f4f0a864f8429f7",
+    "title": "RTX awards subcontract to GM for Tomahawk missile components",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
+    "date": "2026-12-18",
+    "summary": "Defense contractor RTX said on Friday it awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:14.615498+00:00"
+  },
+  {
+    "id": "e746406bae2322bd",
+    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+    "link": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review",
+    "date": "2026-12-18",
+    "summary": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.802205+00:00"
+  },
+  {
+    "id": "b9d572c63497d2f7",
+    "title": "When high-density edge computing requires a different thermal-management approach",
+    "link": "https://breakingdefense.com/2026/12/when-high-density-edge-computing-requires-a-different-thermal-management-approach",
+    "date": "2026-12-18",
+    "summary": "[Sponsored] With cooling technology derived from the high performance computing infrastructure industry, battlefield processing is rethought.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.803217+00:00"
+  },
+  {
+    "id": "90c7b796ce6a4ec8",
+    "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
+    "link": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon",
+    "date": "2026-12-18",
+    "summary": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.804175+00:00"
+  },
+  {
+    "id": "2df0da29aa0076d5",
+    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+    "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
+    "date": "2026-12-18",
+    "summary": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.805103+00:00"
+  },
+  {
+    "id": "4089ab836709c0b7",
+    "title": "To build drones for the front lines, you have to go to the front lines",
+    "link": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines",
+    "date": "2026-12-18",
+    "summary": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.806175+00:00"
+  },
+  {
+    "id": "9f9ff627846cc810",
+    "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+    "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help",
+    "date": "2026-12-18",
+    "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.807279+00:00"
+  },
+  {
+    "id": "fdad7f954f0d4684",
+    "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+    "link": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review",
+    "date": "2026-12-18",
+    "summary": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:15.809066+00:00"
+  },
+  {
+    "id": "bea6986220bce71e",
+    "title": "‘Fulfill the Demands of Our Country’",
+    "link": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+    "date": "2026-12-18",
+    "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S. forces in the Atlantic, the largest naval buildup in the Caribbean Sea since the Cuban Missile Crisis launched the mission to capture former Venezuelan president Nicolás Maduro. Six weeks later, the U.S. kicked off Operation Epic Fury in late February with two carriers and more than a dozen destroyers",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:17.045130+00:00"
+  },
+  {
+    "id": "3e0eedcb85fced29",
+    "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+    "link": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+    "date": "2026-12-18",
+    "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s most intensive at-sea sustainment demonstration to date. According to U.S. Army Western Hemisphere Command, the mission marks the service’s first-ever use of a USV for theater-level resupply tasks. “The mission supports U.S. Southern Command and will test how autonomous systems can sustain dispersed forces over long…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:17.047764+00:00"
+  },
+  {
+    "id": "737bae7cf21d7ec9",
+    "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
+    "link": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+    "date": "2026-12-18",
+    "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials earlier this month. “We told the Navy we would deliver Arkansas before the end of the year and our shipbuilders met that commitment,” said Bryan Caccavale, NNS vice president of program management, in an HII news release. “Seeing Arkansas prepare to join the fleet is a testament to the importance of the work of the…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:17.050433+00:00"
+  },
+  {
+    "id": "aaaeff0ffa49dcbf",
+    "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+    "link": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+    "date": "2026-12-18",
+    "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East. Aircraft carrier USS George Washington (CVN-73) returned on Saturday to Yokosuka, following a seven-month patrol to U.S. 7th and 5th fleets, reported USNI News. Following its return, the carrier conducted an all-hands call on Friday. Also returning to CFAY on Saturday was destroyer USS John Finn (DDG-113), which concluded a 337-day…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:17.053115+00:00"
+  },
+  {
+    "id": "e51b04d5610685dd",
+    "title": "Slovakia’s national interests could bring it closer to Ukraine",
+    "link": "https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine",
+    "date": "2026-12-18",
+    "summary": "Despite Bratislava’s overtures to Moscow, Slovakia’s interests in prosperity for its eastern regions and energy security make a compelling case for closer ties with Kyiv.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.239089+00:00"
+  },
+  {
+    "id": "d5b7c81e69e09f4a",
+    "title": "The US-South Korean civil nuclear alliance",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance",
+    "date": "2026-12-18",
+    "summary": "The United States and South Korea can leverage a new strategic partnership to meet demand for nuclear energy around the world.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.242880+00:00"
+  },
+  {
+    "id": "90461bd1a7b48719",
+    "title": "Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls",
+    "date": "2026-12-18",
+    "summary": "Read the full article here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.243902+00:00"
+  },
+  {
+    "id": "71cb24b34fd4d195",
+    "title": "Lichfield quoted in Al Jazeera on China’s economic leverage over the US through export controls",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-in-al-jazeera-on-chinas-economic-leverage-over-the-us-through-export-controls",
+    "date": "2026-12-18",
+    "summary": "Read the full article here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.251253+00:00"
+  },
+  {
+    "id": "69142035c2fd086f",
+    "title": "Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance",
+    "link": "https://www.atlanticcouncil.org/uncategorized/hoversen-quoted-in-wall-street-journal-on-the-impacts-of-the-oil-market-and-semiconductor-industry-on-dollar-dominance",
+    "date": "2026-12-18",
+    "summary": "Read the full article here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.261627+00:00"
+  },
+  {
+    "id": "42b7afa5008b4003",
+    "title": "Lichfield interviewed on Voice of America about Russia’s military economy and budget",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget",
+    "date": "2026-12-18",
+    "summary": "Watch the full interview here",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:29.262190+00:00"
+  },
+  {
+    "id": "1f0318d198610e5a",
+    "title": "Defense to Offense: Leveraging Uncrewed Systems for NATO’s Eastern Flank",
+    "link": "https://cepa.org/comprehensive-reports/defense-to-offense-leveraging-uncrewed-systems-for-natos-eastern-flank",
+    "date": "2026-12-18",
+    "summary": "A drone’s price tells NATO what it costs to buy one. It tells planners much less about whether a unit can afford to lose one.",
+    "source": "CEPA (Center for European Policy Analysis)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:30.637900+00:00"
+  },
+  {
+    "id": "ce5a4a7199282366",
+    "title": "Inside the Black Box: Studying Russia in a Time of War",
+    "link": "https://icds.ee/en/inside-the-black-box-studying-russia-in-a-time-of-war",
+    "date": "2026-12-18",
+    "summary": "On 16 December, the International Centre for Defence and Security (ICDS) and the Johan Skytte Institute of Political Studies of the University of Tartu held a policy seminar on understanding developments inside Russia and their impact on the wider European security environment.",
+    "source": "ICDS (Estonia)",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:32.877191+00:00"
+  },
+  {
+    "id": "f3eb6cdd276cbf92",
+    "title": "Cognitive Warfare: Estonian and Japanese Perspectives in Dialogue",
+    "link": "https://icds.ee/en/cognitive-warfare-estonian-and-japanese-perspectives-in-dialogue",
+    "date": "2026-12-18",
+    "summary": "On 10 December, the International Centre for Defence and Security (ICDS) hosted a panel discussion bringing Estonian and Japanese perspectives into dialogue on cognitive warfare and how democratic societies can respond to adversarial influence in the grey zone.",
+    "source": "ICDS (Estonia)",
+    "source_region": "eu",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:32.878544+00:00"
+  },
+  {
+    "id": "3445e4b24e1fa33c",
+    "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+    "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "date": "2026-12-18",
+    "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:32:35.588500+00:00"
   },
   {
     "id": "2e35141adea1bbce",
@@ -1602,6 +2446,24 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-18T12:01:52.516019+00:00"
+  },
+  {
+    "id": "cf8ab32fb8b80683",
+    "title": "Sleuthing Hobby & Taste Platforms OSINT: Connecting Book Reviews and Spotify Playlists",
+    "link": "https://osintnewsletter.com/p/135",
+    "date": "2026-12-17",
+    "summary": "How to investigate Spotify, Last.fm, Goodreads, and Letterboxd details for OSINT investigations.",
+    "source": "The OSINT Newsletter",
+    "source_region": "other",
+    "subject_region": "other",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [
+      "intelligence"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:40.874732+00:00"
   },
   {
     "id": "6a87a3aed61706bb",
@@ -6636,6 +7498,22 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-15T00:39:40.053318+00:00"
+  },
+  {
+    "id": "5753c42db92984d2",
+    "title": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media",
+    "link": "https://www.iss.europa.eu/press/rossella-marangio-and-katarzyna-sidlos-analysis-featured-moroccan-and-spanish-media",
+    "date": "2026-12-11",
+    "summary": "Rossella Marangio and Katarzyna Sidło's Analysis featured in Moroccan and Spanish media marianna.liana… Rossella Marangio and Katarzyna Sidło's interactive Analysis, 'Levers of influence: Mapping international engagement across Africa, the Middle East and the Gulf' , was highlighted by Moroccan media Yabiladi and Spanish newspaper La Razón (in Spanish). Drawing on the publication's extensive data, both articles examine Morocco's position as the largest recipient of US and Israeli arms shipments to Africa, as well as broader Moroccan-Israeli military cooperation. Press media La Razón",
+    "source": "EUISS",
+    "source_region": "eu",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-19T11:31:54.493648+00:00"
   },
   {
     "id": "772fadfca8a15ecd",
