@@ -1,5 +1,120 @@
 [
   {
+    "id": "09bf573b0f4c0fbe",
+    "title": "L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone",
+    "link": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone",
+    "date": "2026-12-20",
+    "summary": "Outre le renouvellement des blindés médians de l’armée de Terre, le programme SCORPION [Synergie du contact renforcée par la polyvalence et l’infovalorisation] vise à établir un nouveau standard en matière de combat collaboratif, infocentré et infovalorisé. Et cela grâce à la Vétronique commune SCORPION [VCS], c’est à dire l’électronique embarquée à bord des engins Griffon,...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:24.360555+00:00"
+  },
+  {
+    "id": "c3cb6dc2a8be9810",
+    "title": "China records first shipment of gallium to the US since 2023",
+    "link": "https://reut.rs/4DgOEyA",
+    "date": "2026-12-20",
+    "summary": "China sent in November its first shipment of gallium to the United States since ​introducing export controls on the strategic metal ‌in 2023, customs data showed on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.451337+00:00"
+  },
+  {
+    "id": "dfde2bc4883670df",
+    "title": "NBULL French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports",
+    "link": "https://reut.rs/4kmpuad",
+    "date": "2026-12-20",
+    "summary": "French prosecutors have valued funds stolen in a cyberattack on Credit ​Mutuel Arkea bank at €220 million ($235 million), ‌roughly double early estimates, business daily Les Echos reported at the weekend, citing the Paris ​prosecutor's office.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.453057+00:00"
+  },
+  {
+    "id": "414b2f1a1c2a2c2b",
+    "title": "US Senate blocks defense policy bill; approves FISA renewal",
+    "link": "https://reut.rs/4u5rbfD",
+    "date": "2026-12-20",
+    "summary": "The US Senate refused on Sunday ​to advance legislation ‌setting defense policy for the coming year, ​despite Republican leaders' ​attempts to pass the ⁠measure before Democrats ​take control of Congress ​on January 3.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.455938+00:00"
+  },
+  {
+    "id": "4f4c28e905ef1d79",
+    "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+    "link": "https://reut.rs/3W0A6Cq",
+    "date": "2026-12-20",
+    "summary": "A drone launched by ​Yemen's Houthis struck ‌Khazeen Gas Co in Saudi Arabia's ​Red Sea ​city of Jeddah, the ⁠Saudi-led coalition ​said on Sunday, ​amid escalating hostilities between the kingdom and ​the Iran-aligned ​group.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.461136+00:00"
+  },
+  {
+    "id": "b8bf3aca1bdf30e9",
+    "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+    "link": "https://reut.rs/4k13kZW",
+    "date": "2026-12-20",
+    "summary": "Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a ​week after a huge explosion killed 50, with little chance of ‌finding any survivors.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.464916+00:00"
+  },
+  {
+    "id": "0838db3c7841a6ff",
+    "title": "Australia’s Home Affairs hit by cyber attack on online services",
+    "link": "https://reut.rs/49so4VB",
+    "date": "2026-12-20",
+    "summary": "Australia’s Department of Home Affairs said on Sunday it was ​responding to a cyberattack that ‌had hit some \"non-core\" online services, the latest in a wave of cyber incidents ​in Australia.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.469222+00:00"
+  },
+  {
     "id": "a1f8abd9f2194c3b",
     "title": "Le programme de Véhicule blindé d’aide à l’engagement est «à la dérive», déplore un rapport parlementaire",
     "link": "https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire",
@@ -96,6 +211,141 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-19T11:32:14.613146+00:00"
+  },
+  {
+    "id": "e84ccc38c004ee67",
+    "title": "Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS",
+    "link": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds",
+    "date": "2026-12-19",
+    "summary": "L’introduction en Bourse de KNDS attendra, malgré l’accord trouvé en juin dernier par Paris et Berlin sur la «gouvernance et la stratégie» du spécialiste franco-allemand de l’armement terrestre. Afin de permettre à la famille Bode-Wegmann, de se désengager du capital de KNDS, il fut convenu que le gouvernement fédéral allemand allait acquérir 40 % des...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:24.363249+00:00"
+  },
+  {
+    "id": "88ffd57dc43507d7",
+    "title": "La construction des infrastructures dédiées à un 6e escadron de Rafale a commencé sur la base aérienne d’Orange",
+    "link": "https://www.opex360.com/2026/12/19/la-construction-des-infrastructures-dediees-a-un-6e-escadron-de-rafale-a-commence-sur-la-base-aerienne-dorange",
+    "date": "2026-12-19",
+    "summary": "En février 2023, la Direction de l’immobilier et de l’infrastructure de défense [D2ID, ex-SID] donna le coup d’envoi à la construction des infrastructures devant accueillir un 5e escadron de Rafale sur la base aérienne 115 «Capitaine de Seynes» d’Orange-Caritat [BA 115]. Il s’agissait de démolir et de reconstruire les bâtiments dédiés à la maintenance des...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:24.365169+00:00"
+  },
+  {
+    "id": "641f51fbe2e0dfe2",
+    "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China – European Council on Foreign Relations",
+    "link": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china",
+    "date": "2026-12-19",
+    "summary": "Economic cooperation between the EU and Taiwan falls short of its potential. While Europeans need to be mindful of Chinese retaliation, they should pursue close",
+    "source": "ECFR",
+    "source_region": "eu",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:28.912206+00:00"
+  },
+  {
+    "id": "fb2057d0ab1b263c",
+    "title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO",
+    "link": "https://www.csis.org/analysis/inside-russias-sabotage-campaign",
+    "date": "2026-12-19",
+    "summary": "The war in Ukraine is spreading into Europe because of a deliberate Russian campaign of sabotage. Russian intelligence agencies, led by the military intelligence service, or GRU, have orchestrated bom...",
+    "source": "CSIS",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "intelligence",
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:32.818255+00:00"
+  },
+  {
+    "id": "2f0037bd4a70cad4",
+    "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+    "link": "https://reut.rs/3XNcfXn",
+    "date": "2026-12-19",
+    "summary": "The US intelligence community has assessed that the GRU, Russia's ​military intelligence directorate, was behind ‌the explosions at a Serbian explosives plant, according to a New York Times ​report.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.481759+00:00"
+  },
+  {
+    "id": "63dac7d9253f7ec3",
+    "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+    "link": "https://reut.rs/4Dr0Dtw",
+    "date": "2026-12-19",
+    "summary": "Yemen's ​Iran-aligned Houthis threatened to strike Saudi Arabia's ‌Red Sea ports on Saturday after Saudi-led forces targeted Yemen's port of Ras Isa.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.486778+00:00"
+  },
+  {
+    "id": "5affcf38dd517335",
+    "title": "Three people rescued after US strike on suspected drug boat, WSJ reports",
+    "link": "https://reut.rs/4Dbh0dw",
+    "date": "2026-12-19",
+    "summary": "Three people survived a US ​military strike on ‌a suspected drug boat off the coast ​of South ​America on Friday evening ⁠and were rescued ​by a nearby ​commercial vessel, the Wall Street Journal reported on ​Saturday, citing ​US officials familiar with the ‌matter.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.491842+00:00"
+  },
+  {
+    "id": "4d63a928b5c04206",
+    "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+    "link": "https://reut.rs/4D9TCwL",
+    "date": "2026-12-19",
+    "summary": "Chile's environmental regulator has ​ordered the suspension ‌of Anglo American's Los Bronces copper ​mine near ​Santiago after securing court ⁠authorization, following ​discharges that authorities ​said damaged water quality in a nearby stream.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-20T11:41:45.496436+00:00"
   },
   {
     "id": "38815a52bfe73a3d",
