@@ -1,5 +1,203 @@
 [
   {
+    "id": "ad9e7284f70a6327",
+    "title": "This Week in Missiles, 24 December 2026: Ukraine's First Successful FP-7 Ballistic Missile Strike",
+    "link": "https://missilematters.substack.com/p/this-week-in-missiles-24-december",
+    "date": "2026-12-25",
+    "summary": "Also: Elbit and Diehl win German EXTRA artillery rocket orders, the EU backs MBDA's AQUILA hypersonic interceptor, Denmark plans Aster 30 production, and more.",
+    "source": "Missile Matters",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:35.232172+00:00"
+  },
+  {
+    "id": "d16f937f5bcc1d42",
+    "title": "Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard",
+    "link": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard",
+    "date": "2026-12-25",
+    "summary": "Encore mis en œuvre par le 4e Régiment de Chasseurs [RCh], rattaché à la 27e Brigade d’Infanterie de Montagne [BIM], l’engin blindé de reconnaissance et d’appui-feu AMX-10RCR a eu maintes occasions de démontrer sa capacité à évoluer en milieu montagnard, comme par exemple en Afghanistan. Son successeur, le Jaguar, saura-t-il en faire autant ? Pour...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:46.549315+00:00"
+  },
+  {
+    "id": "db235aa010d40cc0",
+    "title": "Zone Militaire vous souhaite un très joyeux Noël 2026 !",
+    "link": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026",
+    "date": "2026-12-25",
+    "summary": "Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. Une pensée particulière pour ceux qui, ici ou ailleurs, au bout du monde ou dans le silence d’un...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:46.551132+00:00"
+  },
+  {
+    "id": "f32b21a382d74013",
+    "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+    "link": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6",
+    "date": "2026-12-25",
+    "summary": "Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It is hard for most to come to terms with the horrors of the Western Front, and equally challenging to understand the willingness of soldiers to set aside their differences in the midst of so much death. The actions of the Christmas Truce do not echo with the heroism",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:01.109716+00:00"
+  },
+  {
+    "id": "94b277b7038a01f8",
+    "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+    "link": "https://reut.rs/4BNzrmT",
+    "date": "2026-12-25",
+    "summary": "An air attack struck a vessel attempting to unload a ​fuel cargo at Yemen's Ras Isa port ‌on Friday, two Yemeni military sources told Reuters, as fighting continues between Yemen's Iran-aligned Houthis and the ​Saudi-led coalition.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.386277+00:00"
+  },
+  {
+    "id": "27ff3178679847ce",
+    "title": "Finland's president says object shot down in Finland was a Russian cruise missile",
+    "link": "https://reut.rs/3YOJrOv",
+    "date": "2026-12-25",
+    "summary": "An unmanned flying object that ​was shot down in Finnish ‌airspace on Wednesday is believed to have been ​a Russian cruise ​missile launched from an aircraft, ⁠Finland's President Alexander ​Stubb said on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.390598+00:00"
+  },
+  {
+    "id": "c55eeca62b9e048b",
+    "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+    "link": "https://reut.rs/4B4GWWF",
+    "date": "2026-12-25",
+    "summary": "Residents of Tokyo's ‌Akishima suburb on Friday sued developer GLP to halt construction of a data centre and logistics complex they contend would threaten their well-being, with their lawyers saying it is the first lawsuit in Japan filed directly against a data centre developer.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.395387+00:00"
+  },
+  {
+    "id": "41391f5d6e9ae962",
+    "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+    "link": "https://reut.rs/4lqpqY5",
+    "date": "2026-12-25",
+    "summary": "Sudan's armed forces said on Friday that they were battling fighters from the paramilitary Rapid Support ​Forces that had crossed the border from Ethiopia.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.402843+00:00"
+  },
+  {
+    "id": "06b7d9eff2eacaca",
+    "title": "Detained former Ugandan military chief and opposition leader released",
+    "link": "https://reut.rs/4B5Thd6",
+    "date": "2026-12-25",
+    "summary": "A former military chief turned opposition leader in Uganda who was detained ​for alleged \"subversive activities\" has been released without ‌charge, a senior official of his party said in a post on X.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.407927+00:00"
+  },
+  {
+    "id": "c58c7901d19da4ed",
+    "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
+    "link": "https://reut.rs/4aikBcm",
+    "date": "2026-12-25",
+    "summary": "Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance ​tradition dating back over seven decades.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.416406+00:00"
+  },
+  {
+    "id": "0766f444de2fd136",
+    "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+    "link": "https://reut.rs/4BThl32",
+    "date": "2026-12-25",
+    "summary": "Japan plans to spend 370 billion yen($2.3 billion) over the next five years to develop rare earth-rich mud near a ​remote Pacific island, aiming for commercial production from fiscal 2031 as ‌it seeks to loosen China's grip on critical mineral supplies.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.423458+00:00"
+  },
+  {
+    "id": "9e256ef0dd00964e",
+    "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+    "link": "https://reut.rs/4kbLSSw",
+    "date": "2026-12-25",
+    "summary": "The soldiers, seated around a table in the southern Zaporizhzhia region, ‌said the 48-hour ceasefire certainly made their daily lives easier after weeks of particularly heavy Russian fire.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.424894+00:00"
+  },
+  {
     "id": "4fe94bc508d441c6",
     "title": "Le ministère des Armées se met en quête d’un nouvel hélicoptère pour la formation initiale des pilotes militaires",
     "link": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires",
@@ -450,6 +648,237 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-24T13:18:16.425444+00:00"
+  },
+  {
+    "id": "cd140ad8304d5646",
+    "title": "L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper",
+    "link": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper",
+    "date": "2026-12-24",
+    "summary": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement d’un impératif opérationnel, il peut être intéressant de permettre à un drone MALE [Moyenne Altitude Longue Endurance] MQ-9A Reaper de se poser sur un terrain secondaire. Le problème est qu’il faut être en mesure de le faire redécoller pour qu’il...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:46.553340+00:00"
+  },
+  {
+    "id": "e2f754523d99e71c",
+    "title": "La Royal Navy risque d’être dépourvue de frégates de lutte anti-sous-marine en 2028",
+    "link": "https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028",
+    "date": "2026-12-24",
+    "summary": "Publié en octobre, un rapport parlementaire britannique s’était inquiété de la capacité de la Royal Navy à traquer les sous-marins russes dans le Grand Nord. Normalement, celle-ci devrait aligner dix-huit navires dits de premier rang, à savoir treize frégates de type 23 et cinq destroyers de type 45 [classe Daring] dédiés à la défense aérienne....",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:46.555379+00:00"
+  },
+  {
+    "id": "6546a7477661f801",
+    "title": "L’Estonie confirme son intention de se doter à nouveau d’une aviation de combat avec l’achat de 6 chasseurs légers",
+    "link": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers",
+    "date": "2026-12-24",
+    "summary": "En 1938, l’Estonie négocia l’achat de douze avions de combat Spitfire MKI auprès du constructeur britannique Vickers Supermarine afin de remplacer les biplans Bristol Bulldog alors utilisés par sa force aérienne, créée vingt ans plus tôt. Mais ces appareils ne lui furent jamais livrés, Londres les ayant finalement affectés à la Royal Air Force, peu...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:06:46.557692+00:00"
+  },
+  {
+    "id": "d52474fedc6db735",
+    "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+    "link": "https://reut.rs/49LIwkj",
+    "date": "2026-12-24",
+    "summary": "Pope Leo on Thursday lamented the \"tangled threads\" of world affairs as he compared current geopolitical tensions to those at the ​height of the Cold War in the 1960s, and urged people ‌in a Christmas Eve sermon to serve God by helping others.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.438487+00:00"
+  },
+  {
+    "id": "047f056515cf44a1",
+    "title": "EXCLUSIVE: Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
+    "link": "https://reut.rs/4k8xme4",
+    "date": "2026-12-24",
+    "summary": "Turkey is set to start the transfer ​of Russian-made S-400 missile defense ‌systems to Indonesia in the coming hours, two people, including a US official, ​said on Thursday, a step that would ​pave the way for Ankara to ⁠purchase US-made F-35 fighter jets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.446945+00:00"
+  },
+  {
+    "id": "bd445ecf8d92e07b",
+    "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+    "link": "https://reut.rs/4goiU0u",
+    "date": "2026-12-24",
+    "summary": "US President Donald Trump told NBC News on Thursday ​that he would approve a crackdown on Chinese access ‌to sensitive American chip technology and sign into law a sweeping overhaul of US export controls prompted by the scandal at AI chip ​leader Nvidia .",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.460562+00:00"
+  },
+  {
+    "id": "f9e462f066f433da",
+    "title": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire",
+    "link": "https://reut.rs/4jWVeCM",
+    "date": "2026-12-24",
+    "summary": "The US and China extend their trade truce to July, but Beijing weighs a sweeping ban on rare earth exports.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.493117+00:00"
+  },
+  {
+    "id": "353798e807da1a31",
+    "title": "Indian central bank turned net seller of dollars in October, data shows",
+    "link": "https://reut.rs/3Y45Qaj",
+    "date": "2026-12-24",
+    "summary": "The Reserve Bank of India turned a net seller in the foreign exchange market ​in October, turning around from a four-month-long buying ‌streak as a surge in oil prices and foreign selling of Indian stocks pushed the rupee to near-record ​low levels.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:12.494965+00:00"
+  },
+  {
+    "id": "755c7242320d136f",
+    "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
+    "link": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
+    "date": "2026-12-24",
+    "summary": "A look at the stories that caught the eyes of our European audience.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:15.412506+00:00"
+  },
+  {
+    "id": "9f3a5c41919b342f",
+    "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
+    "link": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans",
+    "date": "2026-12-24",
+    "summary": "The new strategy, the first since 2023, seeks to end a “defensive-centric” posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:15.413900+00:00"
+  },
+  {
+    "id": "1a450768f0bbbf60",
+    "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
+    "link": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review",
+    "date": "2026-12-24",
+    "summary": "We don’t live and die by metrics, but it’s still fun to watch the numbers go up.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:15.414606+00:00"
+  },
+  {
+    "id": "b127c280c97b9b40",
+    "title": "EU Funds Continental Development for Corvettes, Unmanned Surface Vessels",
+    "link": "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels",
+    "date": "2026-12-24",
+    "summary": "PARIS — The European Union is bringing together defense firms across the continent to jointly develop corvettes and unmanned surface vessels designed to face threats encroaching on the bloc. Last month, on the showfloor of Euronaval – the world’s largest naval conference – the 27- country effort occupied a relatively tiny booth. The modest multi-million Euro investments, supported by the EU defense fund, reflected the fundamentals that the defense initiative wants to tackle in its effort to create European-designed and made capabilities. The small surface combatants and USV development comes…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:16.552275+00:00"
+  },
+  {
+    "id": "191820d4fe6c6c4d",
+    "title": "Report to Congress on U.S. Strategic Command",
+    "link": "https://news.usni.org/2026/12/24/report-to-congress-on-u-s-strategic-command",
+    "date": "2026-12-24",
+    "summary": "The following is the Dec. 14, 2026, Congressional Research Service report, U.S. Strategic Command. From the Report U.S. Strategic Command (USSTRATCOM or STRATCOM) is a Department of Defense (DOD) functional (as opposed to geographic) combatant command (CCMD) whose stated mission is to “conduct operations to deter strategic attack and employ forces, as directed, to guarantee the security of the nation and our allies.” (DOD is “using a secondary Department of War designation,” under Executive Order 14347 of September 5, 2025.) The department’s 2024 Report on the Nuclear Employment Strategy of…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:16.555443+00:00"
+  },
+  {
+    "id": "500c5ebc8d82d82f",
+    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "date": "2026-12-24",
+    "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-25T13:07:34.141748+00:00"
   },
   {
     "id": "82e8670d770d48a7",
