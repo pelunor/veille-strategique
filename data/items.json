@@ -1,5 +1,139 @@
 [
   {
+    "id": "aff82a9bc087b17f",
+    "title": "Malfunction, Mistake, or Message: Russia's Kh-101 in Finland",
+    "link": "https://missilematters.substack.com/p/malfunction-mistake-or-message-russias",
+    "date": "2026-12-27",
+    "summary": "What the missile's speed, altitude, and flight path suggest about Russian intent.",
+    "source": "Missile Matters",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:02.659346+00:00"
+  },
+  {
+    "id": "fd1bddaf06f773fa",
+    "title": "La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés",
+    "link": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses",
+    "date": "2026-12-27",
+    "summary": "Lors d’une opération dite de «basse intensité», l’évacuation d’un combattant gravement blessé vers un hôpital militaire [rôle 4] en France est assez rapide. Mais il en va tout autrement dans un conflit de haute intensité. En effet, comme cela est souligné dans le dernier numéro d’Esprit Défense, l’évacuation des blessés ne peut plus être «considérée...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:14.117052+00:00"
+  },
+  {
+    "id": "7daacdf42792e112",
+    "title": "Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006",
+    "link": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006",
+    "date": "2026-12-27",
+    "summary": "En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgétaires. Et cela alors que les Britanniques venaient de lancer le programme CVF [Carrier Vessel Future] afin de permettre à la...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:14.119065+00:00"
+  },
+  {
+    "id": "17360d8edd84f815",
+    "title": "Iraq appoints new navy and air defence commanders amid heightened security alert",
+    "link": "https://reut.rs/4lQMTC3",
+    "date": "2026-12-27",
+    "summary": "Iraq appointed new commanders of ​its navy and ‌air defence forces on Sunday, the ​state news ​agency reported.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.153151+00:00"
+  },
+  {
+    "id": "1dda3973395a58c7",
+    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "link": "https://reut.rs/3WLSlvG",
+    "date": "2026-12-27",
+    "summary": "Saturday's strike killed Hezbollah's military commander Mohammed Ali Sharf, known as Abu Issa, who oversaw planning operations ​and the rebuilding of capabilities, the group said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.154499+00:00"
+  },
+  {
+    "id": "cba585f9858d7108",
+    "title": "Iran prioritises military spending as war squeezes finances",
+    "link": "https://reut.rs/4DnRT7l",
+    "date": "2026-12-27",
+    "summary": "Iran plans to devote almost 13% of its public budget to bolstering its military ‌capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.155861+00:00"
+  },
+  {
+    "id": "60cda552a263a2a9",
+    "title": "Israeli shelling damages water pumping station in southern Syria",
+    "link": "https://reut.rs/4BY6oxh",
+    "date": "2026-12-27",
+    "summary": "Israeli artillery shelling damaged a water pumping station in Syria's southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria's energy ministry said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.160695+00:00"
+  },
+  {
+    "id": "3681e43de2acb73b",
+    "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+    "link": "https://reut.rs/3Y4UiDM",
+    "date": "2026-12-27",
+    "summary": "South Korea's SK Hynix said ​on Sunday it had ‌started mass production of its next-generation 8-layer HBM4E chips, as ​the Nvidia supplier seeks ​to fend off growing competition ⁠from rival Samsung Electronics ​in supplying critical components ​for AI data centres.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.185989+00:00"
+  },
+  {
     "id": "ac98118280137644",
     "title": "Pourquoi la Finlande n’invoque pas l’article 5 après l’intrusion d’un missile russe ?",
     "link": "https://legrandcontinent.eu/fr/2026/12/26/pourquoi-la-finlande-na-t-elle-pas-invoque-larticle-5-apres-lintrusion-dun-missile-russe",
@@ -160,6 +294,154 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-26T12:30:01.298581+00:00"
+  },
+  {
+    "id": "86fa6776cb4f1538",
+    "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés",
+    "link": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses",
+    "date": "2026-12-26",
+    "summary": "Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité. « Le constat est clair : nous ne sommes plus dans la logique des opérations extérieures des dernières années. Nous devons repenser des...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:14.121456+00:00"
+  },
+  {
+    "id": "b13d994e657c1185",
+    "title": "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
+    "link": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin",
+    "date": "2026-12-26",
+    "summary": "En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus précisément, cette arme est dotée du système «Advanced Impact», lequel augmente la vitesse de la cartouche de chevrotine d’environ 20...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:14.123723+00:00"
+  },
+  {
+    "id": "a8d71dca4f0c7f63",
+    "title": "Coinbase says hackers exploited bug to steal corporate cash",
+    "link": "https://reut.rs/4ADeIkJ",
+    "date": "2026-12-26",
+    "summary": "Coinbase said on Friday that a bug in its platform was ​exploited as hackers took \"a small ‌amount\" of the company's corporate cash, amid a wave of cyberattacks targeting businesses ​from banks to grocers around the ​world.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.190114+00:00"
+  },
+  {
+    "id": "bba8c757fb678c2a",
+    "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+    "link": "https://reut.rs/4BVhcw0",
+    "date": "2026-12-26",
+    "summary": "A Chilean environmental court ordered on Saturday an extension of ​the shutdown of Anglo American's ‌Los Bronces copper mine until January 15.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.191399+00:00"
+  },
+  {
+    "id": "595bdf86faf8e0ee",
+    "title": "Poland says Russian drone crashed on its territory",
+    "link": "https://reut.rs/4lr66tI",
+    "date": "2026-12-26",
+    "summary": "A Russian drone breached Polish airspace on Saturday, the ‌Polish army said, amid rising tensions on NATO's eastern flank after a series of similar incidents.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.195515+00:00"
+  },
+  {
+    "id": "78b3e562c189a9e1",
+    "title": "Israeli military says it struck senior Hezbollah member",
+    "link": "https://reut.rs/4jTODsI",
+    "date": "2026-12-26",
+    "summary": "The Israeli ​military said ‌on Saturday it ​struck ​a senior member ⁠of ​Hezbollah's military ​wing in the Mount ​Lebanon ​area of Lebanon \"to ‌remove ⁠an immediate threat,\" without ​providing ​details ⁠about the ​member's identity.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.201046+00:00"
+  },
+  {
+    "id": "bcbd87a439509e65",
+    "title": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+    "link": "https://reut.rs/4B9WtVg",
+    "date": "2026-12-26",
+    "summary": "Ukraine’s capital is attacked by Russian missiles and drones after a 48-hour Christmas truce ends.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.210810+00:00"
+  },
+  {
+    "id": "c9d8eaaf7177c167",
+    "title": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
+    "link": "https://reut.rs/4AGNvxu",
+    "date": "2026-12-26",
+    "summary": "Two women were killed ​and 24 people were ‌injured after shrapnel from an intercepted Houthi cruise missile fell in ​Saudi Arabia's Riyadh region, ​the Saudi Civil Defence said on ⁠Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.213049+00:00"
+  },
+  {
+    "id": "04d7476177fd62c2",
+    "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+    "link": "https://reut.rs/4BUDu0U",
+    "date": "2026-12-26",
+    "summary": "Iraq ordered its security and ​military forces to ‌raise their alert and combat readiness ​to the highest ​levels nationwide on Saturday ⁠and intensify ​intelligence efforts, the Security ​Media Cell said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-27T12:43:40.214486+00:00"
   },
   {
     "id": "ad9e7284f70a6327",
