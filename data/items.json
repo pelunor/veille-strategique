@@ -1,5 +1,842 @@
 [
   {
+    "id": "1049fec7071a2a7d",
+    "title": "L’armée américaine a un problème beaucoup plus grave qu’on ne le pense",
+    "link": "https://legrandcontinent.eu/fr/2026/12/28/larmee-americaine-a-un-probleme-beaucoup-plus-grave-quon-ne-le-pense",
+    "date": "2026-12-28",
+    "summary": "Une lecture à chaud des résultats du rapport secret de la RAND Corporation sur la guerre en Iran L’article L’armée américaine a un problème beaucoup plus grave qu’on ne le pense est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:39:11.562955+00:00"
+  },
+  {
+    "id": "f423ae47427266e2",
+    "title": "Une enquête a été ouverte après un nouvel incident survenu à bord de la frégate britannique HMS Glasgow",
+    "link": "https://www.opex360.com/2026/12/28/une-enquete-a-ete-ouverte-apres-un-nouvel-incident-survenu-a-bord-de-la-fregate-britannique-hms-glasgow",
+    "date": "2026-12-28",
+    "summary": "Mise en chantier en 2017 par BAE Systems, la frégate HMS Glasgow, tête de série de la classe «City» [ou type 26] qui comptera huit exemplaires, doit en principe effectuer ses essais à la mer dans le courant de l’année prochaine, l’objectif étant qu’elle soit livrée au ministère britannique de la Défense en 2028. Étant...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:39:41.209160+00:00"
+  },
+  {
+    "id": "5e575f54253ddf97",
+    "title": "Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane",
+    "link": "https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane",
+    "date": "2026-12-28",
+    "summary": "Les premiers signes sérieux d’une possible action militaire des États-Unis contre Cuba apparurent au mois de mai, quand le site d’information Axios s’était fait l’écho d’une note confidentielle du renseignement américain affirmant que les forces cubaines auraient acquis environ 300 drones d’attaques, aériens et navals, auprès de la Russie et de l’Iran à partir de...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:39:41.210943+00:00"
+  },
+  {
+    "id": "cd441b5db1f4984a",
+    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action",
+    "date": "2026-12-28",
+    "summary": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethality, while attacks on military medics, civilian hospitals, and population centers have compounded the strain on Ukraine’s medical infrastructure. This existential crisis forced Ukraine’s military and civilian healthcare systems to collaborate closely, ultimately spurring dramatic innovation. The battlefields of Gaza, Lebanon, and Israel reinforce the extraordinary demands…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:39:50.793364+00:00"
+  },
+  {
+    "id": "9dae5eac4eaa8f19",
+    "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+    "link": "https://reut.rs/4k4V4cr",
+    "date": "2026-12-28",
+    "summary": "The United States has decided to remove Chinese memory chipmaker ChangXin Memory Technologies ​from the Pentagon's list of \"Chinese military companies\", according ‌to a document posted to the Federal Register on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.269521+00:00"
+  },
+  {
+    "id": "0dcf38e67653c383",
+    "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
+    "link": "https://reut.rs/4Down2b",
+    "date": "2026-12-28",
+    "summary": "Waving Cuban and US flags, singing Cuba's national anthem and chanting \"long live free Cuba,\" crowds of people took to the streets of Miami's Little Havana ​neighborhood before dawn on Monday to celebrate US military strikes on the ‌communist-run island.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.274305+00:00"
+  },
+  {
+    "id": "6e55395a6c174024",
+    "title": "Rosstat delays key economic data publication again after October cyberattack",
+    "link": "https://reut.rs/4k1bjr7",
+    "date": "2026-12-28",
+    "summary": "Russia's state statistics agency has delayed for a second time the publication of key economic data, including October's industrial production, its website ​showed on Monday, as it struggles to deal ‌with the fallout from a cyberattack.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.279004+00:00"
+  },
+  {
+    "id": "c18bfb73d5f671e0",
+    "title": "Trump's Cuba strikes defy voters' midterm rebuke",
+    "link": "https://reut.rs/4ka0ulo",
+    "date": "2026-12-28",
+    "summary": "President Donald Trump's decision to bomb Cuba on Monday has offered a decisive answer to the question of whether his party's crushing midterm defeat would curb his appetite for military intervention abroad.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.280204+00:00"
+  },
+  {
+    "id": "cbb47369fd00e276",
+    "title": "Investor risk aversion flares after US attacks on Cuba",
+    "link": "https://reut.rs/4lyPXCC",
+    "date": "2026-12-28",
+    "summary": "US warplanes bombed military facilities in Cuba's capital Havana early on Monday to destroy drones and other weapons, President Donald Trump said, adding a ​layer of geopolitical risk to financial markets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.281446+00:00"
+  },
+  {
+    "id": "0bbc7f8fca09c907",
+    "title": "PODCAST: US strikes Cuba",
+    "link": "https://reut.rs/4ltsh2r\"",
+    "date": "2026-12-28",
+    "summary": "The US struck military facilities and destroyed offensive drones in Cuba's capital Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.285061+00:00"
+  },
+  {
+    "id": "2ed5d09795e37b47",
+    "title": "PODCAST: US strikes Cuba",
+    "link": "https://reut.rs/4DDsPtg\"",
+    "date": "2026-12-28",
+    "summary": "The US struck military facilities and destroyed offensive drones in Cuba's capital Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.287908+00:00"
+  },
+  {
+    "id": "2c2a717da93c07db",
+    "title": "US urges its citizens in Cuba to shelter in place, remain out of sight",
+    "link": "https://reut.rs/3VWo39f",
+    "date": "2026-12-28",
+    "summary": "The US government urged all American citizens in Cuba ​to shelter in place and remain out ‌of sight after President Donald Trump announced that US warplanes had bombed military facilities in Cuba's capital Havana ​on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.289266+00:00"
+  },
+  {
+    "id": "01a258207d84fa93",
+    "title": "PODCAST: US strikes Cuba",
+    "link": "https://reut.rs/4Ba5Ynt",
+    "date": "2026-12-28",
+    "summary": "The US struck military facilities and destroyed offensive drones in Cuba's capital Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.290909+00:00"
+  },
+  {
+    "id": "9778841e74d87b11",
+    "title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
+    "link": "https://reut.rs/4BOFtns",
+    "date": "2026-12-28",
+    "summary": "Stocks of crude oil ​in the ‌US Strategic Petroleum Reserve fell ​by about ​3.7 million barrels ⁠to 255.7 ​million barrels last ​week, their lowest level in records ​dating ​back to 1982, according ‌to ⁠data from the Department of Energy.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.293838+00:00"
+  },
+  {
+    "id": "ffe6dcd8d32a963e",
+    "title": "Cubans jolted out of bed by US military strikes on Havana port",
+    "link": "https://reut.rs/3WKJevc",
+    "date": "2026-12-28",
+    "summary": "Ordenis Boloy was asleep in his home on the outskirts of Cuba's ‌capital Havana early on Monday morning when he heard the powerful explosions from US F-35 fighter jets striking Cuban military installations some 100 meters (330 feet) from his house.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.296354+00:00"
+  },
+  {
+    "id": "5fe73f4fdcd17a14",
+    "title": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba",
+    "link": "https://reut.rs/4k9ImI5",
+    "date": "2026-12-28",
+    "summary": "Spanish airline Air Europa said ​on Monday it had cancelled its flights ‌to Cuba scheduled for Monday and Tuesday following a US military strike on the island, ​reversing an earlier decision to ​maintain its five weekly flights on ⁠the Madrid-Havana route.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.297822+00:00"
+  },
+  {
+    "id": "c17f5ceb9278fb4f",
+    "title": "Britain voices concern over US strikes on Cuba, urges respect for international law",
+    "link": "https://reut.rs/4AMl5CA",
+    "date": "2026-12-28",
+    "summary": "Britain expressed concern on Monday ‌over US military strikes on Cuba, saying all actions must be judged against ​international law and that ​it had not been involved in ⁠the operation.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.299080+00:00"
+  },
+  {
+    "id": "4750ef056b411017",
+    "title": "Israel to reassess natural gas export policy as local AI energy needs grow",
+    "link": "https://reut.rs/4k5pU3u",
+    "date": "2026-12-28",
+    "summary": "Israel's new energy minister on Monday ordered an urgent review of the country's natural gas export policy, saying more energy may ​be needed for domestic purposes as demand from AI data centres ‌grows.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.302964+00:00"
+  },
+  {
+    "id": "1bbe1edaf4b224d7",
+    "title": "US strikes on Cuba: What we know so far",
+    "link": "https://reut.rs/3XXL3W4",
+    "date": "2026-12-28",
+    "summary": "President Donald Trump said on Monday that the US had struck military facilities in Cuba and destroyed offensive drones.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.304755+00:00"
+  },
+  {
+    "id": "d128ad2f4dbf64e8",
+    "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+    "link": "https://reut.rs/4kBBW5Z",
+    "date": "2026-12-28",
+    "summary": "President Donald Trump announced a US strike against Cuba on Monday, sharply escalating a pressure campaign that began in earnest after the US military ousted former Venezuelan leader Nicolas Maduro one year ago.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.307209+00:00"
+  },
+  {
+    "id": "bad9ba0ca68ec147",
+    "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations",
+    "link": "https://reut.rs/4ltJSr3",
+    "date": "2026-12-28",
+    "summary": "China said on Monday it \"strongly condemns\" US strikes on targets in Cuba ​and urged the US to cease its military operations immediately.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.310410+00:00"
+  },
+  {
+    "id": "d382cf1955e30377",
+    "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
+    "link": "https://reut.rs/4AIrRcx",
+    "date": "2026-12-28",
+    "summary": "Cuban President Miguel Diaz-Canel on Monday rejected Washington's justification for a military strike on the island, ​saying Cuba had no offensive weapons intended to strike ‌US territory and would not have them in future.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.311878+00:00"
+  },
+  {
+    "id": "2ab81f4244484349",
+    "title": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+    "link": "https://reut.rs/4lDPcIx",
+    "date": "2026-12-28",
+    "summary": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.312968+00:00"
+  },
+  {
+    "id": "125290289a1fbcd6",
+    "title": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant",
+    "link": "https://reut.rs/4ASn08B",
+    "date": "2026-12-28",
+    "summary": "Russia's Rosatom has begun the physical start-up of Turkey's new Akkuyu nuclear power plant and is in talks to participate ​in a new project, the head of the state nuclear corporation ‌said on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.314466+00:00"
+  },
+  {
+    "id": "d2f473a8e1efbea8",
+    "title": "US strikes on Cuba: What we know so far",
+    "link": "https://reut.rs/4BWlN11",
+    "date": "2026-12-28",
+    "summary": "President Donald Trump said on Monday that the US had struck military facilities in Cuba and destroyed offensive drones.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.319675+00:00"
+  },
+  {
+    "id": "4f23daa63e76a414",
+    "title": "Lufthansa Group suspends Havana overflights after US strikes",
+    "link": "https://reut.rs/4una88T",
+    "date": "2026-12-28",
+    "summary": "Lufthansa Group has ​suspended flights over ‌Havana's airspace for at least 24 hours ​as a precautionary ​measure, the Germany-based company ⁠said on Monday ​after the United ​States said it had struck military facilities in the Cuban ​capital.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.321151+00:00"
+  },
+  {
+    "id": "b53394a6d4c4d705",
+    "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+    "link": "https://reut.rs/4kixdVM",
+    "date": "2026-12-28",
+    "summary": "South Africa on Monday condemned United ​States military strikes against Cuba, ‌accusing Washington of violating international law and calling for urgent United Nations intervention.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.324307+00:00"
+  },
+  {
+    "id": "125512af45c99a47",
+    "title": "Cuban state media confirms US strikes on Havana port",
+    "link": "https://reut.rs/4ajzs6i",
+    "date": "2026-12-28",
+    "summary": "Cuba's state-run newspaper Granma reported ​on Monday that ‌facilities at the port of Havana ​had been ​attacked by the United ⁠States early ​in the morning, marking ​the first acknowledgment by Cuban state media ​of military ​strikes previously announced by US ‌President ⁠Donald Trump.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.325963+00:00"
+  },
+  {
+    "id": "82ec8d77c1737fcb",
+    "title": "Cuban envoy to Spain condemns US strike, says Cuba will defend itself",
+    "link": "https://reut.rs/4Df9v5c",
+    "date": "2026-12-28",
+    "summary": "Cuba's ambassador to Spain on Monday described the US military strike ​against the island announced by President Donald Trump ‌as a \"completely criminal act\" and said his country had a right to defend itself.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.329254+00:00"
+  },
+  {
+    "id": "d4353312ae1442f2",
+    "title": "World reacts to US military strikes on Cuba announced by Trump",
+    "link": "https://reut.rs/4AIe8T3",
+    "date": "2026-12-28",
+    "summary": "Following are reactions to US President Donald Trump's announcement on Monday that American forces had struck military facilities in Cuba's capital Havana and destroyed what he described as ​offensive weapons.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.331547+00:00"
+  },
+  {
+    "id": "34256a1aaf655390",
+    "title": "Trump says US struck military targets in Cuba, destroyed weapons",
+    "link": "https://reut.rs/4lyNfwU",
+    "date": "2026-12-28",
+    "summary": "President Donald Trump said on Monday that US forces had struck military facilities in Cuba's capital Havana and destroyed what he described as offensive ​weapons, announcing the attack in a Truth Social post at 2:08 ‌a.m. ET (0708 GMT).",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.332942+00:00"
+  },
+  {
+    "id": "06d22889fbae401a",
+    "title": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
+    "link": "https://reut.rs/4B2YceR",
+    "date": "2026-12-28",
+    "summary": "US-based ​Virtus Minerals has agreed a $475 million credit facility with British investment firm Gemcorp ‌Capital to help restart copper and cobalt production at two sites in the Democratic Republic of Congo, the companies said in a joint statement on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.338747+00:00"
+  },
+  {
+    "id": "2cad78a3718e55f2",
+    "title": "Live: Trump says US has launched military strike against Cuba",
+    "link": "https://reut.rs/3YxqqA2",
+    "date": "2026-12-28",
+    "summary": "US President Donald Trump said on social media on Monday that the US military has launched a precision strike against Cuba, destroying a military facility and naval shipyard in the capital, Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.340845+00:00"
+  },
+  {
+    "id": "4ef34dfa3575cb9a",
+    "title": "Live: Trump says US has launched military strike against Cuba",
+    "link": "https://reut.rs/4DlQJt3",
+    "date": "2026-12-28",
+    "summary": "US President Donald Trump said on social media on Monday that the US military has launched a precision strike against Cuba, destroying a military facility and naval shipyard in the capital, Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.346859+00:00"
+  },
+  {
+    "id": "704727d449fe54f2",
+    "title": "Live: Trump says US has launched military strike against Cuba",
+    "link": "https://reut.rs/4ukW0wW",
+    "date": "2026-12-28",
+    "summary": "US President Donald Trump said on social media on Monday that the US military has launched a precision strike against Cuba, destroying a military facility and naval shipyard in the capital, Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.348048+00:00"
+  },
+  {
+    "id": "b195a20bb18b949d",
+    "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+    "link": "https://reut.rs/4lRHf2z",
+    "date": "2026-12-28",
+    "summary": "South Korea has launched \"all-out efforts\" to fix errors reported by users of a free, government-backed artificial intelligence service called \"AI for All,\" a ​senior official in the presidential office said on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.350982+00:00"
+  },
+  {
+    "id": "b5b371b92a5d7b8f",
+    "title": "Swisscom CEO says cyberattacks have surged since late September",
+    "link": "https://reut.rs/4m7emiK",
+    "date": "2026-12-28",
+    "summary": "Swisscom has faced a surge in cyberattacks since late September, the Swiss telecoms group's CEO ​was quoted as saying on Monday, warning ‌that the speed at which software vulnerabilities are exploited has shot up.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.352647+00:00"
+  },
+  {
+    "id": "930c8693aed86711",
+    "title": "Trump says US military launched precision strike against Cuba",
+    "link": "https://reut.rs/3W6u8A0",
+    "date": "2026-12-28",
+    "summary": "US President Donald Trump said ​on Monday that ‌the US military had launched a ​precision strike ​against Cuba.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.353499+00:00"
+  },
+  {
+    "id": "a28affc0c611afd1",
+    "title": "Trump says US military launched precision strike against Cuba",
+    "link": "https://reut.rs/3YxoO9s",
+    "date": "2026-12-28",
+    "summary": "US President Donald Trump said ​on Monday that ‌the US military had launched a ​precision strike ​against Cuba.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.354341+00:00"
+  },
+  {
+    "id": "8fc84e5f9f4f3e8b",
+    "title": "Bangladesh's ousted PM Hasina heads home despite death sentence",
+    "link": "https://reut.rs/3Y89XCf",
+    "date": "2026-12-28",
+    "summary": "Sheikh Hasina, who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She's now planning to embark on ​another risky gamble: returni...",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.365932+00:00"
+  },
+  {
+    "id": "08042a05ca3dcbcb",
+    "title": "Petrovietnam Gas starts building $1.1 billion LNG terminal",
+    "link": "https://reut.rs/4m92gWi",
+    "date": "2026-12-28",
+    "summary": "Petrovietnam Gas has started building a new liquefied natural gas terminal ​in central Vietnam, the government said on ‌Monday, as the Southeast Asian country ramps up LNG imports.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.369926+00:00"
+  },
+  {
+    "id": "b204120ece542337",
+    "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+    "link": "https://reut.rs/4fYhhGR",
+    "date": "2026-12-28",
+    "summary": "Oil prices fell on Monday morning as US efforts to open direct talks with Iran raised ​hopes of easing tensions in the Middle East.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.375551+00:00"
+  },
+  {
+    "id": "9942299b35127ad0",
+    "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking",
+    "link": "https://reut.rs/3WbVp42",
+    "date": "2026-12-28",
+    "summary": "Malayan Banking late on Sunday said a cyberattack on its web banking ​platform in Singapore led to unauthorised ‌fund transfers and affected more than 1,100 customers, the latest in a string of worldwide cyber breaches.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.377227+00:00"
+  },
+  {
+    "id": "0b5518e7239b49f5",
+    "title": "Bangladesh's ousted PM Hasina heads home despite death sentence",
+    "link": "https://reut.rs/4api0gJ",
+    "date": "2026-12-28",
+    "summary": "Sheikh Hasina, who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She's now planning to embark on ​another risky gamble: returning from exile in India to a country that has sentenced her to death.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.383943+00:00"
+  },
+  {
+    "id": "2d5f59ae0130fb81",
+    "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+    "link": "https://reut.rs/3YxWl3n",
+    "date": "2026-12-28",
+    "summary": "Malayan Banking said it has restricted web banking access for its clients in Singapore after a cybersecurity incident ​led to unauthorised money transfers amounting to S$227,000 ($174,803.63).",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.385424+00:00"
+  },
+  {
+    "id": "29c86fe51e81d4c4",
+    "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+    "link": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech",
+    "date": "2026-12-28",
+    "summary": "Builders at the Paris event said they came for reasons from just wanting to make something physical to finding a defense job, from supporting Ukraine to bolstering European resilience.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:05.168471+00:00"
+  },
+  {
+    "id": "d1d803e2c3eab283",
+    "title": "From congressional investigations to a new drone command: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview",
+    "date": "2026-12-28",
+    "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:06.349191+00:00"
+  },
+  {
+    "id": "86e38685b1a39eb4",
+    "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
+    "link": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes",
+    "date": "2026-12-28",
+    "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:06.349967+00:00"
+  },
+  {
+    "id": "3e7cd2a46bacf036",
+    "title": "U.S. F-35s Strike Cuban Drone Facilities in Havana, Officials Say",
+    "link": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+    "date": "2026-12-28",
+    "summary": "This post will be updated as additional information is available. F-35s dropped stand-off munitions to strike unmanned system facilities at La Habana Naval Shipyard in Havana to destroy Cuban drone and missile facilities last night, according to U.S. officials. The Pentagon highlighted the threat of Cuba’s unmanned systems program in social media announcements, releasing imagery of unmanned surface, aerial and underwater vehicles that were the focus of the weekend’s strikes. These drones reflect the domestic efforts of the Cuban military to develop its unmanned systems capabilities, the…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:07.517983+00:00"
+  },
+  {
+    "id": "4d8cb827bdc88523",
+    "title": "The Missing Middle: Why NATO Struggles to Deter Russia’s Hybrid War",
+    "link": "https://icds.ee/en/the-missing-middle-why-nato-struggles-to-deter-russias-hybrid-war",
+    "date": "2026-12-28",
+    "summary": "The persistence of Russian hostile activity against NATO Allies raises difficult questions about the effectiveness of the Alliance’s approach to deterrence. Between national resilience and collective military deterrence lies a strategic space in which the relationship between hostile behaviour and its consequences is less clear. This is the missing middle in NATO deterrence.",
+    "source": "ICDS (Estonia)",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:23.178998+00:00"
+  },
+  {
+    "id": "dd47c738f7add23d",
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "date": "2026-12-28",
+    "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:25.698338+00:00"
+  },
+  {
+    "id": "ab42d85396559c21",
+    "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+    "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+    "date": "2026-12-28",
+    "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:25.700223+00:00"
+  },
+  {
     "id": "aff82a9bc087b17f",
     "title": "Malfunction, Mistake, or Message: Russia's Kh-101 in Finland",
     "link": "https://missilematters.substack.com/p/malfunction-mistake-or-message-russias",
@@ -132,6 +969,118 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-27T12:43:40.185989+00:00"
+  },
+  {
+    "id": "552df57c007f6b34",
+    "title": "Arsenal rue lack of cutting edge in draw at battling Palace",
+    "link": "https://reut.rs/4ltoQZy",
+    "date": "2026-12-27",
+    "summary": "Arsenal spurned the chance to restore their six-point lead at the top of the Premier League when they were held to a 1-1 draw at Crystal Palace on Sunday, ​with their lack of cutting edge costing them dearly against the division's leakiest defence.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.407682+00:00"
+  },
+  {
+    "id": "5a3ff900583ce936",
+    "title": "Trump says he will let export-control bill become law without his signature",
+    "link": "https://reut.rs/4uhSNhv",
+    "date": "2026-12-27",
+    "summary": "US President ​Donald Trump ‌said on Sunday ​he ​would not sign ⁠the ​Export ​Controls Modernization Act of ​2026, ​calling it unnecessary.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.410811+00:00"
+  },
+  {
+    "id": "1d0934d75c651cc1",
+    "title": "Bengals sign veteran OLB Bud Dupree to practice squad",
+    "link": "https://reut.rs/3XOorHs",
+    "date": "2026-12-27",
+    "summary": "The Cincinnati Bengals added depth to their defense Sunday by signing ​veteran edge Bud Dupree to their ‌practice squad.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.415465+00:00"
+  },
+  {
+    "id": "3a757f45a2d309a3",
+    "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+    "link": "https://reut.rs/3Y54CM1",
+    "date": "2026-12-27",
+    "summary": "Sudan recalled on Sunday its ​ambassador in Ethiopia's ‌Addis Ababa for consultations, the Sudanese foreign ​minister said, ​after an escalating conflict between ⁠the rival armies ​in Sudan's civil ​war near the country's border with Ethiopia.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.420530+00:00"
+  },
+  {
+    "id": "fbd86c49959bd414",
+    "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+    "link": "https://reut.rs/3Y52HqN",
+    "date": "2026-12-27",
+    "summary": "Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence ​of a US warship off the island's coast.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.423293+00:00"
+  },
+  {
+    "id": "22b78865a9080f1e",
+    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
+    "link": "https://reut.rs/4kfhfvz",
+    "date": "2026-12-27",
+    "summary": "An explosive-laden drone ‌hit a camp on Sunday belonging ​to an Iranian ​Kurdish opposition group northwest ⁠of Erbil ​in Iraq, two ​security sources told Reuters.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.429440+00:00"
+  },
+  {
+    "id": "1e0416ce8f3c9f64",
+    "title": "Vodafone hit by cyberattack before Christmas, Times reports",
+    "link": "https://reut.rs/3WlTk5B",
+    "date": "2026-12-27",
+    "summary": "Vodafone was hit ​by a ‌cyberattack before Christmas that ​it ​said compromised limited ⁠information about ​some customers, ​the Times reported on Sunday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:03.434796+00:00"
   },
   {
     "id": "ac98118280137644",
@@ -442,6 +1391,22 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-27T12:43:40.214486+00:00"
+  },
+  {
+    "id": "a692a2387b262252",
+    "title": "Potatoes at dawn: What nuclear deterrence could learn from the rules of a duel",
+    "link": "https://thebulletin.org/2026/12/potatoes-at-dawn-what-nuclear-deterrence-could-learn-from-the-rules-of-a-duel",
+    "date": "2026-12-26",
+    "summary": "Extralegal codes kept 18th-century pistols from turning fatal. Now nuclear superpowers need the same guardrails.",
+    "source": "Bulletin of the Atomic Scientists",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-28T15:40:11.339309+00:00"
   },
   {
     "id": "ad9e7284f70a6327",
