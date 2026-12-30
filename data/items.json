@@ -1,5 +1,553 @@
 [
   {
+    "id": "b7e3814100f91da3",
+    "title": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona",
+    "link": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona",
+    "date": "2026-12-30",
+    "summary": "Dans le jargon aéronautique militaire, «casser du bois» signifie endommager, voire détruire, un avion, le plus souvent lors de l’atterrissage. Mais il faudra sans doute trouver une autre expression pour qualifier la collision de deux appareils au sol, comme cela vient d’arriver à l’aéroport international de Tucson [Arizona], où est implantée la 162e Escadre de...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:08.464566+00:00"
+  },
+  {
+    "id": "50b1f139f7075007",
+    "title": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+    "link": "https://reut.rs/4DrT1Xt",
+    "date": "2026-12-30",
+    "summary": "NRG Energy on Wednesday ​signed a 15-year power purchase ‌agreement to supply about 1 GW to a cloud and ​AI hyperscaler on the ​Texas power grid, supporting a ⁠planned $3.2 billion generation project.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.399259+00:00"
+  },
+  {
+    "id": "3313d3274354e212",
+    "title": "Cameroon says militants kill 12 soldiers in border ambush",
+    "link": "https://reut.rs/4unEwju",
+    "date": "2026-12-30",
+    "summary": "Islamist militants killed at least 12 Cameroonian soldiers in an ambush near ​the border with Nigeria, the Central African ‌country's defence ministry said, the latest deadly assault on a regional military in the Lake Chad region.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.405656+00:00"
+  },
+  {
+    "id": "40335300335be476",
+    "title": "UN experts condemn US military strikes on Cuba",
+    "link": "https://reut.rs/4BbslbY",
+    "date": "2026-12-30",
+    "summary": "United Nations experts strongly condemned on Wednesday the United States' strikes on Cuban military facilities in Havana, describing them ​as an act of aggression and a flagrant violation ‌of the UN Charter.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.407634+00:00"
+  },
+  {
+    "id": "1bd6f3167c4de844",
+    "title": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says",
+    "link": "https://reut.rs/49GLbMd",
+    "date": "2026-12-30",
+    "summary": "Ten people ‌were killed and at least 27 ​wounded in ​a Ukrainian drone attack ⁠on Russia's ​Kursk region, regional ​governor Alexander Khinshtein said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.408883+00:00"
+  },
+  {
+    "id": "d0a31fc8e8ff1cfb",
+    "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
+    "link": "https://reut.rs/4C5g217",
+    "date": "2026-12-30",
+    "summary": "France is facing a wave of cyberattacks of \"unprecedented\" scope and intensity, fueled ​by the growing capabilities of artificial ‌intelligence, Prime Minister Sebastien Lecornu said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.410200+00:00"
+  },
+  {
+    "id": "fc0bed22f9143903",
+    "title": "Investors eye space as extension of AI infrastructure bets​",
+    "link": "https://reut.rs/4asFul6",
+    "date": "2026-12-30",
+    "summary": "Some investors who spent the past two years chasing artificial intelligence are turning their attention skyward, betting that satellites and the data they ​generate will become a critical layer of infrastructure for the global economy.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.411663+00:00"
+  },
+  {
+    "id": "4b68aca46a206ff4",
+    "title": "Powerful rebel armies sit out Myanmar's preliminary peace talks",
+    "link": "https://reut.rs/4Dw15GU",
+    "date": "2026-12-30",
+    "summary": "Some of Myanmar's most powerful armed groups did ​not attend regional-level talks this week that the country's military-backed government has been conducting in the ‌run-up to a national peace conference in February, according to officials and sources.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.413815+00:00"
+  },
+  {
+    "id": "32b81abe169669c1",
+    "title": "Russian drivers face the price of Ukraine drone strikes",
+    "link": "https://reut.rs/4uqMk3Z",
+    "date": "2026-12-30",
+    "summary": "Russian people are paying around 16% to 18% more for ​gasoline and diesel than a year ago, as Ukrainian drone strikes on refineries have brought the ‌war home to filling stations in the world's third-largest oil producer.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.415248+00:00"
+  },
+  {
+    "id": "af9b2fdc634e2df6",
+    "title": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
+    "link": "https://reut.rs/3WXRfwS",
+    "date": "2026-12-30",
+    "summary": "Turkey announced on Wednesday that its Russian-made S-400 missile defence systems had left the country, removing a key obstacle to Ankara acquiring US F-35 fighter jets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.417333+00:00"
+  },
+  {
+    "id": "848a2c8171a9223d",
+    "title": "Russia's January oil exports from western ports seen down 10%, sources say",
+    "link": "https://reut.rs/4AIsDGd",
+    "date": "2026-12-30",
+    "summary": "Russia's crude oil exports from western ports are set to show a significant decline in January as ​domestic refining increases and winter weather disrupts shipments, two ‌traders said, though Ukrainian drone attacks could lead to upward revisions.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.429470+00:00"
+  },
+  {
+    "id": "dc75688e57538e74",
+    "title": "The war in Ukraine goes underground",
+    "link": "https://reut.rs/4g1ef4v",
+    "date": "2026-12-30",
+    "summary": "Explore how Ukrainian and Russian soldiers are building bunkers and tunnel networks deep below the surface to survive drone strikes.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.430758+00:00"
+  },
+  {
+    "id": "dd2664cd20c12adf",
+    "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
+    "link": "https://reut.rs/4kfEm92",
+    "date": "2026-12-30",
+    "summary": "Belgian bank Degroof Petercam and Dutch lender NIBC kept access to online services ​suspended for a second day on Wednesday ‌as they sought to step up defences against AI-powered hacks.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.432705+00:00"
+  },
+  {
+    "id": "4aaafa5c1dabee94",
+    "title": "Malta's biggest bank keeps online services suspended for third day over cyber fears",
+    "link": "https://reut.rs/4BuM8Ud",
+    "date": "2026-12-30",
+    "summary": "Malta's biggest bank said on Wednesday its online services remained suspended for a third consecutive day after a ​suspected cyberattack exposed some customer data and disrupted payments.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.437456+00:00"
+  },
+  {
+    "id": "b073c71ac257da51",
+    "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+    "link": "https://reut.rs/3WQBdVC",
+    "date": "2026-12-30",
+    "summary": "China's biggest banks are resuming manual checks on corporate payments and tightening scrutiny ​of third-party systems after hackers siphoned millions of yuan from some businesses, four people familiar with the matter said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.440653+00:00"
+  },
+  {
+    "id": "d87dd5437f32eb6c",
+    "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+    "link": "https://reut.rs/49MdrwY",
+    "date": "2026-12-30",
+    "summary": "Bangladesh has launched a nationwide security operation involving the army, police and intelligence agencies after ousted Prime Minister Sheikh Hasina's failed ​return from India sparked deadly violence, raising concerns about a broader crackdown on her party and its supporters.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.441880+00:00"
+  },
+  {
+    "id": "1dc81c28fea5db4e",
+    "title": "Indonesia says it does not re-export Nvidia chips",
+    "link": "https://reut.rs/4lVi535",
+    "date": "2026-12-30",
+    "summary": "Indonesia's use of Nvidia chips in its data centres is to ​meet its domestic operational demands and they are ‌not re-exported to other countries, the country's chief economic minister said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.443173+00:00"
+  },
+  {
+    "id": "f87f303053f0acad",
+    "title": "Turkey says its Russian S-400 defence systems have left the country",
+    "link": "https://reut.rs/4BadSNn",
+    "date": "2026-12-30",
+    "summary": "Turkey's Russian S-400 air defence systems have left the country, ​the Turkish Defence Ministry said on Wednesday, ‌adding that a letter in relation to the transfer was sent to US Defence Secretary Pete Hegseth ​by his Turkish counterpart.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.444369+00:00"
+  },
+  {
+    "id": "ec858dd23c0ec5a0",
+    "title": "Singapore banks pledge compensation for losses from cyberattacks",
+    "link": "https://reut.rs/4BS3s5c",
+    "date": "2026-12-30",
+    "summary": "The Association of Banks in Singapore (ABS) said in a statement on Wednesday that ​banks will compensate customers for any account losses resulting ‌from a breach of their cybersecurity defences or those of their outsourced service providers.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.447319+00:00"
+  },
+  {
+    "id": "78e464b664ecbe40",
+    "title": "The war in Ukraine goes underground",
+    "link": "https://reut.rs/4BdKXZ3",
+    "date": "2026-12-30",
+    "summary": "Explore how Ukrainian and Russian soldiers are building bunkers and tunnel networks deep below the surface to survive drone strikes.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.450755+00:00"
+  },
+  {
+    "id": "be347734997375a8",
+    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+    "link": "https://reut.rs/3WbV6pG",
+    "date": "2026-12-30",
+    "summary": "Spanish police have arrested a man suspected of carrying out a cyberattack ​on the national traffic authority (DGT) using an ‌AI tool to automate the attack, the Interior Ministry said late on Tuesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.453136+00:00"
+  },
+  {
+    "id": "ee39e2c3f71775aa",
+    "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+    "link": "https://reut.rs/4BWNIO6",
+    "date": "2026-12-30",
+    "summary": "India's central bank has asked banks to simulate more than ​two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers ‌using advanced AI tools, three people directly familiar with the matter said.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.459550+00:00"
+  },
+  {
+    "id": "1d3b50ebdbbb7a2b",
+    "title": "The war in Ukraine goes underground",
+    "link": "https://reut.rs/4kDiHrR",
+    "date": "2026-12-30",
+    "summary": "Explore how Ukrainian and Russian soldiers are building bunkers and tunnel networks deep below the surface to survive drone strikes.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.461117+00:00"
+  },
+  {
+    "id": "d894a6f812e9a946",
+    "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
+    "link": "https://reut.rs/3XShZzc",
+    "date": "2026-12-30",
+    "summary": "Shares of India's Sagar Defence Engineering rose as much as 7.1% in their market debut on ​Wednesday, following a 34.1-billion-rupee ($364.44 million) initial public offering.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.469680+00:00"
+  },
+  {
+    "id": "4333987164ac5193",
+    "title": "China blames Taiwan for betraying its own interests over US chip bill",
+    "link": "https://reut.rs/3XTebOb",
+    "date": "2026-12-30",
+    "summary": "China accused Taiwan on Wednesday of betraying its own interests for a US export-control ​bill aimed at restricting Beijing's access to advanced AI chips, saying that ‌the US move will \"inevitably\" impact Taiwan's semiconductor supply chain too.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.471329+00:00"
+  },
+  {
+    "id": "ff7462a7faf31db8",
+    "title": "Indian shares seen opening higher on easing crude",
+    "link": "https://reut.rs/3YweQVR",
+    "date": "2026-12-30",
+    "summary": "Indian shares looked poised to open higher on Wednesday as crude prices eased with investors weighing the chances of a US-Iran diplomatic breakthrough amid ongoing attacks on ​shipping in the Strait of Hormuz.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.475447+00:00"
+  },
+  {
+    "id": "8373cf646663604a",
+    "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
+    "link": "https://reut.rs/4Ba0WqN",
+    "date": "2026-12-30",
+    "summary": "North Korean leader Kim Jong Un discussed issues ranging from ballistic missiles to his \"good feelings\" towards US President Trump in a wide-ranging year-end speech to the Supreme People's Assembly.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.479388+00:00"
+  },
+  {
+    "id": "c7cab155cf4379a6",
+    "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+    "link": "https://reut.rs/4mcwGXI",
+    "date": "2026-12-30",
+    "summary": "Saudi civil defence authorities said on Wednesday the threat had passed just minutes after issuing an alert against potential danger in ​the southern region of Jazan, which borders Yemen and is ‌home to a Saudi Aramco refinery, amid threats by Yemen's Iran-aligned Houthis against Saudi energy facilities and Red Sea ports.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.481543+00:00"
+  },
+  {
+    "id": "cf01825cec2e0e2b",
+    "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+    "link": "https://reut.rs/4lxaSWA",
+    "date": "2026-12-30",
+    "summary": "Oil prices slipped in early trading on Wednesday following data showing a rise ​in US crude stockpiles, while the market shrugged ‌off fresh Houthi strikes in Saudi Arabia and the US attack on Cuba.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.482777+00:00"
+  },
+  {
+    "id": "77da5280926b9e9c",
+    "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+    "link": "https://reut.rs/4kipo2g",
+    "date": "2026-12-30",
+    "summary": "Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of the ​artificial intelligence trade.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.485807+00:00"
+  },
+  {
+    "id": "a5a2fa36e2a866ca",
+    "title": "Who's who among Cuba's most powerful figures",
+    "link": "https://reut.rs/4DwGW3A",
+    "date": "2026-12-30",
+    "summary": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington's campaign against the Communist-run island, whose leaders have vowed to defend the country despite mounting economic pressure.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.486839+00:00"
+  },
+  {
+    "id": "82a83257552ab4fc",
+    "title": "Goodman-Digital Realty venture disappointed by NEXTDC response to board, asset proposals",
+    "link": "https://reut.rs/3WcJItF",
+    "date": "2026-12-30",
+    "summary": "Ackland Investments, a venture of Goodman Group and Digital Realty , said on Wednesday ​it was disappointed by data centre operator ‌NEXTDC's response to its bid for two board seats and a bigger stake through an assets-for-shares ​deal.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.490692+00:00"
+  },
+  {
+    "id": "385638ba3dae6ed9",
+    "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+    "link": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses",
+    "date": "2026-12-30",
+    "summary": "As Europe continued to spend record amounts on rearmament in 2026, the continent’s defense industry benefited, led by major primes as well as relative newcomers.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:31.160349+00:00"
+  },
+  {
+    "id": "da4f0cdd5daa9463",
+    "title": "Slovakia confirms cyberattack on government systems",
+    "link": "https://therecord.media/slovakia-cyberattack-government-office",
+    "date": "2026-12-30",
+    "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:52.387317+00:00"
+  },
+  {
     "id": "2c17e35d610d5e64",
     "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
     "link": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye",
@@ -513,6 +1061,401 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-29T14:37:24.871444+00:00"
+  },
+  {
+    "id": "89e34b66435ce8d4",
+    "title": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental",
+    "link": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental",
+    "date": "2026-12-29",
+    "summary": "Aux États-Unis, le 75e régiment de rangers est une unité d’infanterie légère rattachée au commandement des opérations spéciales de l’US Army. Il en va tout autrement au Canada, où le terme «rangers» désigne un élément de la réserve des forces armées canadiennes [FAC] , dont les missions consistent à repérer et à signaler toute activité...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:08.466804+00:00"
+  },
+  {
+    "id": "0b0455893feab735",
+    "title": "Le système AEGIS et le radar SPY-7 du futur destroyer canadien seraient trop lourds pour sa coque",
+    "link": "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque",
+    "date": "2026-12-29",
+    "summary": "Lancé dans le cadre de la Stratégie de construction navale, publiée en 2011, le programme «Navires de combat canadiens» doit permettre de remplacer les destroyers de la classe Iroquois et les frégates de type Halifax de la Marine royale canadienne par quinze nouveaux bâtiments appartenant à la classe «Fleuves et rivières». En 2018, le ministère...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:08.468995+00:00"
+  },
+  {
+    "id": "612ad897305ab939",
+    "title": "Artillerie : La Section technique de l’armée de Terre a finalisé l’évaluation du CAESAr MK2",
+    "link": "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2",
+    "date": "2026-12-29",
+    "summary": "Lors d’une audition parlementaire, en octobre 2025, le général Pierre Schill, alors chef d’état-major de l’armée de Terre [CEMAT], avait annoncé que les dix premiers Camions équipés d’un système d’artillerie portés au standard 2 [CAESAr MK2] allaient être livrés par KNDS France dans le courant de l’année 2026. Pour rappel, la Direction générale de l’armement...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:08.471027+00:00"
+  },
+  {
+    "id": "0537a6acad508dfe",
+    "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+    "link": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate",
+    "date": "2026-12-29",
+    "summary": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was written, how has the nuclear debate developed in the Nordic countries, and is it heading where you thought it would or somewhere unexpected?The current debate really began in March 2025, when, unbeknownst to each other, David Carlqvist in Sweden and I in Norway published op-eds advocating a Nordic…",
+    "source": "War on the Rocks",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:17.815905+00:00"
+  },
+  {
+    "id": "d0655b8f52f1068e",
+    "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+    "link": "https://reut.rs/4uvXlkv",
+    "date": "2026-12-29",
+    "summary": "Yemen's Houthis said late on Tuesday they had attacked energy facilities in the southern ​Saudi regions of Najran and Jazan and an Aramco pumping ‌station east of Yanbu, the kingdom's key Red Sea oil export hub, warning that all Saudi ports should be evacuated.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.492443+00:00"
+  },
+  {
+    "id": "4c16a2b1048b297f",
+    "title": "COMMENTARY: A year of thrills and spills leaves LME metals floored",
+    "link": "https://reut.rs/4AHXa73",
+    "date": "2026-12-29",
+    "summary": "This year started with a rush as retail investors surged into the metal markets, sending copper and tin to all-time highs in January.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.495245+00:00"
+  },
+  {
+    "id": "d4eea0d61ddf3131",
+    "title": "Cuba arrests dissident hours after US attack, activist group says",
+    "link": "https://reut.rs/3WcAC0f",
+    "date": "2026-12-29",
+    "summary": "Cuban activist Manuel Cuesta ​Morúa was detained shortly after US military strikes early on Monday and his whereabouts were still unknown on ‌Tuesday afternoon, according to two members of the Council for the Democratic Transition in Cuba, the dissident group that he leads.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.497315+00:00"
+  },
+  {
+    "id": "2c355a83755f1b97",
+    "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+    "link": "https://reut.rs/4BUnz2t",
+    "date": "2026-12-29",
+    "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated ​Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.505131+00:00"
+  },
+  {
+    "id": "7fa5d39920941f12",
+    "title": "Two F-16 fighter jets collide on Arizona runway, pilots safe, KVOA reports",
+    "link": "https://reut.rs/4ggUdTV",
+    "date": "2026-12-29",
+    "summary": "Two F-16 fighter jets ​collided on ‌a runway at Tucson International ​Airport in ​Arizona on Tuesday, but ⁠both pilots ​escaped unharmed, ​a US military official told local ​broadcaster KVOA.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.506199+00:00"
+  },
+  {
+    "id": "74ff19f62d55b32d",
+    "title": "Mexico would consider refuge for Cuban officials, sources say",
+    "link": "https://reut.rs/3Y99vUm",
+    "date": "2026-12-29",
+    "summary": "Mexico would be open to offering refuge to Cuban officials if it would help ‌resolve the crisis following US military strikes on the island, Mexican government sources said, although no such requests have come yet.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.516314+00:00"
+  },
+  {
+    "id": "b166ac3d68474a66",
+    "title": "Slovak government office hit by cyberattack, basic services unaffected",
+    "link": "https://reut.rs/4BeI1eG",
+    "date": "2026-12-29",
+    "summary": "Slovakia's government office said on Tuesday it was hit by ​a cyberattack on its information ‌systems and shut down some services as a precaution.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.517355+00:00"
+  },
+  {
+    "id": "66dc738fc8e6739f",
+    "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+    "link": "https://reut.rs/4BPl69u",
+    "date": "2026-12-29",
+    "summary": "Britain and France, both permanent members of the United Nations Security Council, made a ​rare break with NATO-ally United States on Tuesday, refusing to support Washington's strikes on Cuba at an emergency meeting of the council following the ‌attack.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.523760+00:00"
+  },
+  {
+    "id": "8eb1eb8626eae4c6",
+    "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows",
+    "link": "https://reut.rs/4aiKXLo",
+    "date": "2026-12-29",
+    "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ‌ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.525818+00:00"
+  },
+  {
+    "id": "b6871653faa9623c",
+    "title": "SpaceX seeks US approval for Lunarlink moon network",
+    "link": "https://reut.rs/4anXKw0",
+    "date": "2026-12-29",
+    "summary": "Elon Musk-led ​SpaceX has ‌filed an application with ​the ​Federal Communications Commission ⁠seeking ​approval to ​launch and operate \"Lunarlink,\" a new ​satellite ​constellation designed to ‌provide ⁠high-capacity communications for the ​lunar ​surface ⁠and spacecraft traveling ​to ​the ⁠Moon.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:29.542839+00:00"
+  },
+  {
+    "id": "8b5c9d4182d42271",
+    "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs",
+    "date": "2026-12-29",
+    "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:31.161181+00:00"
+  },
+  {
+    "id": "dc5431a40af97a61",
+    "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided",
+    "date": "2026-12-29",
+    "summary": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:31.162033+00:00"
+  },
+  {
+    "id": "091be8e468f0c09c",
+    "title": "When the Army’s Next Generation C2 will go big: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview",
+    "date": "2026-12-29",
+    "summary": "The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:32.297967+00:00"
+  },
+  {
+    "id": "670c32546a9dfbf8",
+    "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview",
+    "date": "2026-12-29",
+    "summary": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement. This is expected to be formalized in a number of ways in the upcoming calendar year.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:32.299809+00:00"
+  },
+  {
+    "id": "f8039e468deb8b48",
+    "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+    "link": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+    "date": "2026-12-29",
+    "summary": "Japan’s Cabinet approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for Fiscal Year 2027, which in Japan runs from Apr. 1 to Mar. 31, on Friday. The budget covers the first year of the five-year Defense Buildup Program approved on Dec. 18, which plans a total defense spending of 66.3 trillion yen ($407 billion). “We are accumulating the necessary funds to build a defense force that continuously evolves by anticipating changes in future warfare tactics and constantly incorporating new technologies and operational concepts,” reads the budget proposal document. The…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:33.492911+00:00"
+  },
+  {
+    "id": "f453f20d9c7267d8",
+    "title": "Top 2026 USNI News Stories",
+    "link": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+    "date": "2026-12-29",
+    "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026. The year’s most notable coverage includes the capture of Venezuelan President Nicolás Maduro, historic deployments to the Middle East and the international frigate competition. USNI News followed logistics challenges in the Arabian Sea, the impacts of dueling blockades on commercial shipping and foreign navies’ strategy to step in. Across the Atlantic and into the Caribbean, USNI…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:33.496039+00:00"
+  },
+  {
+    "id": "3e6d09acf2aec986",
+    "title": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft",
+    "link": "https://www.csis.org/analysis/chips-and-minerals-limits-us-china-economic-statecraft",
+    "date": "2026-12-29",
+    "summary": "Congress voted unanimously to tighten chip export controls. Beijing threatened retaliation within 24 hours. What are the limits of U.S. economic statecraft when Washington depends on China for the minerals needed to make the very chips it seeks to restrict?",
+    "source": "CSIS - Critical Minerals Security",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence",
+      "energy_industry"
+    ],
+    "trusted_themes": [
+      "energy_industry"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:45.146092+00:00"
+  },
+  {
+    "id": "fb9cad94b4e8439e",
+    "title": "The long economic tail of precision military strikes against Cuba",
+    "link": "https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba",
+    "date": "2026-12-29",
+    "summary": "An escalating US military pressure campaign will inflict sharp economic costs on Cuba, while also injecting volatility into the global economy.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:46.362196+00:00"
+  },
+  {
+    "id": "6d4f63d751ec103b",
+    "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+    "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "date": "2026-12-29",
+    "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:52.389424+00:00"
+  },
+  {
+    "id": "656fb6683595766d",
+    "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+    "link": "https://therecord.media/starlink-hack-vienna-students",
+    "date": "2026-12-29",
+    "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-30T13:43:52.391571+00:00"
   },
   {
     "id": "1049fec7071a2a7d",
