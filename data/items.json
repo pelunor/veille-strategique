@@ -1,5 +1,426 @@
 [
   {
+    "id": "3cb92b07c3b58bfa",
+    "title": "La frégate HMS Glasgow aurait «frôlé la catastrophe» après avoir pris l’eau",
+    "link": "https://www.opex360.com/2026/12/31/la-fregate-hms-glasgow-aurait-frole-la-catastrophe-apres-avoir-pris-leau",
+    "date": "2026-12-31",
+    "summary": "Le 26 décembre, tête de série de la classe City, la frégate de Type 26 HMS Glasgow a été victime d’une importante voie d’eau alors qu’elle était en cours d’aménagement au chantier naval de Scotstoun, en Écosse. La mise en œuvre de pompes portatives par les pompiers locaux a permis de faire baisser le niveau...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "france",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:30.951750+00:00"
+  },
+  {
+    "id": "9a890f960eea0f1a",
+    "title": "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists",
+    "link": "https://reut.rs/4AORpoc",
+    "date": "2026-12-31",
+    "summary": "India's biggest LNG importer, Petronet LNG , said on Thursday it was renewing force majeure ​on gas supplies to major buyers because ‌QatarEnergy's cargo-loading disruptions, linked to regional hostilities and the Strait of Hormuz blockage, had lasted through December 31. Force ​majeure is a contractual provision that allows ​parties to suspend or excuse obligations when ⁠unforeseeable events beyond their control, such as ​war or shipping disruptions, prevent them from performing.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.147502+00:00"
+  },
+  {
+    "id": "ccd1006a1342b84d",
+    "title": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
+    "link": "https://reut.rs/4kG2Eum",
+    "date": "2026-12-31",
+    "summary": "US President Donald Trump announces new copper tariffs beginning January 1.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.165583+00:00"
+  },
+  {
+    "id": "f68aded1ee4ca3a0",
+    "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+    "link": "https://reut.rs/4mgy0J7",
+    "date": "2026-12-31",
+    "summary": "US utility Xcel Energy said in a regulatory ​filing on Thursday that it had ‌entered into a 20-year electric service agreement with a hyperscaler for an AI data center ​with an incremental capital investment of ​about $8 billion.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.168717+00:00"
+  },
+  {
+    "id": "c33a6960c54ef273",
+    "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+    "link": "https://reut.rs/4Dr3fHF",
+    "date": "2026-12-31",
+    "summary": "China has long touted a partnership with Cuba based on a shared socialist ideology and opposition to the US, reinforced with preferential financing and debt relief for Havana and an alleged intelligence presence on the island for Beijing.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.173544+00:00"
+  },
+  {
+    "id": "18c46035e33dcf78",
+    "title": "Oil prices seen easing in 2027 as supply set to grow",
+    "link": "https://reut.rs/4AVt4gK",
+    "date": "2026-12-31",
+    "summary": "Oil prices are expected to ease in ​2027 as recovering Middle East exports and rising global production push the market towards a surplus following ‌a year of sharp gains driven by the US-Iran war, a Reuters poll of analysts showed.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.179110+00:00"
+  },
+  {
+    "id": "17a15a6b45666cda",
+    "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+    "link": "https://reut.rs/4DtblzA",
+    "date": "2026-12-31",
+    "summary": "Shares of copper miners rose in premarket trading on Thursday after US President Donald Trump announced new ​tariffs on refined copper imports.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.190703+00:00"
+  },
+  {
+    "id": "633a1e4fa8d068dd",
+    "title": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged",
+    "link": "https://reut.rs/4kgsCDg",
+    "date": "2026-12-31",
+    "summary": "A ceasefire ​agreed by both sides is in effect from December 31 ​to January 2 to mark the New Year, and will be followed by another from January 6 to January 8 for Orthodox ​Christmas.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.195057+00:00"
+  },
+  {
+    "id": "69546208900eb36f",
+    "title": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
+    "link": "https://reut.rs/4kdRtrv",
+    "date": "2026-12-31",
+    "summary": "Rwanda has expanded its military presence in Congo, backing rebels there with ​more troops as well as drones, according to a report by UN experts, casting doubt over progress by the Trump ‌administration and others to broker an end to the fighting.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.197762+00:00"
+  },
+  {
+    "id": "6c9db1328be00b95",
+    "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
+    "link": "https://reut.rs/4keR8F0",
+    "date": "2026-12-31",
+    "summary": "Indian equity benchmarks were ‌poised to end the year with their first annual loss in 11 years as foreign investors fled the market chasing the AI trade, with inflation pressuring the rupee and rising global borrowing costs.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.200773+00:00"
+  },
+  {
+    "id": "48722a6cb73a384c",
+    "title": "Ethiopia says Sudan shelling killed scores of civilians in border town",
+    "link": "https://reut.rs/4ki8jWf",
+    "date": "2026-12-31",
+    "summary": "Ethiopia has accused Sudan's army of killing \"scores of civilians\" in shelling on the border town of Metema, the latest escalation of tensions along a ​frontier strained by Sudan's civil war and long-running instability in Ethiopia's north.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.224048+00:00"
+  },
+  {
+    "id": "231a97b484078177",
+    "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
+    "link": "https://reut.rs/4Dnaa4B",
+    "date": "2026-12-31",
+    "summary": "Turkey expects the United States to carry out the necessary legal and administrative processes as ​soon as possible to lift its sanctions ‌and restrictions now that Ankara has sent abroad its Russian-made S-400 defence systems, the Turkish Defence Ministry said on Thursday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.226988+00:00"
+  },
+  {
+    "id": "94f5bf6c09c8c49f",
+    "title": "Italy's Brunello Cucinelli receives payment demand after cyberattack",
+    "link": "https://reut.rs/3WX4rCc",
+    "date": "2026-12-31",
+    "summary": "Italian ​luxury group Brunello Cucinelli said ‌on Thursday it had received a payment demand from unidentified individuals threatening ​to disclose corporate data ​they claimed to have stolen in a cyberattack.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.234113+00:00"
+  },
+  {
+    "id": "7602528ed491a254",
+    "title": "What do Trump's new copper tariffs cover and who supplies the US?",
+    "link": "https://reut.rs/4ulLoh4",
+    "date": "2026-12-31",
+    "summary": "US President Donald Trump on Wednesday ordered a 15% tariff on refined copper imports from January 1, 2027, a rate set to double in a year's time.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.242891+00:00"
+  },
+  {
+    "id": "dbbc24a43f9cb7a7",
+    "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+    "link": "https://reut.rs/3YWOuwk",
+    "date": "2026-12-31",
+    "summary": "Seven tankers have caught fire after hitting ​naval mines in the ​Strait of Hormuz since 11:30 ⁠p.m. on Wednesday, Iranian state ​media quoted the country's ​army as saying on Thursday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.260209+00:00"
+  },
+  {
+    "id": "fd25ccd115f649da",
+    "title": "European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports",
+    "link": "https://reut.rs/4BcQ6QW",
+    "date": "2026-12-31",
+    "summary": "Some of Europe’s offshore wind ​projects are at risk ‌of cancellation, the Financial Times reported on ​Thursday, with ​companies thinking of scrapping or ⁠deferring them ​unless they can secure ​more favorable terms.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.267424+00:00"
+  },
+  {
+    "id": "3b3d3c9753a1eb42",
+    "title": "Reaction to US imposing import tariffs on refined copper",
+    "link": "https://reut.rs/4uklTg9",
+    "date": "2026-12-31",
+    "summary": "President Donald Trump imposed an import tariff of 15% on refined copper starting on Friday, which rises to 30% ​a year later, ending long-standing speculation over whether he ‌would follow through with the threatened duties.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.270349+00:00"
+  },
+  {
+    "id": "3f99c1345a02709a",
+    "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+    "link": "https://reut.rs/4ANjz2P",
+    "date": "2026-12-31",
+    "summary": "President Donald Trump declared this week that \"Phase One\" of the US military operation against Cuba was only the beginning. But what comes next is far less clear, with few attractive options for forcing political change in Havana.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.282162+00:00"
+  },
+  {
+    "id": "48a946e36453022c",
+    "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+    "link": "https://reut.rs/4kFENuF",
+    "date": "2026-12-31",
+    "summary": "US intelligence assessments do not support a claim by President Donald ​Trump this week that Cuba is developing missiles that can hit the United States, three people familiar with the findings told Reuters.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.290920+00:00"
+  },
+  {
+    "id": "c16a37348baa8fa4",
+    "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+    "link": "https://reut.rs/4Dt0rtE",
+    "date": "2026-12-31",
+    "summary": "Oil is set to emerge as the biggest gainer in commodities this year as the Iran war triggered a historic energy supply crisis, while precious metals suffered some of the steepest losses ​on rising interest rates and a stronger US dollar.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.299254+00:00"
+  },
+  {
+    "id": "058b07b50457985f",
+    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+    "link": "https://reut.rs/4mcl1Iu",
+    "date": "2026-12-31",
+    "summary": "The Indian rupee is expected to open weaker on Thursday, pressured by a broadly stronger dollar after minutes of ​the Federal Reserve's last meeting showed policymakers preferred more rate ‌hikes and as oil prices jumped on Middle East risks.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.303944+00:00"
+  },
+  {
+    "id": "9fe188df49f60358",
+    "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+    "link": "https://reut.rs/4g0N4H9",
+    "date": "2026-12-31",
+    "summary": "President Donald Trump signed a proclamation on Wednesday that ​imposed a tariff of 15% on refined copper ‌imports starting on January 1, 2027, and would raise it to 30% a year later.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.308014+00:00"
+  },
+  {
+    "id": "ea19b9e92ff7c96d",
+    "title": "Al Jazeera says its cameraman killed in drone attack on hotel in eastern Sudan",
+    "link": "https://reut.rs/4AVnbzP",
+    "date": "2026-12-31",
+    "summary": "Al Jazeera cameraman Eltayib Hassan was killed ​when drones struck ‌a hotel in the eastern Sudanese city of Gadarif, ​near the Ethiopian ​border, the Qatari broadcaster said ⁠on Thursday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.321593+00:00"
+  },
+  {
+    "id": "853bb80cb5690447",
+    "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+    "link": "https://reut.rs/49N62xs",
+    "date": "2026-12-31",
+    "summary": "Oil prices rose more than 2% on Thursday following fresh Houthi strikes on Riyadh, prompting Saudi Arabian authorities to ​issue an alert warning of potential danger in the ‌capital city.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.330944+00:00"
+  },
+  {
+    "id": "fb9148c3fb522aba",
+    "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "link": "https://therecord.media/spain-football-rfef-cyberattack",
+    "date": "2026-12-31",
+    "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:30.359187+00:00"
+  },
+  {
+    "id": "1774c090ff59e2f3",
+    "title": "European banks shut off online services as cyberattacks surge",
+    "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "date": "2026-12-31",
+    "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:30.362608+00:00"
+  },
+  {
     "id": "b7e3814100f91da3",
     "title": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona",
     "link": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona",
@@ -546,6 +967,590 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2026-12-30T13:43:52.387317+00:00"
+  },
+  {
+    "id": "478a7ff9f3731e2c",
+    "title": "En Ukraine, les cessez-le-feu de fin d’année favorisent la Russie",
+    "link": "https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie",
+    "date": "2026-12-30",
+    "summary": "La négociation de trêves par Washington n'a pas mis fin aux attaques russes L’article En Ukraine, les cessez-le-feu de fin d’année favorisent la Russie est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:02.573803+00:00"
+  },
+  {
+    "id": "26e40fb7688da1c8",
+    "title": "De Maduro à Cuba en passant par l’Iran et le Pape, les pics de l’année géopolitique 2026 en un graphique inédit",
+    "link": "https://legrandcontinent.eu/fr/2026/12/30/2026-retrospective-dune-annee-geopolitique",
+    "date": "2026-12-30",
+    "summary": "Parmi les grandes tendances qui se dégagent de notre analyse des données de Google en 2026 : la guerre en Iran a éclipsé celle en Ukraine dans les recherches internet, sauf dans une grande partie de l’Europe du Nord et de l’Est. L’article De Maduro à Cuba en passant par l’Iran et le Pape, les pics de l’année géopolitique 2026 en un graphique inédit est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:02.582849+00:00"
+  },
+  {
+    "id": "933b49c5450918aa",
+    "title": "Les États de la Caraïbe face à la situation cubaine. Pressions américaines et solidarités régionales",
+    "link": "https://www.iris-france.org/les-etats-de-la-caraibe-face-a-la-situation-cubaine-pressions-americaines-et-solidarites-regionales",
+    "date": "2026-12-30",
+    "summary": "Les réactions des États caribéens à l’attaque militaire des États-Unis contre Cuba, révèle l’évolution politique de la Caraïbe et l’approfondissement des divisions au sein des organisations régionales comme la CARICOM (Communauté des États de la Caraïbe). La CARICOM avec ses 15 membres et ses 6 États associés est l’organisation régionale la plus intégrée et la plus active politiquement et économiquement. Si la CARICOM a publié comme de coutume, un communiqué dimanche 27 décembre, offrant sa médiation diplomatique et alertant sur les risques de déstabilisation régionale d’une action militaire…",
+    "source": "IRIS",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:28.236757+00:00"
+  },
+  {
+    "id": "3e798b7dbdda340b",
+    "title": "Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie",
+    "link": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie",
+    "date": "2026-12-30",
+    "summary": "Quelques jours après avoir confirmé la commande de vingt avions de combat Chengdu J-10CE auprès de la Chine, le Bangladesh vient de signer un accord intergouvernemental avec la Turquie pour se procurer ses premiers hélicoptères de reconnaissance et de combat, à savoir six T-129 Atak, produits par Turkish Aerospace. Ces appareils équiperont sa force aérienne...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:30.956656+00:00"
+  },
+  {
+    "id": "612f187a8934f555",
+    "title": "L’US Army a pris possession du premier prototype de son futur char M1E3 Abrams, conçu par GDLS",
+    "link": "https://www.opex360.com/2026/12/30/lus-army-a-pris-possession-du-premier-prototype-de-son-futur-char-m1e3-abrams-concu-par-gdls",
+    "date": "2026-12-30",
+    "summary": "En 2023, sur la base des retours d’expérience de la guerre en Ukraine, l’US Army décida d’abandonner son projet de moderniser le char M1A2 Abrams en le portant au standard SEP V4 et d’utiliser les ressources ainsi libérées pour financer le développement d’un nouveau modèle qui, appelé M1E3, devait être plus léger que son prédécesseur...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:30.960332+00:00"
+  },
+  {
+    "id": "28fcf1c72e486f63",
+    "title": "Pour protéger l’Otan, le général Bellanger plaide pour l’interception des missiles russes au-dessus de l’Ukraine",
+    "link": "https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine",
+    "date": "2026-12-30",
+    "summary": "Depuis le début du conflit russo-ukrainien, des missiles et des drones russes ont violé l’espace aérien polonais à plusieurs reprises. Comme le 20 novembre dernier. Ce jour-là, trois missiles de croisière air-sol Kh-101 tombèrent dans le sud-est de la Pologne, non loin d’un secteur où se tenait l’exercice KOALICJA 26.2, organisé par la force militaire...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:30.964141+00:00"
+  },
+  {
+    "id": "61e8a4059da48ea4",
+    "title": "Cognitive Defense at Human Speed",
+    "link": "https://www.rand.org/pubs/commentary/2026/12/cognitive-defense-at-human-speed.html",
+    "date": "2026-12-30",
+    "summary": "Cognitive warfare moves at machine speed—through AI, disinformation, and social media manipulation. But some of the most important defenses have to be built at human speed—through trust, relationships...",
+    "source": "RAND",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:56:49.791639+00:00"
+  },
+  {
+    "id": "9def04231bae68e1",
+    "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+    "link": "https://reut.rs/4aoCt5k",
+    "date": "2026-12-30",
+    "summary": "Australian grocer Woolworths said on Thursday that ​cyberattacks exposing the personal records of ‌about half the country's population had hit its sales by around A$1 billion ($647.20 million) ​between December 8 and 30.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.361477+00:00"
+  },
+  {
+    "id": "8f6bddae333d59a9",
+    "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+    "link": "https://reut.rs/4DtRJeF",
+    "date": "2026-12-30",
+    "summary": "The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries, urging organizations to quickly ditch them ​in favor of newer and more robust forms of encryption.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.386182+00:00"
+  },
+  {
+    "id": "4ddf8a1e8a5cdacb",
+    "title": "Iranian state media carry video threatening Trump shooting",
+    "link": "https://reut.rs/4kGBkMv",
+    "date": "2026-12-30",
+    "summary": "Iranian state media carried a video on Wednesday showing US President Donald Trump being assassinated by a figure resembling ​an Iranian military man, the latest Iranian video threatening Trump ‌or his family.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.392491+00:00"
+  },
+  {
+    "id": "c467cfeccd9dde9d",
+    "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
+    "link": "https://reut.rs/4AUTxem",
+    "date": "2026-12-30",
+    "summary": "New York City officials announced heightened counter-terrorism measures for the iconic New Year's Eve celebrations in Times Square, citing the US ​military campaign in Iran as hundreds of thousands are expected to gather ‌in Midtown Manhattan.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.395074+00:00"
+  },
+  {
+    "id": "4d46a0579583a7c2",
+    "title": "Aclara delays US, Chile rare earths projects to 2029",
+    "link": "https://reut.rs/4kGZYg0",
+    "date": "2026-12-30",
+    "summary": "Rare earths miner Aclara Resources said on Wednesday it would delay the start of operations at its projects in ​the United States and Chile to 2029 from late ‌2028 as it works to secure financing to begin construction.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.401355+00:00"
+  },
+  {
+    "id": "13850e8cb1212f76",
+    "title": "Spain's football federation says it suffered a cyberattack",
+    "link": "https://reut.rs/4DjQbno",
+    "date": "2026-12-30",
+    "summary": "The Spanish football federation (RFEF) said on Wednesday it had ​suffered a cyberattack which affected ‌its platform for managing licences.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.413841+00:00"
+  },
+  {
+    "id": "38c6cb08395263eb",
+    "title": "Hughes Satellite sends out competing bankruptcy plans to creditors",
+    "link": "https://reut.rs/4BglZbw",
+    "date": "2026-12-30",
+    "summary": "A US bankruptcy ​judge on Wednesday allowed Hughes Satellite Systems to send two competing bankruptcy plans out for ‌a vote, letting the company's creditors choose between allowing Hughes' parent Echostar to retain control of the business or handing control to lenders to pursue litigation against Echostar.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.429506+00:00"
+  },
+  {
+    "id": "4790ba1e58e8ca2d",
+    "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+    "link": "https://reut.rs/4jZVuAU",
+    "date": "2026-12-30",
+    "summary": "Dozens of Italian financial firms were hit by a cyberattack on a shared IT services provider months ‌ago, but have only recently notified customers that their data was stolen, according to people familiar with the matter and company documents.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.442701+00:00"
+  },
+  {
+    "id": "8b708be8012cadf9",
+    "title": "Colombia regulator rejects Canada ruling allowing Canacol to end gas contracts",
+    "link": "https://reut.rs/4g3y2QS",
+    "date": "2026-12-30",
+    "summary": "Colombia's companies regulator on Wednesday rejected a decision by a Canadian tribunal to allow gas producer Canacol ​Energy to end two natural gas supply and transportation contracts with CoreX ‌and Petromil as part of an ongoing restructuring.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.447977+00:00"
+  },
+  {
+    "id": "e93a50b7114ea985",
+    "title": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes",
+    "link": "https://reut.rs/4k9lwAw",
+    "date": "2026-12-30",
+    "summary": "Two American Airlines jets flew through Cuban airspace ​en route to Jamaica on Wednesday, ‌the first flights over Cuba by a US carrier following US military strikes ​on Havana on Monday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.470031+00:00"
+  },
+  {
+    "id": "dcec25edb0fc737c",
+    "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+    "link": "https://reut.rs/4Dxye58",
+    "date": "2026-12-30",
+    "summary": "A cyberattack on Maybank Singapore that triggered unauthorised money transfers was caused ​by weaknesses in its consumer internet ‌banking authentication, the city-state's central bank said on Wednesday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.476784+00:00"
+  },
+  {
+    "id": "b0e6ec6456f43334",
+    "title": "Anglo American to provide $100 million relief funding after Chile mine discharges",
+    "link": "https://reut.rs/4BZdUrx",
+    "date": "2026-12-30",
+    "summary": "Anglo American said on Wednesday it would provide $100 million in urgent relief to farmers, businesses and individuals ​directly affected by recent discharges from its Los Bronces ‌copper mine in Chile.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.479754+00:00"
+  },
+  {
+    "id": "143ff29562727793",
+    "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+    "link": "https://reut.rs/4BQMsMs",
+    "date": "2026-12-30",
+    "summary": "The Israeli military said on Wednesday it had struck a ​weapons shipment in the northern Lebanese ‌city of Tripoli that was intended for the Iran-backed Hezbollah group.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.481863+00:00"
+  },
+  {
+    "id": "31a7b2c53e2980b8",
+    "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+    "link": "https://reut.rs/4g2C1gA",
+    "date": "2026-12-30",
+    "summary": "Cyberattacks in Italy ​surged more than tenfold in the final quarter of 2026 from a year ‌earlier, the government said on Wednesday, warning that banks, energy and telecoms companies were among the main targets.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.486931+00:00"
+  },
+  {
+    "id": "66ef44d1f2cf6da7",
+    "title": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.",
+    "link": "https://reut.rs/4Bviz4V",
+    "date": "2026-12-30",
+    "summary": "Behind Trump's warnings of a sophisticated Cuban weapons program lies a military reliant on aging Soviet hardware, crude drones and dwindling resources.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.488821+00:00"
+  },
+  {
+    "id": "f12658c521ea96ed",
+    "title": "China sets out sweeping rules to enforce counter-espionage law",
+    "link": "https://reut.rs/4AMtTZb",
+    "date": "2026-12-30",
+    "summary": "China on Wednesday published sweeping rules for enforcing ​its 2023 counter-espionage law, extending its operational ‌reach beyond traditional spying to activities involving AI, drones and religion that are deemed threats ​to national security.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence",
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.497016+00:00"
+  },
+  {
+    "id": "cf1a2d41b24888d1",
+    "title": "Airlines suspend flights to Cuba following US military strikes",
+    "link": "https://reut.rs/4DH9hnQ",
+    "date": "2026-12-30",
+    "summary": "Several carriers have suspended flights to Cuba following US military strikes on Havana while ​others have adjusted routes after US and European ‌aviation regulators advised airlines against flying over Cuban airspace, though the Federal Aviation Administration later scaled back its position.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "eu",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.499990+00:00"
+  },
+  {
+    "id": "a521752e464e2fdd",
+    "title": "WRAPUP Banks tighten cyber defences amid wave of year-end attacks",
+    "link": "https://reut.rs/4DwdGKc",
+    "date": "2026-12-30",
+    "summary": "Banks around the world are ‌tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:08.506602+00:00"
+  },
+  {
+    "id": "f5b5a26743c5ced4",
+    "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds",
+    "date": "2026-12-30",
+    "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:10.123897+00:00"
+  },
+  {
+    "id": "eabbab5499ff3a11",
+    "title": "US Army accepts first M1E3 Abrams prototype",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
+    "date": "2026-12-30",
+    "summary": "General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes.",
+    "source": "Defense News (Industry)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:10.125793+00:00"
+  },
+  {
+    "id": "e72c8a4a0d213371",
+    "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
+    "link": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon",
+    "date": "2026-12-30",
+    "summary": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:11.196972+00:00"
+  },
+  {
+    "id": "8c8ad4f801cdc026",
+    "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview",
+    "date": "2026-12-30",
+    "summary": "Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:11.198970+00:00"
+  },
+  {
+    "id": "e097eb7106c6be2c",
+    "title": "A critical year for Air Force pilot training: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview",
+    "date": "2026-12-30",
+    "summary": "After a years-long pilot shortage, 2027 will show whether officials can keep up a pace for graduating new pilots, and whether a new training jet those airmen need will be ready.",
+    "source": "Breaking Defense",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:11.202585+00:00"
+  },
+  {
+    "id": "832e9e6d93528415",
+    "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+    "link": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+    "date": "2026-12-30",
+    "summary": "The Chinese Navy is looking to field sixth-generation fighters from its aircraft carriers, according to the Pentagon’s annual report on Beijing’s military power. China’s next-generation fighter development efforts may include a naval variant, reads the 2026 China Military Power Report. “The [People’s Liberation Army] conducted additional flight tests using multiple prototypes, and the PLA Navy is studying the feasibility of a naval variant,” states the annual report. The 2026 report on Chinese military developments referenced a three-engined fighter that can achieve high speeds and travel…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:12.390035+00:00"
+  },
+  {
+    "id": "7ed20058cca254a1",
+    "title": "Inside the Navy’s New Expeditionary Forces Command",
+    "link": "https://news.usni.org/2026/12/30/inside-the-navys-new-expeditionary-forces-command",
+    "date": "2026-12-30",
+    "summary": "",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:12.390526+00:00"
+  },
+  {
+    "id": "90fffdff82d75e93",
+    "title": "Pentagon Annual Report on Chinese Military and Security Developments",
+    "link": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3",
+    "date": "2026-12-30",
+    "summary": "The following is the Dec. 29, 2026, Report to Congress on Military and Security Developments Involving the People’s Republic of China 2026. From the report Throughout 2025, the PLA continued to deepen its international military cooperation efforts by advancing PRC strategic interests and managing key relationships. The PLA supports China’s overall foreign policy by strengthening its military capabilities, exercising across the Indo-Pacific, and demonstrating an ability to hold other countries at risk. They also engage with foreign militaries to cultivate relations, promote China as a global…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:12.396191+00:00"
+  },
+  {
+    "id": "ab55484bc1a87ab4",
+    "title": "The real national security threat from Cuba isn’t drones. It’s societal collapse.",
+    "link": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse",
+    "date": "2026-12-30",
+    "summary": "Haiti provides a sobering reminder of what societal collapse can look like—and how difficult and costly it can be to reverse.",
+    "source": "Atlantic Council",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:24.262915+00:00"
+  },
+  {
+    "id": "49443a99a5b4576f",
+    "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "date": "2026-12-30",
+    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:30.365796+00:00"
+  },
+  {
+    "id": "6e6066bdab6cfdb0",
+    "title": "Rhode Island cancels New Year court dates after cyberattack",
+    "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "date": "2026-12-30",
+    "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+    "source": "The Record (Recorded Future News)",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2026-12-31T13:57:30.369700+00:00"
   },
   {
     "id": "2c17e35d610d5e64",
