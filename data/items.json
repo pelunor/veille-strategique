@@ -1,5 +1,297 @@
 [
   {
+    "id": "454502455932e614",
+    "title": "Comment l’Europe change de dépendance énergétique",
+    "link": "https://legrandcontinent.eu/fr/2027/01/02/comment-leurope-change-de-dependance-energetique",
+    "date": "2027-01-02",
+    "summary": "En renonçant au GNL russe, l'Union prive Moscou d'un client difficile à remplacer, mais elle confie dans le même temps une part croissante de sa sécurité énergétique à Washington L’article Comment l’Europe change de dépendance énergétique est apparu en premier sur Le Grand Continent .",
+    "source": "Le Grand Continent",
+    "source_region": "eu",
+    "subject_region": "russia_eurasia",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:03:28.022791+00:00"
+  },
+  {
+    "id": "1fede0d1abae5ab6",
+    "title": "Les forces américaines ont largué la «mère de toutes les bombes» sur une base navale iranienne",
+    "link": "https://www.opex360.com/2027/01/02/les-forces-americaines-ont-largue-la-mere-de-toutes-les-bombes-sur-une-base-navale-iranienne",
+    "date": "2027-01-02",
+    "summary": "Négocié avec la médiation du Pakistan et signé par le président Trump au Château de Versailles, lors du sommet du G7 en juin dernier, le mémorandum d’Islamabad avait mis un terme à l’opération «Fureur épique», lancée, quatre mois plus tôt, par les États-Unis et Israël contre le régime iranien. Ce protocole était censé ouvrir une...",
+    "source": "Zone Militaire (Opex360)",
+    "source_region": "fr",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [
+      "military"
+    ],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:03:55.777506+00:00"
+  },
+  {
+    "id": "9a36745a4c6695d3",
+    "title": "Middle East ports order vessels to leave after Iran threats",
+    "link": "https://reut.rs/4kfq9ci",
+    "date": "2027-01-02",
+    "summary": "Major ports in the Middle East have ordered vessels to leave as Iran threatened to attack tankers and energy infrastructure across the Gulf following US-Israeli strikes that reignited the 10-month-old conflict.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.439835+00:00"
+  },
+  {
+    "id": "d6b9b452d41d1fdc",
+    "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
+    "link": "https://reut.rs/4BhaAIs",
+    "date": "2027-01-02",
+    "summary": "The International Atomic ​Energy Agency said ‌on Saturday it had ​been informed ​by Iran that the ⁠Isfahan ​nuclear complex was ​subjected to aerial and missile attacks ​early ​in the morning.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.445628+00:00"
+  },
+  {
+    "id": "587d5bb4f69ed72c",
+    "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+    "link": "https://reut.rs/4BjjRjg",
+    "date": "2027-01-02",
+    "summary": "Renewed US attacks on Iran intensified Democrats' calls to limit President Donald Trump's ability to carry out further military operations against Iran and Cuba without consulting Congress.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.447714+00:00"
+  },
+  {
+    "id": "d8c9040aaf53f5fc",
+    "title": "Iran war live: US and Israel reignite all-out war and Iran fires missiles across Mideast",
+    "link": "https://reut.rs/4g5Tvss",
+    "date": "2027-01-02",
+    "summary": "The US and Israel launched airstrikes across Iran that included attacks on its supreme leader and used the US arsenal's biggest non-nuclear bomb in a ​major escalation of the war.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.456586+00:00"
+  },
+  {
+    "id": "e0aa1a7238c16f82",
+    "title": "Iran war live: US and Israel reignite all-out war and Iran fires missiles across Mideast",
+    "link": "https://reut.rs/4Dztax6",
+    "date": "2027-01-02",
+    "summary": "The US and Israel launched airstrikes across Iran that included attacks on its supreme leader and used the US arsenal's biggest non-nuclear bomb in a ​major escalation of the war.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.465808+00:00"
+  },
+  {
+    "id": "34bdec7949de2952",
+    "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+    "link": "https://reut.rs/4h5pKIz",
+    "date": "2027-01-02",
+    "summary": "The US military told shipping companies ​on Saturday that ‌it had suspended security support for vessels seeking ​to cross ​the Strait of Hormuz after ⁠Washington launched fresh ​airstrikes against Iran, ​Bloomberg News reported, citing people involved in oil and ​gas shipments through ​Hormuz.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.468647+00:00"
+  },
+  {
+    "id": "436d9427ec1b23fe",
+    "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+    "link": "https://reut.rs/4BW5Qb8",
+    "date": "2027-01-02",
+    "summary": "An Indian national was killed and 12 others injured ​after debris from ​an air defence interception came ⁠down on a building ​in Dubai's Nad Al ​Sheba area, the Dubai Media Office said on Saturday, raising ​the previously reported injury ​toll from two.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.473050+00:00"
+  },
+  {
+    "id": "67c60c8f020166ff",
+    "title": "South Korea expects limited immediate energy supply impact from Iran war",
+    "link": "https://reut.rs/4upwTsN",
+    "date": "2027-01-02",
+    "summary": "South Korea's ​industry ministry ‌said on Saturday it expects ​limited ​immediate impact on ⁠energy and ​feedstock supplies ​from the escalation in the Iran ​war ​but is preparing for ‌a ⁠prolonged crisis.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military",
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.478459+00:00"
+  },
+  {
+    "id": "f75cf2148001d664",
+    "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade",
+    "link": "https://reut.rs/3YdGlU6",
+    "date": "2027-01-02",
+    "summary": "Indian Prime Minister Narendra ​Modi said on ‌Saturday he was deeply concerned by ​recent developments in ​the Middle East, warning ⁠that renewed ​attacks had put ​regional peace and stability at risk, with ​wider implications ​for global energy security ‌and ⁠trade.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.481653+00:00"
+  },
+  {
+    "id": "7fde624be7f4b73b",
+    "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+    "link": "https://reut.rs/49Q9Td6",
+    "date": "2027-01-02",
+    "summary": "With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.483802+00:00"
+  },
+  {
+    "id": "3d1043301a4b2ceb",
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "link": "https://reut.rs/3YfJ67l",
+    "date": "2027-01-02",
+    "summary": "US and Israeli airstrikes on Iran mark a ‌major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with markets closely watching for any Iranian attacks on regional energy infrastructure.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "energy_industry"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.503407+00:00"
+  },
+  {
+    "id": "2d89eb7f2f4cf2dd",
+    "title": "Israel says Iran assault will take time",
+    "link": "https://reut.rs/4kbOcdl",
+    "date": "2027-01-02",
+    "summary": "Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and that it was launched because ​Tehran had accelerated efforts to arm itself with nuclear weapons and \"mass destruction capabilities\".",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.510415+00:00"
+  },
+  {
+    "id": "f8dfe4e7a7bb305e",
+    "title": "Ex-WilmerHale lawyer denies spying for China",
+    "link": "https://reut.rs/4kIDdrZ",
+    "date": "2027-01-02",
+    "summary": "The Chinese lawyer reportedly at ​the center of a US Justice Department espionage investigation on Thursday denied being a spy and said she never betrayed ‌clients or colleagues while employed at the Beijing office of the US-based law firm WilmerHale.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "china",
+    "themes": [
+      "intelligence"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.520608+00:00"
+  },
+  {
+    "id": "0b9d96ceab0b3a7f",
+    "title": "At least six killed, dozens injured in Bangladesh violence, local media says",
+    "link": "https://reut.rs/4g2ynmR",
+    "date": "2027-01-02",
+    "summary": "At least six people were killed and dozens injured when Bangladesh army-led security forces opened fire on supporters ​of exiled former Prime Minister Sheikh Hasina during a ‌crackdown, local media reported on Saturday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.523158+00:00"
+  },
+  {
+    "id": "e204cb68a043339d",
+    "title": "Iran war live: US and Israel launch new wave of major air attacks on Tehran",
+    "link": "https://reut.rs/4upmsp7",
+    "date": "2027-01-02",
+    "summary": "Blasts rocked Iran's capital Tehran and other cities ​early on Saturday as US President Donald Trump said the military had begun major missile attacks after months of stalemate ⁠in the conflict.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.525400+00:00"
+  },
+  {
+    "id": "02b5343c9d00f654",
+    "title": "Iran war live: US and Israel launche new wave of major air attacks on Tehran",
+    "link": "https://reut.rs/4kJ47jx",
+    "date": "2027-01-02",
+    "summary": "Blasts rocked Iran's capital Tehran and other cities ​early on Saturday as US President Donald Trump said the military had begun major missile attacks after months of stalemate ⁠in the conflict.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "middle_east_africa",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.527693+00:00"
+  },
+  {
     "id": "81543476e51b691c",
     "title": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili",
     "link": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili",
@@ -131,6 +423,134 @@
     "trusted_themes": [],
     "meta": [],
     "fetched_at": "2027-01-01T14:33:42.084763+00:00"
+  },
+  {
+    "id": "e95febc36241b4b8",
+    "title": "Trump says US struck Iran in missile, aerial and drone attack",
+    "link": "https://reut.rs/4un894m",
+    "date": "2027-01-01",
+    "summary": "US President ​Donald Trump on Friday ‌said the US struck Iran in a missile, aerial and ​drone attack, warning that ​if Iran attacks regional energy, ⁠they will be \"simultaneously obliterated.\"",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.531878+00:00"
+  },
+  {
+    "id": "f07eb52b7017ba9f",
+    "title": "Trump says US struck Iran in missile, aerial and drone attack",
+    "link": "https://reut.rs/4Bh19c3",
+    "date": "2027-01-01",
+    "summary": "US President ​Donald Trump on Friday ‌said the US struck Iran in a missile, aerial and ​drone attack, warning that ​if Iran attacks regional energy, ⁠they will be \"simultaneously obliterated.\"",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.534622+00:00"
+  },
+  {
+    "id": "dfb5403aadf5d0a5",
+    "title": "At least 29 members of Colombia armed group killed in bombing, president says",
+    "link": "https://reut.rs/4uppwld",
+    "date": "2027-01-01",
+    "summary": "At least 29 members ​of the Conquistadores ‌de la Sierra Nevada armed group ​were killed ​in a military bombing ⁠in Colombia's ​northern La Guajira department, ​President Abelardo De La Espriella said on ​Friday, citing ​a preliminary assessment.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.548617+00:00"
+  },
+  {
+    "id": "cb23fcde23e2f228",
+    "title": "Report: Air Force coach Troy Calhoun agrees to 6-year deal",
+    "link": "https://reut.rs/4BeCULD",
+    "date": "2027-01-01",
+    "summary": "Air Force head coach Troy Calhoun agreed ​to a six-year contract ‌extension that spans through 2032, ESPN reported Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.576268+00:00"
+  },
+  {
+    "id": "f75ad46a88a01664",
+    "title": "Cuba says drones built at bombed military site were strictly for defense",
+    "link": "https://reut.rs/4C6tbXO",
+    "date": "2027-01-01",
+    "summary": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.584730+00:00"
+  },
+  {
+    "id": "ed9158a6975bcdae",
+    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "link": "https://reut.rs/4lFZg3z",
+    "date": "2027-01-01",
+    "summary": "Cuba and Nicaragua are relying heavily on ​China to develop uncrewed drone systems, according to ‌declassified US intelligence seen by Reuters on Friday.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.588985+00:00"
+  },
+  {
+    "id": "6335c39a4e78a37e",
+    "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+    "link": "https://reut.rs/3WioRoR",
+    "date": "2027-01-01",
+    "summary": "Italian utility A2A said on Friday that hackers using artificial intelligence had stolen ​personal data belonging to some of ‌its customers in a recent cyberattack, forcing it to suspend online services.",
+    "source": "Reuters",
+    "source_region": "us",
+    "subject_region": "us",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:19.594506+00:00"
+  },
+  {
+    "id": "498b8bb9322efbe7",
+    "title": "3rd MLR Transmits Radar Data Across the Pacific as Part of Project Dynamis",
+    "link": "https://news.usni.org/2027/01/01/3rd-mlr-transmits-radar-data-across-the-pacific-as-part-of-project-dynamis",
+    "date": "2027-01-01",
+    "summary": "The Hawaii-based 3rd Marine Littoral Regiment integrated sensor data as part of Project Dynamis for the first time earlier this month, sending radar data from Hawaii across the Pacific to California. The training, held from Dec. 8-10, validated the 3rd MLR’s expeditionary command, control, communication connectivity and sensing capabilities in distributed operations during training iterations at Joint Base Pearl Harbor-Hickam and Marine Corps Base Camp Pendleton. The training was part of Exercise Steel Knight 26, an annual 1st Marine Division exercise that brought together Marine Corps, Navy…",
+    "source": "USNI News",
+    "source_region": "us",
+    "subject_region": "asia_pacific",
+    "themes": [
+      "military"
+    ],
+    "trusted_themes": [],
+    "meta": [],
+    "fetched_at": "2027-01-02T13:04:23.873565+00:00"
   },
   {
     "id": "3cb92b07c3b58bfa",
